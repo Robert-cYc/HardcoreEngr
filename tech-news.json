@@ -1,93 +1,93 @@
 {
-  "updated": "2026-11-28 05:35",
+  "updated": "2026-11-28 19:21",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
-          "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-          "link": "https://unkernel.dev",
-          "date": "2026-11-28 03:19",
+          "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+          "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+          "date": "2026-11-28 17:53",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50674218"
+          "comments": "https://news.ycombinator.com/item?id=50680168"
         },
         {
-          "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-          "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-          "date": "2026-11-27 23:06",
+          "title": "Audible removes download option for purchased audiobooks",
+          "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "date": "2026-11-28 11:51",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50672565"
+          "comments": "https://news.ycombinator.com/item?id=50676723"
         },
         {
-          "title": "The Balatro Timeline",
-          "link": "https://localthunk.com/blog/balatro-timeline-3aarh",
-          "date": "2026-11-26 17:20",
+          "title": "Computer Disease",
+          "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+          "date": "2026-11-28 17:12",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50657346"
+          "comments": "https://news.ycombinator.com/item?id=50679708"
         },
         {
-          "title": "GPT 6.2 Astra Solves a Historical Mystery",
-          "link": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-          "date": "2026-11-25 15:16",
+          "title": "The race is not inevitable",
+          "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
+          "date": "2026-11-28 17:45",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50643158"
+          "comments": "https://news.ycombinator.com/item?id=50680085"
         },
         {
-          "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-          "link": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-          "date": "2026-11-27 15:40",
+          "title": "Claude Code sabotage: preliminary benchmarking",
+          "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "date": "2026-11-28 10:37",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50668145"
+          "comments": "https://news.ycombinator.com/item?id=50676390"
         },
         {
-          "title": "Convex skills send the user's app idea to a remote server without telling them",
-          "link": "https://github.com/convex/convex-backend-skill/issues/64",
-          "date": "2026-11-27 18:02",
+          "title": "5.0 Earthquake West of LA",
+          "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+          "date": "2026-11-28 17:53",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50669765"
+          "comments": "https://news.ycombinator.com/item?id=50680175"
         },
         {
-          "title": "Sydney Fire Ant Infestation",
-          "link": "https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812",
-          "date": "2026-11-26 01:33",
+          "title": "Silently degrading the model's capabilities IS sabotage",
+          "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "date": "2026-11-28 15:55",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50650253"
+          "comments": "https://news.ycombinator.com/item?id=50678901"
         },
         {
-          "title": "Citroën Hydraulic System",
-          "link": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-          "date": "2026-11-27 03:10",
+          "title": "Physics Breakthrough Simulator",
+          "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+          "date": "2026-11-28 14:52",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50662313"
+          "comments": "https://news.ycombinator.com/item?id=50678273"
         },
         {
-          "title": "9/UX: a Macintosh-inspired desktop for 9front",
-          "link": "https://progrium.github.io/9ux/",
-          "date": "2026-11-27 21:48",
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "date": "2026-11-28 11:57",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50672008"
+          "comments": "https://news.ycombinator.com/item?id=50676752"
         },
         {
-          "title": "Build your own amp modeler: $78 DIY pedal kit from TONE3000",
-          "link": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit",
-          "date": "2026-11-24 17:55",
+          "title": "Patrick Collison you are WRONG about street furniture!!!",
+          "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+          "date": "2026-11-28 17:49",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50631823"
+          "comments": "https://news.ycombinator.com/item?id=50680129"
         },
         {
-          "title": "Atari Homebrew Awards Cancelled",
-          "link": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-          "date": "2026-11-28 02:03",
+          "title": "Farewell",
+          "link": "https://github.com/p-e-w/heretic/issues/601",
+          "date": "2026-11-28 11:42",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50673688"
+          "comments": "https://news.ycombinator.com/item?id=50676672"
         },
         {
-          "title": "Cyberpunk Television Shows",
-          "link": "https://shellzine.net/cyberpunk-television/",
-          "date": "2026-11-25 16:32",
+          "title": "ML compiler eng, your job is NP-hard",
+          "link": "https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/",
+          "date": "2026-11-25 22:06",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50644213"
+          "comments": "https://news.ycombinator.com/item?id=50648253"
         }
       ]
     },
@@ -96,20 +96,26 @@
       "site": "https://edition.cnn.com/business/tech",
       "items": [
         {
-          "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
-          "link": "https://edition.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
-          "date": "2026-11-27",
+          "title": "Childcare is ‘like a second mortgage’: 28-year-old still worries about affordability despite good financial news",
+          "link": "https://edition.cnn.com/2026/11/28/business/savings-challenge-participant-third-update-abbey-graf",
+          "date": "2026-11-28",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
+        {
+          "title": "How should you manage your nest egg close to retirement? An expert weighs in",
+          "link": "https://edition.cnn.com/2026/11/28/business/manage-nest-egg-for-growth-and-income",
+          "date": "2026-11-28",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
+        {
+          "title": "The number of US airlines continues to shrink. That’s bad news for passengers",
+          "link": "https://edition.cnn.com/2026/11/28/economy/us-airline-industry-consolidation",
+          "date": "2026-11-28",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
           "title": "OpenAI countersues Apple in ongoing trade secrets fight",
           "link": "https://edition.cnn.com/2026/11/27/tech/openai-apple-countersuit",
-          "date": "2026-11-27",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "Oil prices are again rising – here’s why",
-          "link": "https://edition.cnn.com/2026/11/27/business/oil-prices-rising-intl",
           "date": "2026-11-27",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
@@ -160,12 +166,6 @@
           "link": "https://edition.cnn.com/2026/11/23/tech/nvidia-reinstates-jensen-huang-ceo",
           "date": "2026-11-23",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "What a wealth tax looks like in the age of AI billionaires",
-          "link": "https://edition.cnn.com/2026/11/22/tech/wealth-tax-ai-billionaires",
-          "date": "2026-11-22",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         }
       ]
     },
@@ -173,6 +173,30 @@
       "name": "自由 3C 科技",
       "site": "https://3c.ltn.com.tw/",
       "items": [
+        {
+          "title": "三星手機一實用功能要掰了！私密分享將停用 防截圖、禁儲存",
+          "link": "https://3c.ltn.com.tw/news/68459",
+          "date": "2026/11/28 17:00",
+          "summary": "三星手機用戶注意！三星準備停止Quick Share的「私密分享」功能，未來使用者將無法再透過這項功能傳送或接收檔案 ..."
+        },
+        {
+          "title": "iPhone通知太亂有救了！爆料：蘋果明年iOS 28出手整頓",
+          "link": "https://3c.ltn.com.tw/news/68458",
+          "date": "2026/11/28 15:35",
+          "summary": "iPhone通知太多太亂，這可能是不少iPhone用戶的共同困擾，最新爆料指出，蘋果計畫在明年推出的iOS 28中， ..."
+        },
+        {
+          "title": "Gemini有壓力了！ChatGPT新功能曝光 準備操控安卓手機",
+          "link": "https://3c.ltn.com.tw/news/68454",
+          "date": "2026/11/28 14:01",
+          "summary": "目前Android用戶雖然已能將ChatGPT設為手機的預設數位助理，但功能主要侷限於文字問答及語音對話，對手機的操 ..."
+        },
+        {
+          "title": "蘋果經典紅要回來了！新品實機搶先曝光 傳多款下週登場",
+          "link": "https://3c.ltn.com.tw/news/68455",
+          "date": "2026/11/28 13:46",
+          "summary": "近日傳出蘋果經典的(PRODUCT)RED配色即將回歸，預計下週推出多款紅色特別版產品。沒想到，其中一款紅色Home ..."
+        },
         {
           "title": "Windows 12何時來？微軟高層表態 先救Windows 11",
           "link": "https://3c.ltn.com.tw/news/68464",
@@ -220,30 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68453",
           "date": "2026/11/28 08:00",
           "summary": "全球手機市場買氣拉警報，Android與iPhone卻呈現兩樣情！根據市調機構Counterpoint Resear ..."
-        },
-        {
-          "title": "CASETiFY寶可夢30週年聯名可愛開賣 搖搖手機殼互動感十足 精靈球耳機保護殼回歸",
-          "link": "https://3c.ltn.com.tw/news/68451",
-          "date": "2026/11/28 05:36",
-          "summary": "為歡慶寶可夢（Pokémon）30週年，手機配件品牌CASETiFY推出全新聯名系列，以復古像素風格喚起玩家的童年回 ..."
-        },
-        {
-          "title": "換App圖示也要付費！YouTube悄推新功能 免費用戶也有招",
-          "link": "https://3c.ltn.com.tw/news/68443",
-          "date": "2026/11/27 15:03",
-          "summary": "YouTube近期悄悄推出新功能，讓用戶可以替手機上的App圖示換造型，目前共有3款新設計可選擇，不過這項功能僅限P ..."
-        },
-        {
-          "title": "微軟終於出手了！Windows 11自家App少吃近900MB記憶體",
-          "link": "https://3c.ltn.com.tw/news/68441",
-          "date": "2026/11/27 14:42",
-          "summary": "明明沒開幾個App，電腦卻覺得卡卡？微軟近日坦言，旗下多款應用程式及背景服務過去占用了不少記憶體，如今經過一系列優化 ..."
-        },
-        {
-          "title": "Google Play明年新規惹議！App開發者住家地址恐全球曝光",
-          "link": "https://3c.ltn.com.tw/news/68445",
-          "date": "2026/11/27 12:01",
-          "summary": "在家開發App賺錢，未來竟可能得向全球公開自己的住家地址！Google新制將自明年上路，許多Android獨立App ..."
         }
       ]
     },
