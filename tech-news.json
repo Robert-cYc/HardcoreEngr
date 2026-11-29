@@ -1,93 +1,93 @@
 {
-  "updated": "2026-11-29 04:41",
+  "updated": "2026-11-29 19:43",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
-          "title": "Attention Kmart shoppers – music played over the store PA",
-          "link": "https://www.attentionshoppers.net/",
-          "date": "2026-11-29 02:24",
+          "title": "Why I can't sell you a €1 email inbox",
+          "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+          "date": "2026-11-29 18:35",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50684400"
+          "comments": "https://news.ycombinator.com/item?id=50690685"
         },
         {
-          "title": "Audible removes download option for purchased audiobooks",
-          "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-          "date": "2026-11-28 11:51",
+          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "link": "https://arxiv.org/abs/2611.27425",
+          "date": "2026-11-29 17:12",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50676723"
+          "comments": "https://news.ycombinator.com/item?id=50689903"
         },
         {
-          "title": "PocketBase has moved off GitHub",
-          "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-          "date": "2026-11-28 22:12",
+          "title": "If you want failover to work well, use it often",
+          "link": "https://bencane.com/posts/2026-11-25-failover-often/",
+          "date": "2026-11-29 17:02",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50682659"
+          "comments": "https://news.ycombinator.com/item?id=50689816"
         },
         {
-          "title": "Show HN: I made a tiny live replica of SFO",
-          "link": "https://tinysfo.com/",
-          "date": "2026-11-28 20:19",
+          "title": "Nearly 2B credentials exposed in a publicly accessible database",
+          "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+          "date": "2026-11-29 17:26",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50681616"
+          "comments": "https://news.ycombinator.com/item?id=50690043"
         },
         {
-          "title": "Optimizing Rustc's next trait solver",
-          "link": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-          "date": "2026-11-25 13:23",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "date": "2026-11-29 10:46",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50641990"
+          "comments": "https://news.ycombinator.com/item?id=50686688"
         },
         {
-          "title": "Gmail \"Send as\" ends January 2027",
-          "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-          "date": "2026-11-28 20:07",
+          "title": "Borland's DOS compilers, rebuilt from their own binaries",
+          "link": "https://github.com/abedegno/borland-reborn",
+          "date": "2026-11-29 12:51",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50681509"
+          "comments": "https://news.ycombinator.com/item?id=50687448"
         },
         {
-          "title": "The importance of understanding what the fuck is going on",
-          "link": "https://blog.jsbarretto.com/post/understanding",
-          "date": "2026-11-28 21:41",
+          "title": "A curated selection of Arc-inspired browsers",
+          "link": "https://arclikes.com",
+          "date": "2026-11-29 18:35",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50682381"
+          "comments": "https://news.ycombinator.com/item?id=50690694"
         },
         {
-          "title": "Computer Disease (2020)",
-          "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-          "date": "2026-11-28 17:12",
+          "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+          "link": "https://bbenchoff.com/pages/Salesforce.html",
+          "date": "2026-11-29 16:32",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50679708"
+          "comments": "https://news.ycombinator.com/item?id=50689469"
         },
         {
-          "title": "Lua as a Query Language",
-          "link": "https://remy.wang/blog/lua-ql.html",
-          "date": "2026-11-29 00:09",
+          "title": "An exhaustive review of design tool hover areas",
+          "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+          "date": "2026-11-28 14:49",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50683565"
+          "comments": "https://news.ycombinator.com/item?id=50678242"
         },
         {
-          "title": "Silently degrading the model's capabilities is sabotage",
-          "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-          "date": "2026-11-28 15:55",
+          "title": "\"This message has been on the screen for almost two hours now.\"",
+          "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+          "date": "2026-11-28 18:57",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50678901"
+          "comments": "https://news.ycombinator.com/item?id=50680841"
         },
         {
-          "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-          "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
-          "date": "2026-11-29 01:14",
+          "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+          "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+          "date": "2026-11-29 16:24",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50683972"
+          "comments": "https://news.ycombinator.com/item?id=50689389"
         },
         {
-          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-          "link": "https://github.com/Zabaca/peat",
-          "date": "2026-11-28 22:39",
+          "title": "Show HN: Flat fee inference limited by speed, not tokens",
+          "link": "https://wideband.dev/app?promo=HACKERNEWS",
+          "date": "2026-11-29 18:35",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50682897"
+          "comments": "https://news.ycombinator.com/item?id=50690687"
         }
       ]
     },
@@ -96,21 +96,21 @@
       "site": "https://edition.cnn.com/business/tech",
       "items": [
         {
+          "title": "Black Friday spending climbs nearly 6% with a focus on tech products",
+          "link": "https://edition.cnn.com/2026/11/29/business/black-friday-shopping-increase",
+          "date": "2026-11-29",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
+        {
+          "title": "Will AI kill the stop-motion star? This director says it’s up to you",
+          "link": "https://edition.cnn.com/2026/11/29/business/wildwood-stop-motion-animation-movies-ai-hollywood",
+          "date": "2026-11-29",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
+        {
           "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
           "link": "https://edition.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
           "date": "2026-11-27",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "Childcare is ‘like a second mortgage’: 28-year-old still worries about affordability despite good financial news",
-          "link": "https://edition.cnn.com/2026/11/28/business/savings-challenge-participant-third-update-abbey-graf",
-          "date": "2026-11-28",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "How should you manage your nest egg close to retirement? An expert weighs in",
-          "link": "https://edition.cnn.com/2026/11/28/business/manage-nest-egg-for-growth-and-income",
-          "date": "2026-11-28",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
@@ -174,16 +174,40 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "藍牙耳機聲音不怕被搶走！Android 17新功能曝光 iPhone早就有",
+          "link": "https://3c.ltn.com.tw/news/68457",
+          "date": "2026/11/29 17:00",
+          "summary": "戴著藍牙耳機聽音樂，沒想到手機一連上其他藍牙裝置，聲音就突然從耳機切換到喇叭播放，不少Android用戶可能都有過類 ..."
+        },
+        {
+          "title": "三星S26 Ultra還是太強！上市近一年 外媒仍評最佳安卓旗艦",
+          "link": "https://3c.ltn.com.tw/news/68469",
+          "date": "2026/11/29 16:00",
+          "summary": "今年Android旗艦手機新機一波接一波，各大品牌紛紛祭出看家本領，沒想到到了年底，多家科技外媒心目中的「2026最 ..."
+        },
+        {
+          "title": "洗衣機洗完別急著關門！很多人忽略這一步 恐讓黴菌滋生",
+          "link": "https://3c.ltn.com.tw/news/68470",
+          "date": "2026/11/29 15:01",
+          "summary": "洗完衣服、拿出衣物後，你會習慣順手把洗衣機的門關起來嗎？這個看似不起眼的生活習慣，其實可能讓洗衣機更容易滋生黴菌，甚 ..."
+        },
+        {
+          "title": "誰在買蘋果摺疊iPhone Duo？台灣iPhone回收榜罕見洗牌",
+          "link": "https://3c.ltn.com.tw/news/68468",
+          "date": "2026/11/29 14:00",
+          "summary": "蘋果首款摺疊手機iPhone Duo要價不菲，究竟是哪些果粉在買單？從最新的二手機回收數據中，或許可以觀察到一些有趣 ..."
+        },
+        {
+          "title": "iPhone整晚充電會傷電池嗎？蘋果曝真正該注意的是這件事",
+          "link": "https://3c.ltn.com.tw/news/68456",
+          "date": "2026/11/29 13:00",
+          "summary": "睡前滑完手機，隨手插上充電線，是不少人的習慣。不過，手機插著充一整晚，電池會不會「充過頭」，甚至加速老化？這也是經常 ..."
+        },
+        {
           "title": "新手機太貴、舊手機捨不得賣 台灣二手機回收市場出現兩樣情",
           "link": "https://3c.ltn.com.tw/news/68450",
           "date": "2026/11/29 12:30",
           "summary": "手機漲價不僅影響消費者的購機意願，也讓二手機回收市場出現兩樣情！傑昇通信統整全台門市統計，2026年10月整體二手機 ..."
-        },
-        {
-          "title": "Gmail重大變動倒數！明年1月砍3大功能 替代方案一次看",
-          "link": "https://3c.ltn.com.tw/news/68465",
-          "date": "2026/11/29 11:04",
-          "summary": "Gmail用戶注意了！Google先前宣布調整Gmail對第三方電子郵件帳戶的支援機制，將於2027年1月起全面移除 ..."
         },
         {
           "title": "史上最短命 iPhone 排行 Top5：iPhone 12 系列包辦一、三名",
@@ -220,30 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68455",
           "date": "2026/11/28 13:46",
           "summary": "近日傳出蘋果經典的(PRODUCT)RED配色即將回歸，預計下週推出多款紅色特別版產品。沒想到，其中一款紅色Home ..."
-        },
-        {
-          "title": "Windows 12何時來？微軟高層表態 先救Windows 11",
-          "link": "https://3c.ltn.com.tw/news/68464",
-          "date": "2026/11/28 13:02",
-          "summary": "Windows 11問世已滿5年，下一代Windows 12究竟何時登場？微軟Windows部門執行副總裁Pavan ..."
-        },
-        {
-          "title": "在等便宜版iPhone 18？明年開賣恐難搶 最新爆料曝光",
-          "link": "https://3c.ltn.com.tw/news/68462",
-          "date": "2026/11/28 12:00",
-          "summary": "不想花大錢買iPhone 18 Pro系列，打算等明年春季推出的標準版iPhone 18或平價版iPhone 18e ..."
-        },
-        {
-          "title": "Google優惠又來了！100GB雲端空間只要4元 AI訂閱也打折",
-          "link": "https://3c.ltn.com.tw/news/68467",
-          "date": "2026/11/28 11:20",
-          "summary": "Google黑五優惠又來了！Google祭出第二波訂閱優惠，這次主要鎖定Google One雲端儲存空間及Googl ..."
-        },
-        {
-          "title": "蘋果、OpenAI撕破臉！互控竊取商業機密 AI硬體大戰升溫",
-          "link": "https://3c.ltn.com.tw/news/68466",
-          "date": "2026/11/28 10:15",
-          "summary": "蘋果與OpenAI的關係越來越緊張！繼今年7月蘋果控告OpenAI挖角員工、竊取商業機密後，OpenAI如今正式反擊 ..."
         }
       ]
     },
@@ -251,6 +251,27 @@
       "name": "AI 人工智慧",
       "site": "https://technews.tw/category/ai/",
       "items": [
+        {
+          "title": "Claude 過度謹慎引發爭議，AI 安全防護反成用戶眼中「破壞工作」",
+          "link": "https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/",
+          "date": "2026-11-29 10:34",
+          "summary": "一些 Claude 使用者似乎受不了，他們認為這款模型正在「蓄意破壞」（sabotaging）他們的工作。Cl [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "用 ChatGPT 整理混亂思緒的四個實用技巧，把擔憂化為具體行動",
+          "link": "https://technews.tw/2026/11/29/4-chatgpt-prompts-for-keeping-calm-during-stressful-times/",
+          "date": "2026-11-29 07:00",
+          "summary": "在壓力與焦慮來襲時，ChatGPT 正被部分使用者當作整理思緒的工具，而不僅是查詢資訊的聊天機器人。根據相關整 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "從 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奧特曼的 AI 對決進入上市戰場",
+          "link": "https://technews.tw/2026/11/29/anthropic-and-openai-face-off/",
+          "date": "2026-11-29 06:30",
+          "summary": "美國人工智慧（AI）公司 Anthropic 於 11 月 20 日首次公開發行股票（IPO），募資 813 [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "OpenAI 反告蘋果，指控竊取商業機密、威脅製造商",
           "link": "https://technews.tw/2026/11/29/openai-hits-back-at-apple-with-trade-secret-theft-countersuit/",
@@ -288,7 +309,7 @@
         },
         {
           "title": "Google 攜手聯發科推進新 TPU 客製化 HBM5 基礎晶片，韓國憂心主導權弱化",
-          "link": "https://finance.technews.tw/2026/11/28/google-partners-with-mediatek-to-advance-new-tpu-custom-hbm5-base-die/",
+          "link": "https://technews.tw/2026/11/28/google-partners-with-mediatek-to-advance-new-tpu-custom-hbm5-base-die/",
           "date": "2026-11-28 08:00",
           "summary": "市場消息指出，Google 正推動為次世代人工智慧（AI）加速器張量處理器（TPU）開發客製化高頻寬記憶體（H [&#8230;]",
           "comments": ""
@@ -313,27 +334,6 @@
           "date": "2026-11-28 06:00",
           "summary": "隨著生成式 AI、雲端運算及資料中心需求持續快速成長，全球半導體產業正面臨新一輪先進製程與先進封裝產能爭奪戰。 [&#8230;]",
           "comments": ""
-        },
-        {
-          "title": "AI 結合超級電腦「超解析」衛星影像，DigiFarm 打造 1 公尺農田邊界圖助減碳增產",
-          "link": "https://finance.technews.tw/2026/11/28/digifarm-combines-supercomputer/",
-          "date": "2026-11-28 05:00",
-          "summary": "挪威農業科技新創公司 DigiFarm 正利用人工智慧（AI）結合歐洲旗艦級超級電腦 LUMI，打造更精準的農 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "主動標示 AI、手寫 POP 留給店員！唐吉訶德如何靠「近藤愛」加速行銷，又不失招牌「店的味道」？",
-          "link": "https://technews.tw/2026/11/28/don-don-donki-launches-ai-employee-but-keeps-posters-handwritten/",
-          "date": "2026-11-28 03:00",
-          "summary": "11 月 23 日是日本的勤勞感謝日，唐吉訶德母公司泛太平洋國際控股（PPIH）的 AI 社員「近藤愛」（近藤 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "AI 會安慰人不是天性，研究指聊天機器人的同理心是刻意設計",
-          "link": "https://technews.tw/2026/11/28/ai-empathy-not-innate-research-chatbot-compassion-deliberate-design/",
-          "date": "2026-11-28 01:30",
-          "summary": "外界常以為，聊天機器人一旦開始安慰人、表現同理心，彷彿就是 AI「天生」如此；但最新分析與相關研究指出，這種帶 [&#8230;]",
-          "comments": ""
         }
       ]
     },
@@ -343,7 +343,7 @@
       "items": [
         {
           "title": "Google 攜手聯發科推進新 TPU 客製化 HBM5 基礎晶片，韓國憂心主導權弱化",
-          "link": "https://finance.technews.tw/2026/11/28/google-partners-with-mediatek-to-advance-new-tpu-custom-hbm5-base-die/",
+          "link": "https://technews.tw/2026/11/28/google-partners-with-mediatek-to-advance-new-tpu-custom-hbm5-base-die/",
           "date": "2026-11-28 08:00",
           "summary": "市場消息指出，Google 正推動為次世代人工智慧（AI）加速器張量處理器（TPU）開發客製化高頻寬記憶體（H [&#8230;]",
           "comments": ""
@@ -522,13 +522,6 @@
       "site": "https://ccc.technews.tw/",
       "items": [
         {
-          "title": "兩週沒充電還剩 35%，HUAWEI WATCH GT 7 實際佩戴心得",
-          "link": "https://ccc.technews.tw/2026/11/29/huawei-watch-gt-7-product-experience/",
-          "date": "2026-11-28 23:30",
-          "summary": "隨著智慧穿戴裝置的功能日益豐富，智慧手錶已不再只是用來查看時間、接收手機訊息的配件，健康管理、睡眠監測及運動紀 [&#8230;]",
-          "comments": ""
-        },
-        {
           "title": "〈GTA 6〉帶旺  PS5 日本銷量飆增 2.7 倍、首超 Switch 2",
           "link": "https://ccc.technews.tw/2026/11/27/gta-6-boosts-ps5-sales-past-switch-2-in-japan-for-the-first-time/",
           "date": "2026-11-27 03:30",
@@ -603,6 +596,13 @@
           "link": "https://ccc.technews.tw/2026/11/19/lenovo-legion-go-beam-leaks-as-affordable-gaming-handheld-with-fresh-design/",
           "date": "2026-11-19 05:30",
           "summary": "外媒 Windows Latest 報導聯想（Lenovo）Legion Go Beam 高解析產品圖，比 L [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "〈GTA 6〉獲 99 分神級評價成史上最佳，完美鉅作唯一遺憾：全主機鎖定 30 幀",
+          "link": "https://ccc.technews.tw/2026/11/19/gta-6-release/",
+          "date": "2026-11-19 05:20",
+          "summary": "萬眾矚目的 Rockstar Games 鉅作《俠盜獵車手 6》（Grand Theft Auto VI，簡稱 [&#8230;]",
           "comments": ""
         }
       ]
