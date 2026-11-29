@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-28 19:21",
+  "updated": "2026-11-29 03:03",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
-          "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-          "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-          "date": "2026-11-28 17:53",
+          "title": "PocketBase has moved off GitHub",
+          "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "date": "2026-11-28 22:12",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50680168"
+          "comments": "https://news.ycombinator.com/item?id=50682659"
         },
         {
           "title": "Audible removes download option for purchased audiobooks",
@@ -20,74 +20,74 @@
           "comments": "https://news.ycombinator.com/item?id=50676723"
         },
         {
-          "title": "Computer Disease",
-          "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-          "date": "2026-11-28 17:12",
+          "title": "Show HN: I made a tiny live replica of SFO",
+          "link": "https://tinysfo.com/",
+          "date": "2026-11-28 20:19",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50679708"
+          "comments": "https://news.ycombinator.com/item?id=50681616"
         },
         {
-          "title": "The race is not inevitable",
-          "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
-          "date": "2026-11-28 17:45",
+          "title": "The importance of understanding what the fuck is going on",
+          "link": "https://blog.jsbarretto.com/post/understanding",
+          "date": "2026-11-28 21:41",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50680085"
+          "comments": "https://news.ycombinator.com/item?id=50682381"
         },
         {
-          "title": "Claude Code sabotage: preliminary benchmarking",
+          "title": "Lua as a Query Language",
+          "link": "https://remy.wang/blog/lua-ql.html",
+          "date": "2026-11-29 00:09",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50683565"
+        },
+        {
+          "title": "Gmail \"Send as\" ends January 2027",
+          "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "date": "2026-11-28 20:07",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50681509"
+        },
+        {
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
           "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
           "date": "2026-11-28 10:37",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=50676390"
         },
         {
-          "title": "5.0 Earthquake West of LA",
-          "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-          "date": "2026-11-28 17:53",
+          "title": "Computer Disease (2020)",
+          "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+          "date": "2026-11-28 17:12",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50680175"
+          "comments": "https://news.ycombinator.com/item?id=50679708"
         },
         {
-          "title": "Silently degrading the model's capabilities IS sabotage",
+          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+          "link": "https://github.com/Zabaca/peat",
+          "date": "2026-11-28 22:39",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50682897"
+        },
+        {
+          "title": "Silently degrading the model's capabilities is sabotage",
           "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
           "date": "2026-11-28 15:55",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=50678901"
         },
         {
-          "title": "Physics Breakthrough Simulator",
-          "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-          "date": "2026-11-28 14:52",
+          "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+          "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+          "date": "2026-11-28 17:53",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50678273"
+          "comments": "https://news.ycombinator.com/item?id=50680175"
         },
         {
-          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-          "date": "2026-11-28 11:57",
+          "title": "Attention Kmart shoppers – music played over the store PA",
+          "link": "https://www.attentionshoppers.net/",
+          "date": "2026-11-29 02:24",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50676752"
-        },
-        {
-          "title": "Patrick Collison you are WRONG about street furniture!!!",
-          "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-          "date": "2026-11-28 17:49",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50680129"
-        },
-        {
-          "title": "Farewell",
-          "link": "https://github.com/p-e-w/heretic/issues/601",
-          "date": "2026-11-28 11:42",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50676672"
-        },
-        {
-          "title": "ML compiler eng, your job is NP-hard",
-          "link": "https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/",
-          "date": "2026-11-25 22:06",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50648253"
+          "comments": "https://news.ycombinator.com/item?id=50684400"
         }
       ]
     },
@@ -95,6 +95,12 @@
       "name": "CNN 科技",
       "site": "https://edition.cnn.com/business/tech",
       "items": [
+        {
+          "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
+          "link": "https://edition.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
+          "date": "2026-11-27",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
         {
           "title": "Childcare is ‘like a second mortgage’: 28-year-old still worries about affordability despite good financial news",
           "link": "https://edition.cnn.com/2026/11/28/business/savings-challenge-participant-third-update-abbey-graf",
@@ -104,12 +110,6 @@
         {
           "title": "How should you manage your nest egg close to retirement? An expert weighs in",
           "link": "https://edition.cnn.com/2026/11/28/business/manage-nest-egg-for-growth-and-income",
-          "date": "2026-11-28",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "The number of US airlines continues to shrink. That’s bad news for passengers",
-          "link": "https://edition.cnn.com/2026/11/28/economy/us-airline-industry-consolidation",
           "date": "2026-11-28",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
@@ -174,6 +174,18 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "史上最短命 iPhone 排行 Top5：iPhone 12 系列包辦一、三名",
+          "link": "https://3c.ltn.com.tw/news/68472",
+          "date": "2026/11/29 09:27",
+          "summary": "Apple iPhone 歷代機種中，部分產品因市場策略、產品更新週期或世代交替，上市後不到一年就停止銷售，其中 i ..."
+        },
+        {
+          "title": "華碩手機都買不到了！2款ROG舊機回收價竟不跌反漲",
+          "link": "https://3c.ltn.com.tw/news/68471",
+          "date": "2026/11/29 09:00",
+          "summary": "華碩今年初宣布淡出手機市場，旗下ROG Phone及Zenfone系列陸續賣光庫存，如今市面上幾乎已買不到全新華碩手 ..."
+        },
+        {
           "title": "三星手機一實用功能要掰了！私密分享將停用 防截圖、禁儲存",
           "link": "https://3c.ltn.com.tw/news/68459",
           "date": "2026/11/28 17:00",
@@ -232,18 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68449",
           "date": "2026/11/28 09:01",
           "summary": "OpenAI將從今年12月開始調整ChatGPT使用額度制度，隨著聊天(Chat)與工作(Work)介面整合，未來P ..."
-        },
-        {
-          "title": "iPhone預備迎接20週年重大改款！傳將重新使用鈦金屬邊框強化耐用度",
-          "link": "https://3c.ltn.com.tw/news/68452",
-          "date": "2026/11/28 08:40",
-          "summary": "隨著 iPhone 即將迎來問世 20 週年，蘋果（Apple）預計在 2027 年推出的旗艦新機（外界暫稱 iPh ..."
-        },
-        {
-          "title": "手機漲價大考驗！Android市占摔出同期新低 iPhone卻越賣越好",
-          "link": "https://3c.ltn.com.tw/news/68453",
-          "date": "2026/11/28 08:00",
-          "summary": "全球手機市場買氣拉警報，Android與iPhone卻呈現兩樣情！根據市調機構Counterpoint Resear ..."
         }
       ]
     },
@@ -522,6 +522,13 @@
       "site": "https://ccc.technews.tw/",
       "items": [
         {
+          "title": "兩週沒充電還剩 35%，HUAWEI WATCH GT 7 實際佩戴心得",
+          "link": "https://ccc.technews.tw/2026/11/29/huawei-watch-gt-7-product-experience/",
+          "date": "2026-11-28 23:30",
+          "summary": "隨著智慧穿戴裝置的功能日益豐富，智慧手錶已不再只是用來查看時間、接收手機訊息的配件，健康管理、睡眠監測及運動紀 [&#8230;]",
+          "comments": ""
+        },
+        {
           "title": "〈GTA 6〉帶旺  PS5 日本銷量飆增 2.7 倍、首超 Switch 2",
           "link": "https://ccc.technews.tw/2026/11/27/gta-6-boosts-ps5-sales-past-switch-2-in-japan-for-the-first-time/",
           "date": "2026-11-27 03:30",
@@ -596,13 +603,6 @@
           "link": "https://ccc.technews.tw/2026/11/19/lenovo-legion-go-beam-leaks-as-affordable-gaming-handheld-with-fresh-design/",
           "date": "2026-11-19 05:30",
           "summary": "外媒 Windows Latest 報導聯想（Lenovo）Legion Go Beam 高解析產品圖，比 L [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "〈GTA 6〉獲 99 分神級評價成史上最佳，完美鉅作唯一遺憾：全主機鎖定 30 幀",
-          "link": "https://ccc.technews.tw/2026/11/19/gta-6-release/",
-          "date": "2026-11-19 05:20",
-          "summary": "萬眾矚目的 Rockstar Games 鉅作《俠盜獵車手 6》（Grand Theft Auto VI，簡稱 [&#8230;]",
           "comments": ""
         }
       ]
