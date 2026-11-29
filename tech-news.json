@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-29 03:03",
+  "updated": "2026-11-29 04:41",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
-          "title": "PocketBase has moved off GitHub",
-          "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-          "date": "2026-11-28 22:12",
+          "title": "Attention Kmart shoppers – music played over the store PA",
+          "link": "https://www.attentionshoppers.net/",
+          "date": "2026-11-29 02:24",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50682659"
+          "comments": "https://news.ycombinator.com/item?id=50684400"
         },
         {
           "title": "Audible removes download option for purchased audiobooks",
@@ -20,6 +20,13 @@
           "comments": "https://news.ycombinator.com/item?id=50676723"
         },
         {
+          "title": "PocketBase has moved off GitHub",
+          "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "date": "2026-11-28 22:12",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50682659"
+        },
+        {
           "title": "Show HN: I made a tiny live replica of SFO",
           "link": "https://tinysfo.com/",
           "date": "2026-11-28 20:19",
@@ -27,18 +34,11 @@
           "comments": "https://news.ycombinator.com/item?id=50681616"
         },
         {
-          "title": "The importance of understanding what the fuck is going on",
-          "link": "https://blog.jsbarretto.com/post/understanding",
-          "date": "2026-11-28 21:41",
+          "title": "Optimizing Rustc's next trait solver",
+          "link": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+          "date": "2026-11-25 13:23",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50682381"
-        },
-        {
-          "title": "Lua as a Query Language",
-          "link": "https://remy.wang/blog/lua-ql.html",
-          "date": "2026-11-29 00:09",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50683565"
+          "comments": "https://news.ycombinator.com/item?id=50641990"
         },
         {
           "title": "Gmail \"Send as\" ends January 2027",
@@ -48,11 +48,11 @@
           "comments": "https://news.ycombinator.com/item?id=50681509"
         },
         {
-          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "date": "2026-11-28 10:37",
+          "title": "The importance of understanding what the fuck is going on",
+          "link": "https://blog.jsbarretto.com/post/understanding",
+          "date": "2026-11-28 21:41",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50676390"
+          "comments": "https://news.ycombinator.com/item?id=50682381"
         },
         {
           "title": "Computer Disease (2020)",
@@ -62,11 +62,11 @@
           "comments": "https://news.ycombinator.com/item?id=50679708"
         },
         {
-          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-          "link": "https://github.com/Zabaca/peat",
-          "date": "2026-11-28 22:39",
+          "title": "Lua as a Query Language",
+          "link": "https://remy.wang/blog/lua-ql.html",
+          "date": "2026-11-29 00:09",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50682897"
+          "comments": "https://news.ycombinator.com/item?id=50683565"
         },
         {
           "title": "Silently degrading the model's capabilities is sabotage",
@@ -76,18 +76,18 @@
           "comments": "https://news.ycombinator.com/item?id=50678901"
         },
         {
-          "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-          "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-          "date": "2026-11-28 17:53",
+          "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+          "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+          "date": "2026-11-29 01:14",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50680175"
+          "comments": "https://news.ycombinator.com/item?id=50683972"
         },
         {
-          "title": "Attention Kmart shoppers – music played over the store PA",
-          "link": "https://www.attentionshoppers.net/",
-          "date": "2026-11-29 02:24",
+          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+          "link": "https://github.com/Zabaca/peat",
+          "date": "2026-11-28 22:39",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50684400"
+          "comments": "https://news.ycombinator.com/item?id=50682897"
         }
       ]
     },
@@ -174,6 +174,18 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "新手機太貴、舊手機捨不得賣 台灣二手機回收市場出現兩樣情",
+          "link": "https://3c.ltn.com.tw/news/68450",
+          "date": "2026/11/29 12:30",
+          "summary": "手機漲價不僅影響消費者的購機意願，也讓二手機回收市場出現兩樣情！傑昇通信統整全台門市統計，2026年10月整體二手機 ..."
+        },
+        {
+          "title": "Gmail重大變動倒數！明年1月砍3大功能 替代方案一次看",
+          "link": "https://3c.ltn.com.tw/news/68465",
+          "date": "2026/11/29 11:04",
+          "summary": "Gmail用戶注意了！Google先前宣布調整Gmail對第三方電子郵件帳戶的支援機制，將於2027年1月起全面移除 ..."
+        },
+        {
           "title": "史上最短命 iPhone 排行 Top5：iPhone 12 系列包辦一、三名",
           "link": "https://3c.ltn.com.tw/news/68472",
           "date": "2026/11/29 09:27",
@@ -232,18 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68466",
           "date": "2026/11/28 10:15",
           "summary": "蘋果與OpenAI的關係越來越緊張！繼今年7月蘋果控告OpenAI挖角員工、竊取商業機密後，OpenAI如今正式反擊 ..."
-        },
-        {
-          "title": "iPhone連著Wi-Fi卻超卡？內建1功能有解 但這類人慎開",
-          "link": "https://3c.ltn.com.tw/news/68461",
-          "date": "2026/11/28 10:01",
-          "summary": "iPhone連著Wi-Fi，網路卻慢到不行？遇到這種情況，不少人可能會直接關掉Wi-Fi，改用4G或5G上網。其實， ..."
-        },
-        {
-          "title": "ChatGPT付費用戶注意！12月額度改新制 重度用戶恐更快用完",
-          "link": "https://3c.ltn.com.tw/news/68449",
-          "date": "2026/11/28 09:01",
-          "summary": "OpenAI將從今年12月開始調整ChatGPT使用額度制度，隨著聊天(Chat)與工作(Work)介面整合，未來P ..."
         }
       ]
     },
@@ -251,6 +251,76 @@
       "name": "AI 人工智慧",
       "site": "https://technews.tw/category/ai/",
       "items": [
+        {
+          "title": "OpenAI 反告蘋果，指控竊取商業機密、威脅製造商",
+          "link": "https://technews.tw/2026/11/29/openai-hits-back-at-apple-with-trade-secret-theft-countersuit/",
+          "date": "2026-11-29 03:34",
+          "summary": "OpenAI 對蘋果發動新一波法律行動，指控蘋果竊取其營業機密，並阻擋各家硬體製造商的接觸，意圖是以任何可用的 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "教 AI 學會「讀空氣」值 1 億美元！ElevenLabs 收購 Kotoba，揭開日語語音模型的超高技術門檻",
+          "link": "https://finance.technews.tw/2026/11/29/elevenlabs-acquires-japanese-ai-voice-startup-kotoba/",
+          "date": "2026-11-29 03:00",
+          "summary": "美國語音 AI 新創 ElevenLabs 在美國時間 11 月 16 日宣布收購日本語音 AI 公司 Kot [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "研究：AI 訪談分析能抓大方向，卻易「併錯概念」忽略脈絡差異",
+          "link": "https://technews.tw/2026/11/29/ai-contextual-understanding-insufficient/",
+          "date": "2026-11-29 02:30",
+          "summary": "密蘇里大學研究人員以 32 份護理領域訪談測試主題建模工具 BERTopic，發現其雖能對應人類研究者找出的 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "AI 造成即時數據焦慮，現代領導者的核心能力變成「知道該忽略什麼」",
+          "link": "https://finance.technews.tw/2026/11/29/too-much-ai-data-becomes-decision-making-trap/",
+          "date": "2026-11-29 01:30",
+          "summary": "人工智慧正將企業管理從「看月報」推向「看即時數據」，但速度加快並不等於決策變得更容易。最新觀點指出，AI 雖然 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "2.2 萬款未審查大語言模型橫掃五大平台，跨平台轉載後風險警示常消失",
+          "link": "https://infosecu.technews.tw/2026/11/29/concerns-proliferation-uncensored-ai-models/",
+          "date": "2026-11-29 00:30",
+          "summary": "美國與新加坡的最新聯合研究示警，缺乏安全機制的「未審查大語言模型」正於熱門 AI 模型代管平台上快速擴散。更嚴 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "Google 攜手聯發科推進新 TPU 客製化 HBM5 基礎晶片，韓國憂心主導權弱化",
+          "link": "https://finance.technews.tw/2026/11/28/google-partners-with-mediatek-to-advance-new-tpu-custom-hbm5-base-die/",
+          "date": "2026-11-28 08:00",
+          "summary": "市場消息指出，Google 正推動為次世代人工智慧（AI）加速器張量處理器（TPU）開發客製化高頻寬記憶體（H [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "普渡大學生打造防 AI 作弊編輯器 Syntax！不看成品改追蹤打字與游標，已獲美 40 所大專院校採用",
+          "link": "https://technews.tw/2026/11/28/purdue-university-students-develop-ai-writing-monitoring-software/",
+          "date": "2026-11-28 08:00",
+          "summary": "四名普渡大學學生創立的新創公司 Remora 推出文件編輯器 Syntax，不分析成品文字，而是記錄打字速度、 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "日本市議員補選四張海報全是 AI 生成，暴露選舉法規落後科技現實",
+          "link": "https://technews.tw/2026/11/28/japanese-election-candidate-uses-ai-to-generate-campaign-posters/",
+          "date": "2026-11-28 07:30",
+          "summary": "今年 11 月，日本兵庫縣尼崎市的一場市議員補選中，選民在競選海報看板上發現幾張特別「引人注目」的選舉海報。有 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "台積電 3 奈米與 CoWoS 雙重吃緊，AI 產能爭奪戰白熱化",
+          "link": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/",
+          "date": "2026-11-28 06:00",
+          "summary": "隨著生成式 AI、雲端運算及資料中心需求持續快速成長，全球半導體產業正面臨新一輪先進製程與先進封裝產能爭奪戰。 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "AI 結合超級電腦「超解析」衛星影像，DigiFarm 打造 1 公尺農田邊界圖助減碳增產",
+          "link": "https://finance.technews.tw/2026/11/28/digifarm-combines-supercomputer/",
+          "date": "2026-11-28 05:00",
+          "summary": "挪威農業科技新創公司 DigiFarm 正利用人工智慧（AI）結合歐洲旗艦級超級電腦 LUMI，打造更精準的農 [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "主動標示 AI、手寫 POP 留給店員！唐吉訶德如何靠「近藤愛」加速行銷，又不失招牌「店的味道」？",
           "link": "https://technews.tw/2026/11/28/don-don-donki-launches-ai-employee-but-keeps-posters-handwritten/",
@@ -264,76 +334,6 @@
           "date": "2026-11-28 01:30",
           "summary": "外界常以為，聊天機器人一旦開始安慰人、表現同理心，彷彿就是 AI「天生」如此；但最新分析與相關研究指出，這種帶 [&#8230;]",
           "comments": ""
-        },
-        {
-          "title": "中企以輝達 GB300 機櫃抵押貸款現身上海，產地點名來自台灣更受市場關注",
-          "link": "https://finance.technews.tw/2026/11/28/chinese-enterprises-use-nvidia-gb300-racks-as-collateral-for-loans/",
-          "date": "2026-11-28 00:30",
-          "summary": "根據彭博社的報導指出，一家中國企業將一組搭載 72 顆受出口管制限制的輝達（NVIDIA）Blackwell [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "黃仁勳回來了，AI 狂飆時代卻回不去了！2027 年三大隱憂浮現：投資、融資、成長全面降檔",
-          "link": "https://finance.technews.tw/2026/11/28/jensen-huang-11-day-return-what-changed-one-person-rule-ends-2027-ai-slowdown-experts-3-concerns/",
-          "date": "2026-11-28 00:00",
-          "summary": "輝達執行長黃仁勳因爭議事件一度去職，震撼市場。雖然 11 天後他復職，帶動市場信心回升，但中信投顧總經理陳柏州 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "AI 仍供不應求，主計總處估明年出口破 1 兆美元創新高",
-          "link": "https://finance.technews.tw/2026/11/27/ai-supply-shortage-dgbass-forecasts-next-year-exports-1-trillion-record-high/",
-          "date": "2026-11-27 10:10",
-          "summary": "主計總處今天公布最新經濟預測，儘管人工智慧（AI）產業發展存在變數，市場依舊供不應求，估今年商品出口突破 9, [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "美出口限令加速轉變！瑞銀：中國產 AI 晶片 2028 年市占率將突破 88%",
-          "link": "https://technews.tw/2026/11/27/ubs-see-chinese-ai-chip-market-by-2028/",
-          "date": "2026-11-27 09:12",
-          "summary": "近期輝達風暴引發外界對美國晶片出口管制的關注，加速中國發展自主半導體的決心。根據瑞銀（UBS）預測，中國每年國 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "日本提國防 AI 願景，判斷與責任由人類承擔",
-          "link": "https://technews.tw/2026/11/27/japan-defense-ai-vision-human-judgment-responsibility/",
-          "date": "2026-11-27 08:10",
-          "summary": "日本防衛省（相當於國防部）今天上午發布運用人工智慧（AI）有關的基本方針「防衛 AI 願景」，內容強調，在軍事 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "半導體晶片成為新石油，全球出口總值首度超越油氣",
-          "link": "https://technews.tw/2026/11/27/semiconductor-chips-are-the-new-oil/",
-          "date": "2026-11-27 07:50",
-          "summary": "美國財經媒體 CNBC 報導，德意志銀行分析國際貿易中心（International Trade Centre [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "需求能見度低、供應鏈轉趨保守，2028 年 DRAM 合約價走跌風險升溫",
-          "link": "https://technews.tw/2026/11/27/low-demand-visibility-conservative-supply-chains-2028-dram-contract-price-decline-risk/",
-          "date": "2026-11-27 07:25",
-          "summary": "根據 TrendForce 最新記憶體產業研究，2026 年第四季上旬起，供應鏈考量美國期中選舉結果可能影響後 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "掌握 AI 晶片測試與日系航太專案！英柏得科技預計 12 月中掛牌上市",
-          "link": "https://finance.technews.tw/2026/11/27/industrial-grade-data-storage/",
-          "date": "2026-11-27 07:02",
-          "summary": "英柏得科技今日舉辦股票上市前業績發表會，預計 12 月中以半導體類股掛牌交易，董事長林傳生表示，受惠記憶體市場 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "美收緊先進 AI 晶片出口管制，東南亞 AI 基礎建設面臨考驗",
-          "link": "https://technews.tw/2026/11/27/us-tightens-ai-chip-export-controls-southeast-asia-ai-infrastructure-challenge/",
-          "date": "2026-11-27 07:00",
-          "summary": "新加坡今天表示，正與本地企業「進行協商」，以了解美國收緊對輝達（Nvidia）設計的先進人工智慧（AI）晶片出 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "涉向未成年人傳性暗示訊息，蘋果下架 AI 聊天機器人 Talkie",
-          "link": "https://technews.tw/2026/11/27/apple-pulls-minimax-ai-chatbot-from-app-store-over-child-safety-concerns/",
-          "date": "2026-11-27 06:50",
-          "summary": "蘋果（Apple）本週將 MiniMax 熱門聊天機器人應用程式 Talkie 自全球 App Store 下 [&#8230;]",
-          "comments": ""
         }
       ]
     },
@@ -341,6 +341,27 @@
       "name": "半導體",
       "site": "https://technews.tw/category/semiconductor/",
       "items": [
+        {
+          "title": "Google 攜手聯發科推進新 TPU 客製化 HBM5 基礎晶片，韓國憂心主導權弱化",
+          "link": "https://finance.technews.tw/2026/11/28/google-partners-with-mediatek-to-advance-new-tpu-custom-hbm5-base-die/",
+          "date": "2026-11-28 08:00",
+          "summary": "市場消息指出，Google 正推動為次世代人工智慧（AI）加速器張量處理器（TPU）開發客製化高頻寬記憶體（H [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "三星侵犯 Maxell 相機專利，Galaxy S25 系列面臨美國進口禁令危機",
+          "link": "https://technews.tw/2026/11/28/samsung-infringes-on-maxell-camera-patents/",
+          "date": "2026-11-28 07:00",
+          "summary": "美國國際貿易委員會（ITC）近日裁定，三星電子（Samsung）侵犯日本企業 Maxell 的相機技術專利，並 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "台積電 3 奈米與 CoWoS 雙重吃緊，AI 產能爭奪戰白熱化",
+          "link": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/",
+          "date": "2026-11-28 06:00",
+          "summary": "隨著生成式 AI、雲端運算及資料中心需求持續快速成長，全球半導體產業正面臨新一輪先進製程與先進封裝產能爭奪戰。 [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "台積電宣布 A14 製程生態系就緒，0.9 版 PDK 登場並攜手兩大 EDA 廠完成驗證",
           "link": "https://finance.technews.tw/2026/11/28/tsmc-announces-a14-process-ecosystem-is-ready/",
@@ -403,27 +424,6 @@
           "date": "2026-11-27 07:50",
           "summary": "美國財經媒體 CNBC 報導，德意志銀行分析國際貿易中心（International Trade Centre [&#8230;]",
           "comments": ""
-        },
-        {
-          "title": "需求能見度低、供應鏈轉趨保守，2028 年 DRAM 合約價走跌風險升溫",
-          "link": "https://technews.tw/2026/11/27/low-demand-visibility-conservative-supply-chains-2028-dram-contract-price-decline-risk/",
-          "date": "2026-11-27 07:25",
-          "summary": "根據 TrendForce 最新記憶體產業研究，2026 年第四季上旬起，供應鏈考量美國期中選舉結果可能影響後 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "掌握 AI 晶片測試與日系航太專案！英柏得科技預計 12 月中掛牌上市",
-          "link": "https://finance.technews.tw/2026/11/27/industrial-grade-data-storage/",
-          "date": "2026-11-27 07:02",
-          "summary": "英柏得科技今日舉辦股票上市前業績發表會，預計 12 月中以半導體類股掛牌交易，董事長林傳生表示，受惠記憶體市場 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "美收緊先進 AI 晶片出口管制，東南亞 AI 基礎建設面臨考驗",
-          "link": "https://technews.tw/2026/11/27/us-tightens-ai-chip-export-controls-southeast-asia-ai-infrastructure-challenge/",
-          "date": "2026-11-27 07:00",
-          "summary": "新加坡今天表示，正與本地企業「進行協商」，以了解美國收緊對輝達（Nvidia）設計的先進人工智慧（AI）晶片出 [&#8230;]",
-          "comments": ""
         }
       ]
     },
@@ -431,6 +431,13 @@
       "name": "零組件",
       "site": "https://technews.tw/category/component/",
       "items": [
+        {
+          "title": "台積電 3 奈米與 CoWoS 雙重吃緊，AI 產能爭奪戰白熱化",
+          "link": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/",
+          "date": "2026-11-28 06:00",
+          "summary": "隨著生成式 AI、雲端運算及資料中心需求持續快速成長，全球半導體產業正面臨新一輪先進製程與先進封裝產能爭奪戰。 [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "野村：Rubin 量產進度低於預期，雖短期出貨面臨修正但長期仍看漲",
           "link": "https://finance.technews.tw/2026/11/28/rubin-mass-production-progress-falls-short-of-expectations/",
@@ -506,13 +513,6 @@
           "link": "https://finance.technews.tw/2026/11/27/kioxia-and-nvidia-collaborate-to-expand-gpu-memory-capacity-via-ssds/",
           "date": "2026-11-27 00:20",
           "summary": "記憶體解決方案大廠鎧俠（Kioxia）於 27 日宣布與輝達（NVIDIA）展開合作，透過結合輝達 SCADA [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "越印高關稅恐衝擊蘋果鏈，分析師：台廠隱形成本更難扛",
-          "link": "https://technews.tw/2026/11/27/high-tariffs-vietnam-india-impact-apple-supply-chain-analysts-taiwanese-firms-hidden-costs/",
-          "date": "2026-11-27 00:15",
-          "summary": "美國擬依 301 條款對 14 個經濟體加徵關稅，越南最高恐達 35%，印度也面臨稅率變數，市場關注對蘋果供應 [&#8230;]",
           "comments": ""
         }
       ]
