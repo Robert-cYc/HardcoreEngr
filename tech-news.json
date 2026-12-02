@@ -1,16 +1,44 @@
 {
-  "updated": "2026-12-02 09:48",
+  "updated": "2026-12-02 17:27",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+          "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "date": "2026-12-02 15:52",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50730738"
+        },
+        {
+          "title": "AI 'Prepping' for the Medium Term",
+          "link": "https://anil.recoil.org/notes/ai-prepping",
+          "date": "2026-12-02 16:04",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50730923"
+        },
+        {
           "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
           "link": "https://deepmind.google/models/gemma/cellgemma/",
           "date": "2026-12-02 08:41",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=50726701"
+        },
+        {
+          "title": "Don't Trust People Who Talk Like This",
+          "link": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+          "date": "2026-12-02 12:37",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50728302"
+        },
+        {
+          "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+          "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+          "date": "2026-12-02 14:48",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50729675"
         },
         {
           "title": "Amazon Ergo: A fast, cost-effective open-weights model",
@@ -20,11 +48,11 @@
           "comments": "https://news.ycombinator.com/item?id=50718402"
         },
         {
-          "title": "Code-driven AI illustrations are more useful than images from image models",
-          "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-          "date": "2026-12-02 01:56",
+          "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+          "link": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+          "date": "2026-12-02 16:35",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50724017"
+          "comments": "https://news.ycombinator.com/item?id=50731512"
         },
         {
           "title": "TinyGo 0.45.0",
@@ -34,18 +62,11 @@
           "comments": "https://news.ycombinator.com/item?id=50724771"
         },
         {
-          "title": "OpenMono: The open-source mono font",
-          "link": "https://openmono.com/",
-          "date": "2026-12-02 02:50",
+          "title": "Code-driven AI illustrations are more useful than images from image models",
+          "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "date": "2026-12-02 01:56",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50724381"
-        },
-        {
-          "title": "Paprika Powers This Village in Serbia",
-          "link": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
-          "date": "2026-11-29 17:26",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50690049"
+          "comments": "https://news.ycombinator.com/item?id=50724017"
         },
         {
           "title": "Advent of Code 2026",
@@ -55,39 +76,18 @@
           "comments": "https://news.ycombinator.com/item?id=50698717"
         },
         {
-          "title": "Minimal dark mode styles for Hacker News",
-          "link": "https://antonz.org/hn-dark-mode/",
-          "date": "2026-12-02 07:16",
+          "title": "OpenMono: The open-source mono font",
+          "link": "https://openmono.com/",
+          "date": "2026-12-02 02:50",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50726147"
+          "comments": "https://news.ycombinator.com/item?id=50724381"
         },
         {
-          "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-          "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-          "date": "2026-12-01 20:39",
+          "title": "The Bitter Lesson Ate Your AI Factory",
+          "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+          "date": "2026-12-02 11:52",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50720734"
-        },
-        {
-          "title": "Ty 1.0: Fast Python type checker and language server",
-          "link": "https://astral.sh/blog/ty-1.0",
-          "date": "2026-12-01 16:55",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50717444"
-        },
-        {
-          "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-          "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-          "date": "2026-12-01 18:05",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50718594"
-        },
-        {
-          "title": "ATProto's private data protocol is now in beta",
-          "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-          "date": "2026-12-01 19:07",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50719485"
+          "comments": "https://news.ycombinator.com/item?id=50727922"
         }
       ]
     },
@@ -95,6 +95,12 @@
       "name": "CNN 科技",
       "site": "https://edition.cnn.com/business/tech",
       "items": [
+        {
+          "title": "Jensen Huang makes surprise appearance at Nvidia’s biggest conference",
+          "link": "https://edition.cnn.com/2026/12/02/tech/jensen-huang-surprise-gtc-conference",
+          "date": "2026-12-02",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
         {
           "title": "Warren Buffett was the anti-Jensen Huang",
           "link": "https://edition.cnn.com/2026/12/01/business/warren-buffett-was-the-anti-jensen-huang",
@@ -105,12 +111,6 @@
           "title": "‘Going quiet’: Read one of Warren Buffett’s final letters to shareholders",
           "link": "https://edition.cnn.com/2026/12/01/business/warren-buffett-final-letters-to-shareholders",
           "date": "2026-12-01",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "How to put some of Warren Buffett’s best money and life advice to work for you",
-          "link": "https://edition.cnn.com/2025/12/22/business/warren-buffett-financial-advice",
-          "date": "2025-12-22",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
@@ -173,6 +173,12 @@
       "name": "自由 3C 科技",
       "site": "https://3c.ltn.com.tw/",
       "items": [
+        {
+          "title": "iPhone Duo賣輸Galaxy Z Fold8系列！研調機構點出關鍵原因",
+          "link": "https://3c.ltn.com.tw/news/68512",
+          "date": "2026/12/02 18:10",
+          "summary": "蘋果首款摺疊手機 iPhone Duo 上市便引爆市場熱度，各國都出現一機難求的情況，不過研調機構指出，若是對比三星 ..."
+        },
         {
           "title": "iPhone換原廠電池現省500元！年底最後一波優惠 6代機型適用",
           "link": "https://3c.ltn.com.tw/news/68511",
@@ -238,12 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68501",
           "date": "2026/12/02 05:36",
           "summary": "HTC昨（1）日宣布推出全新互動裝置VIVEE，主打結合AI對話、長期記憶、個性養成、語言翻譯及實體互動，讓AI從手 ..."
-        },
-        {
-          "title": "《GTA6》地圖還能再拓展！高層透漏未來更新動向",
-          "link": "https://3c.ltn.com.tw/news/68500",
-          "date": "2026/12/01 18:06",
-          "summary": "全新《俠盜獵車手 6》上市引發玩家瘋狂，熱度仍在持續飆漲，同時《GTA6》擁有系列有史以來最大地圖，能讓玩家盡情探索 ..."
         }
       ]
     },
@@ -251,6 +251,34 @@
       "name": "AI 人工智慧",
       "site": "https://technews.tw/category/ai/",
       "items": [
+        {
+          "title": "當 Apple Intelligence 遇上輔助使用，AI 如何協助身心障礙父母育兒？",
+          "link": "https://technews.tw/2026/12/02/2026-apple-idpd/",
+          "date": "2026-12-02 14:00",
+          "summary": "為迎接 12 月 3 日國際身心障礙者日，蘋果今年推出全新無障礙影片〈All Day Long〉，將焦點放在身 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "AWS 擴大自研 Graviton5 布局，促 Arm 伺服器市占年底有望破 60%",
+          "link": "https://technews.tw/2026/12/02/aws-graviton5-arm/",
+          "date": "2026-12-02 10:04",
+          "summary": "亞馬遜旗下雲端服務業者 AWS 持續擴大自研處理器布局，推出搭載 Arm 架構 Graviton5 處理器的全 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "DeepSeek 開源昇騰推理程式碼，軟硬整合助攻中國 AI 轉向本土算力",
+          "link": "https://technews.tw/2026/12/02/deepseek-open-sources-code-to-run-ai-models-on-huawei-chips-amid-us-nvidia-scrutiny/",
+          "date": "2026-12-02 10:00",
+          "summary": "中國人工智慧新創 DeepSeek 1 日宣布，開源 DeepInfer 推理框架的最佳化程式碼，讓最新 De [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "黃仁勳赴聽證會免驚！多頭總司令張錫喊台股落入委屈價 2027 年拚 6 萬",
+          "link": "https://finance.technews.tw/2026/12/02/price-of-injustice/",
+          "date": "2026-12-02 09:56",
+          "summary": "兆豐證券今日舉辦年度投資論壇，面對近期台股高檔震盪、市場對輝達（NVIDIA）執行長黃仁勳赴美國國會閉門訪談及 [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "精湛印度訂單助 11 月營收增 34.5%！明年子公司再添中國被動元件業務",
           "link": "https://finance.technews.tw/2026/12/02/fastener-sorting-machine/",
@@ -306,34 +334,6 @@
           "date": "2026-12-02 06:50",
           "summary": "電影〈大賣空〉（The Big Short）主角原型、曾成功預測 2008 年金融海嘯的知名投資人艾斯曼（St [&#8230;]",
           "comments": ""
-        },
-        {
-          "title": "不到 6 小時、成本僅 50 美元，OpenAI 最新模型全自動攻破英國最難網路演練場",
-          "link": "https://infosecu.technews.tw/2026/12/02/openai-latest-model-hacks-uk-secure-network/",
-          "date": "2026-12-02 06:40",
-          "summary": "英國政府支持的人工智慧安全研究機構指出，OpenAI 最新模型在未經人工協助的情況下，成功破解該機構設計的高強 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "從空戰到對地打擊，波音 MQ-28「幽靈蝙蝠」首度投彈",
-          "link": "https://technews.tw/2026/12/02/boeings-mq-28-successfully-drop-sdb-i-bomb/",
-          "date": "2026-12-02 06:34",
-          "summary": "波音昨日宣布，與澳洲共同研發的 MQ-28「幽靈蝙蝠」（Ghost Bat）協同作戰飛機（CCA）已在美國加州 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "ChatGPT 滿四週年，奧特曼：2027 年 AI 將迎新文藝復興",
-          "link": "https://technews.tw/2026/12/02/chatgpt-4th-anniversary-altman-ai-renaissance-2027/",
-          "date": "2026-12-02 06:30",
-          "summary": "人工智慧（AI）聊天機器人 ChatGPT 問世滿 4 週年，OpenAI 執行長奧特曼（Sam Altman [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "SpaceX 掀太空太陽能商機，台廠機會在哪裡？",
-          "link": "https://technews.tw/2026/12/02/spacex-space-solar-business-taiwan-opportunities/",
-          "date": "2026-12-02 06:21",
-          "summary": "輝達 12 月 1 日宣布，與 SpaceX 共同設計專為軌道資料中心打造的 AI 運算系統 Kyber Ga [&#8230;]",
-          "comments": ""
         }
       ]
     },
@@ -341,6 +341,20 @@
       "name": "半導體",
       "site": "https://technews.tw/category/semiconductor/",
       "items": [
+        {
+          "title": "AWS 擴大自研 Graviton5 布局，促 Arm 伺服器市占年底有望破 60%",
+          "link": "https://technews.tw/2026/12/02/aws-graviton5-arm/",
+          "date": "2026-12-02 10:04",
+          "summary": "亞馬遜旗下雲端服務業者 AWS 持續擴大自研處理器布局，推出搭載 Arm 架構 Graviton5 處理器的全 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "黃仁勳赴聽證會免驚！多頭總司令張錫喊台股落入委屈價 2027 年拚 6 萬",
+          "link": "https://finance.technews.tw/2026/12/02/price-of-injustice/",
+          "date": "2026-12-02 09:56",
+          "summary": "兆豐證券今日舉辦年度投資論壇，面對近期台股高檔震盪、市場對輝達（NVIDIA）執行長黃仁勳赴美國國會閉門訪談及 [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "Google 駁斥出售 TPU 導致落後說，強調持續投入 AI 研發",
           "link": "https://technews.tw/2026/12/02/google-denies-tpu-sales-put-it-at-a-disadvantage/",
@@ -409,20 +423,6 @@
           "link": "https://technews.tw/2026/12/02/us-lawmaker-jensen-huang-naive-china-challenge/",
           "date": "2026-12-02 06:20",
           "summary": "輝達執行長黃仁勳因婚外情風波引發國安疑慮，1 日赴美國國會閉門約談長達約 12 小時。議員會後表示，黃仁勳對中 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "美議員：黃仁勳承認知悉晶片轉運中國，未說明是否含輝達",
-          "link": "https://technews.tw/2026/12/02/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials/",
-          "date": "2026-12-02 06:10",
-          "summary": "美國聯邦眾議員米克斯表示，輝達執行長黃仁勳今天在國會閉門約談中告訴議員，他知道有晶片遭轉運至中國，但未具體說明 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "美光 1γ 製程 64GB DDR5 記憶體開始送樣，速度直衝 9,200MT/s、鎖定新世代 AI PC 平台",
-          "link": "https://technews.tw/2026/12/02/microns-1%ce%b3-ddr5-modules-now-sampling/",
-          "date": "2026-12-02 06:00",
-          "summary": "美光（Micron）開始送樣以 1γ 製程生產的 64GB DDR5 用戶端記憶體模組，首發 8,000 MT [&#8230;]",
           "comments": ""
         }
       ]
