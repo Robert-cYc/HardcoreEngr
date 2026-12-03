@@ -1,16 +1,65 @@
 {
-  "updated": "2026-12-03 14:10",
+  "updated": "2026-12-03 21:33",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
-          "title": "Stop It. Just Stop It",
-          "link": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-          "date": "2026-12-03 12:40",
+          "title": "Prelude 9B open European model",
+          "link": "https://openeurollm.eu/blog/prelude-announcement",
+          "date": "2026-12-03 17:32",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50744748"
+          "comments": "https://news.ycombinator.com/item?id=50749376"
+        },
+        {
+          "title": "NixOS 26.11",
+          "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+          "date": "2026-12-03 19:24",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50751083"
+        },
+        {
+          "title": "How Far Behind Are Open-Weight Models?",
+          "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "date": "2026-12-03 16:22",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50748168"
+        },
+        {
+          "title": "Rex is now available to everyone",
+          "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "date": "2026-12-03 17:20",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50749139"
+        },
+        {
+          "title": "Post-quantum key exchange in Tailscale v1.106",
+          "link": "https://tailscale.com/blog/pqc-key-exchange",
+          "date": "2026-12-03 18:29",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50750276"
+        },
+        {
+          "title": "Laravel for COBOL",
+          "link": "https://github.com/pihedy/laravel-cobol",
+          "date": "2026-12-03 16:37",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50748433"
+        },
+        {
+          "title": "Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency (2024)",
+          "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+          "date": "2026-12-03 20:15",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50751763"
+        },
+        {
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+          "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "date": "2026-12-03 15:52",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50747624"
         },
         {
           "title": "Cloudflare will be fully post-quantum in 2027",
@@ -20,74 +69,25 @@
           "comments": "https://news.ycombinator.com/item?id=50744609"
         },
         {
-          "title": "Why is \"Will Jesus Christ return\" a Polymarket bet?",
-          "link": "https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/",
-          "date": "2026-12-03 13:15",
+          "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+          "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+          "date": "2026-12-03 20:30",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50745141"
+          "comments": "https://news.ycombinator.com/item?id=50751970"
         },
         {
-          "title": "All Software Sucks",
-          "link": "https://harmful.cat-v.org/software/",
-          "date": "2026-12-03 13:16",
+          "title": "Redmond WA Police secretly implemented AI mass surveillance",
+          "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+          "date": "2026-12-03 20:58",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50745164"
+          "comments": "https://news.ycombinator.com/item?id=50752383"
         },
         {
-          "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
-          "link": "https://github.com/hyscaler/HyScribe",
-          "date": "2026-12-03 12:28",
+          "title": "Launching S3 Wormhole",
+          "link": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+          "date": "2026-12-02 21:15",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50744619"
-        },
-        {
-          "title": "NSA advises immediate transition to post-quantum cryptography",
-          "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-          "date": "2026-12-02 15:52",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50730738"
-        },
-        {
-          "title": "Anatomy of an AI Kill Chain",
-          "link": "https://ai-killchain.airwars.org",
-          "date": "2026-12-03 08:18",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50742477"
-        },
-        {
-          "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
-          "link": "https://data.yappman.com/shelf-price-index/",
-          "date": "2026-12-03 10:23",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50743564"
-        },
-        {
-          "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-          "link": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
-          "date": "2026-12-03 08:07",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50742379"
-        },
-        {
-          "title": "Transferring Human Thoughts into Qwen",
-          "link": "https://ruxytrace.com/research/thought-transfer/",
-          "date": "2026-12-03 13:20",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50745210"
-        },
-        {
-          "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
-          "link": "https://github.com/someben/dungeon-bang",
-          "date": "2026-11-30 21:42",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50706875"
-        },
-        {
-          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-          "date": "2026-12-02 21:26",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50736464"
+          "comments": "https://news.ycombinator.com/item?id=50736311"
         }
       ]
     },
@@ -96,20 +96,20 @@
       "site": "https://edition.cnn.com/business/tech",
       "items": [
         {
-          "title": "‘Do not ignore this’: World’s biggest tech, AI firms urge adoption of advanced encryption",
-          "link": "https://edition.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl",
+          "title": "Who’s who in the Nvidia scandal and what we know about what’s happened",
+          "link": "https://edition.cnn.com/2026/11/13/business/nvidia-jensen-huang-affair-fallout-vis",
+          "date": "2026-11-13",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
+        {
+          "title": "Don’t panic, but this is not a drill: AI is upending everything we knew about data security",
+          "link": "https://edition.cnn.com/2026/12/03/business/quantum-ai-security",
           "date": "2026-12-03",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
-          "title": "Gen Z are treating themselves this holiday season, with more interest in luxury",
-          "link": "https://edition.cnn.com/2026/12/03/economy/gen-z-millennials-holiday-spending",
-          "date": "2026-12-03",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "What the interrogation of Jensen Huang is really all about",
-          "link": "https://edition.cnn.com/2026/12/03/business/china-us-ai-race-jensen-huang-nvidia",
+          "title": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto",
+          "link": "https://edition.cnn.com/2026/12/03/investing/bitcoin-crypto-ai-cryptography",
           "date": "2026-12-03",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
