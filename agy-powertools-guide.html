@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agy Powertools 完全實戰指南：Google Antigravity 2.0 開源原生介面與功能增強外掛深度解析、安裝教學與進階配置 — "AI" 硬核工程師</title>
+  <link rel="icon" href="data:,⚡">
+  <meta name="description" content="全方位深度解析專為 Google Antigravity 2.0 打造的開源原生介面增強外掛 Agy Powertools（v2.19.16）。詳解無侵入式本地 CDP 與唯讀 SQLite/JSONL 架構、13 種多語系介面、雙環額度與上下文拆解、53 週本地用量看板、會話分支與原位編輯、多帳號 Keyring 隔離、免 TUN 獨立代理、SSH/WSL2 遠端支援、MCP 子代理與 WebGL 流光動效，並提供 Windows / macOS / Linux 完整安裝與卸載教學。">
+  <link rel="canonical" href="https://ai-hardcore-engineer.com/agy-powertools-guide.html">
+  <meta property="og:title" content="Agy Powertools 完全實戰指南：Google Antigravity 2.0 開源原生介面與功能增強外掛深度解析、安裝教學與進階配置 — &quot;AI&quot; 硬核工程師">
+  <meta property="og:description" content="深入掌握 Agy Powertools：13 語系在地化、上下文與雙環額度監控、會話分支、多帳號切換、免 TUN 代理、SSH/WSL2 支援與完整安裝教學。內建互動指令產生器與 UI 模擬器。">
+  <meta property="og:url" content="https://ai-hardcore-engineer.com/agy-powertools-guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="./images/agy-powertools-guide.jpg">
+  <meta property="og:site_name" content="&quot;AI&quot; 硬核工程師">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Agy Powertools 完全實戰指南：Google Antigravity 2.0 開源原生增強外掛">
+  <meta name="twitter:description" content="Google Antigravity 2.0 必裝開源增強外掛 Agy Powertools 功能全景、無侵入架構與 Windows/macOS/Linux 安裝教學。">
+  <meta name="twitter:image" content="./images/agy-powertools-guide.jpg">
+  <script>if(localStorage.getItem('theme')==='dark'||(!localStorage.getItem('theme')&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark-mode');</script>
+  <link rel="alternate" type="application/rss+xml" title="AI 硬核工程師 RSS" href="https://ai-hardcore-engineer.com/feed.xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="./css/style.css">
+
+  <style>
+    .article-hero { text-align: center; padding: 3.5rem 0 2rem; }
+    .article-hero h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 1rem; letter-spacing: -0.02em; line-height: 1.28; }
+    .article-hero .article-meta { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.6rem; color: var(--text-muted); font-size: 1.05rem; margin-bottom: 1.8rem; }
+    .hero-image-wrap { position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 32px rgba(0,0,0,0.2); border: 1px solid var(--border); margin-bottom: 2.2rem; }
+    .hero-image-wrap img { width: 100%; max-height: 520px; object-fit: cover; display: block; }
+    .article-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; justify-content: center; margin-bottom: 1.5rem; }
+    .tag { background: var(--bg-alt); border: 1px solid var(--border); padding: 0.25rem 0.75rem; border-radius: 6px; font-size: 0.85rem; color: var(--text-muted); }
+    .article-body { max-width: 66em; margin: 0 auto; line-height: 1.88; font-size: 1.05rem; }
+    .article-body h2 { font-size: 2.15rem; font-weight: 700; margin: 3.2rem 0 1.2rem; padding-bottom: 0.6rem; border-bottom: 2px solid var(--border); display: flex; align-items: center; gap: 0.6rem; }
+    .article-body h3 { font-size: 1.55rem; font-weight: 600; margin: 2.2rem 0 0.9rem; color: var(--text); }
+    .article-body h4 { font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.6rem; color: var(--text); }
+    .article-body p { margin-bottom: 1.25rem; }
+    .article-body code { font-family: "Fira Code", "SF Mono", Consolas, monospace; background: var(--bg-alt); padding: 0.2rem 0.45rem; border-radius: 4px; font-size: 0.94em; color: #8b5cf6; border: 1px solid var(--border); }
+    .dark-mode .article-body code { color: #c4b5fd; }
+    .article-body pre { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px; padding: 1.2rem; overflow-x: auto; margin: 1.6rem 0; position: relative; }
+    .article-body pre code { background: none; padding: 0; border: none; color: var(--text); font-size: 0.92rem; }
+    .article-body blockquote { border-left: 4px solid #8b5cf6; background: var(--bg-alt); padding: 1.1rem 1.6rem; margin: 1.8rem 0; border-radius: 0 10px 10px 0; }
+    .article-body ul, .article-body ol { margin: 1.2rem 0; padding-left: 2rem; }
+    .article-body li { margin-bottom: 0.6rem; line-height: 1.75; }
+
+    /* Tables */
+    .table-container { width: 100%; overflow-x: auto; margin: 2rem 0; border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,0.04); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 860px; }
+    .article-body th, .article-body td { padding: 0.85rem 1.1rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .article-body th { font-weight: 700; color: var(--text); background: var(--bg-alt); white-space: nowrap; position: sticky; top: 0; z-index: 2; }
+    .article-body tr:hover td { background: rgba(139, 92, 246, 0.04); }
+
+    .badge-pill { display: inline-block; padding: 0.25rem 0.65rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
+    .badge-purple { background: #f3e8ff; color: #6b21a8; border: 1px solid rgba(168, 85, 247, 0.4); }
+    .badge-blue { background: #dbeafe; color: #1e40af; border: 1px solid rgba(59, 130, 246, 0.4); }
+    .badge-emerald { background: #dcfce7; color: #15803d; border: 1px solid rgba(16, 185, 129, 0.4); }
+    .badge-amber { background: #fef3c7; color: #92400e; border: 1px solid rgba(245, 158, 11, 0.4); }
+    .badge-cyan { background: #cffafe; color: #0e7490; border: 1px solid rgba(6, 182, 212, 0.4); }
+    
+    .dark-mode .badge-purple { background: #581c87; color: #e9d5ff; border-color: #a855f7; }
+    .dark-mode .badge-blue { background: #1e3a8a; color: #bfdbfe; border-color: #3b82f6; }
+    .dark-mode .badge-emerald { background: #064e3b; color: #a7f3d0; border-color: #10b981; }
+    .dark-mode .badge-amber { background: #78350f; color: #fde68a; border-color: #f59e0b; }
+    .dark-mode .badge-cyan { background: #164e63; color: #a5f3fc; border-color: #06b6d4; }
+
+    /* Quick TOC */
+    .quick-nav-box { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem 1.8rem; margin: 2.2rem 0; }
+    .quick-nav-title { font-size: 1.15rem; font-weight: 700; margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem; color: var(--text); }
+    .quick-nav-list { list-style: none; padding-left: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.6rem 1.5rem; }
+    .quick-nav-list li a { color: var(--text-muted); text-decoration: none; font-size: 0.95rem; display: flex; align-items: center; gap: 0.4rem; transition: color 0.2s ease, transform 0.2s ease; }
+    .quick-nav-list li a:hover { color: #8b5cf6; transform: translateX(3px); }
+    .dark-mode .quick-nav-list li a:hover { color: #c4b5fd; }
+
+    /* Feature Grid */
+    .feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem; margin: 2rem 0; }
+    .feat-card { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; border-top: 4px solid #8b5cf6; transition: transform 0.2s, box-shadow 0.2s; }
+    .feat-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(139, 92, 246, 0.12); }
+    .feat-card.blue { border-top-color: #3b82f6; }
+    .feat-card.emerald { border-top-color: #10b981; }
+    .feat-card.amber { border-top-color: #f59e0b; }
+    .feat-card.cyan { border-top-color: #06b6d4; }
+    .feat-card.pink { border-top-color: #ec4899; }
+    .feat-title { font-size: 1.2rem; font-weight: 700; margin: 0 0 0.5rem; color: var(--text); }
+    .feat-desc { font-size: 0.93rem; color: var(--text-muted); margin: 0; line-height: 1.65; }
+
+    /* Interactive Cards */
+    .interactive-card { background: var(--bg-alt); border: 2px solid #8b5cf6; border-radius: 14px; padding: 2rem; margin: 2.8rem 0; box-shadow: 0 8px 30px rgba(139, 92, 246, 0.12); }
+    .interactive-header { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.2rem; }
+    .interactive-badge { background: #8b5cf6; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 6px; letter-spacing: 0.05em; text-transform: uppercase; }
+    .interactive-title { font-size: 1.45rem; font-weight: 700; margin: 0; color: var(--text); }
+    .interactive-desc { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.6; }
+
+    .ctrl-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.1rem; align-items: center; }
+    .ctrl-btn { padding: 0.55rem 1rem; border-radius: 8px; border: 1.5px solid var(--border); background: var(--bg); color: var(--text); font-size: 0.88rem; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+    .ctrl-btn:hover { border-color: #8b5cf6; color: #8b5cf6; }
+    .ctrl-btn.active { background: #8b5cf6; color: #fff; border-color: #8b5cf6; box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3); }
+
+    .code-wrap { position: relative; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: #0c1017; }
+    .copy-btn { position: absolute; top: 10px; right: 10px; background: rgba(139, 92, 246, 0.25); border: 1px solid rgba(196, 181, 253, 0.45); color: #e2e8f0; padding: 0.35rem 0.8rem; border-radius: 6px; font-size: 0.8rem; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+    .copy-btn:hover { background: #8b5cf6; color: #fff; }
+
+    /* Composer Border Beam & Dual-Ring Preview */
+    .composer-stage { background: #090d16; border-radius: 14px; padding: 1.8rem; border: 1px solid #1e293b; color: #e2e8f0; }
+    .beam-shell { position: relative; border-radius: 14px; padding: 3px; overflow: hidden; margin-bottom: 1.2rem; }
+    .beam-spinner { position: absolute; inset: -120%; animation: spinBeam 3s linear infinite; }
+    @keyframes spinBeam { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .beam-inner { position: relative; background: #111827; border-radius: 11px; padding: 1.1rem 1.3rem; z-index: 2; }
+    .composer-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 0.9rem; padding-top: 0.8rem; border-top: 1px solid rgba(255,255,255,0.08); font-family: "Fira Code", monospace; font-size: 0.82rem; }
+    .gauge-group { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; }
+    .slider-panel { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; margin-top: 1.2rem; background: var(--bg); padding: 1.1rem; border-radius: 10px; border: 1px solid var(--border); }
+    .slider-panel label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.35rem; color: var(--text); }
+    .slider-panel input[type="range"] { width: 100%; accent-color: #8b5cf6; }
+  </style>
+</head>
+<body>
+
+  <!-- =============== Header =============== -->
+  <header class="site-header" id="top">
+    <div aria-hidden="true" class="waves">
+      <canvas id="wave-canvas"></canvas>
+    </div>
+    <div class="container header-inner">
+      <div class="logo">
+        <div>"AI" 硬核工程師</div>
+        <div class="tagline">Talk is cheap. Show me the code</div>
+      </div>
+      <button aria-expanded="false" aria-label="選單" class="menu-toggle"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <a href="./index.html">首頁</a>
+        <a href="./tech-news.html">科技新知</a>
+        <a class="active" href="./articles.html">文章</a>
+        <a href="./about.html">關於</a>
+        <a aria-label="搜尋" class="nav-search-toggle" href="#">🔍</a>
+        <a aria-label="切換深淺色模式" class="theme-toggle" href="#" id="theme-toggle">🌙</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =============== Search Overlay =============== -->
+  <div class="search-overlay">
+    <div class="search-container">
+      <input autocomplete="off" placeholder="搜尋文章..." type="text"/>
+      <div class="search-results"></div>
+      <div class="search-close">按 Esc 關閉</div>
+    </div>
+  </div>
+
+  <main class="container">
+    <article class="article-container">
+      
+      <!-- Hero Header -->
+      <header class="article-hero">
+        <span class="badge-pill badge-purple" style="font-size: 0.9rem; padding: 0.35rem 1rem; margin-bottom: 1.2rem;">GOOGLE ANTIGRAVITY 2.0 · OPEN-SOURCE PLUGIN</span>
+        <h1>Agy Powertools 完全實戰指南：Google Antigravity 2.0 開源原生介面與功能增強外掛深度解析、安裝教學與進階配置</h1>
+        <div class="article-meta">
+          <span>📅 2026-12-05</span>
+          <span>•</span>
+          <span>⏱️ 38 分鐘深度閱讀</span>
+          <span>•</span>
+          <span>✍️ 作者："AI" 硬核工程師</span>
+        </div>
+
+        <div class="article-tags">
+          <span class="tag">Agy Powertools</span>
+          <span class="tag">Google Antigravity 2.0</span>
+          <span class="tag">本地 CDP 掛載</span>
+          <span class="tag">13 國語系</span>
+          <span class="tag">雙環額度監控</span>
+          <span class="tag">會話分支</span>
+          <span class="tag">免 TUN 代理</span>
+          <span class="tag">MCP 子代理</span>
+        </div>
+
+        <div class="hero-image-wrap">
+          <img src="./images/agy-powertools-guide.jpg" alt="Agy Powertools Google Antigravity 2.0 開源原生介面增強外掛架構圖" width="1200" height="630">
+        </div>
+      </header>
+
+      <!-- Quick TOC Box -->
+      <section class="quick-nav-box">
+        <div class="quick-nav-title">
+          <span>📑</span> 本文核心目錄導覽 (Quick Navigation)
+        </div>
+        <ul class="quick-nav-list">
+          <li><a href="#sec-1"><span>01.</span> 什麼是 Agy Powertools？無侵入式架構原理</a></li>
+          <li><a href="#sec-2"><span>02.</span> 核心功能全景：從 13 語系到雙環額度監控</a></li>
+          <li><a href="#sec-3"><span>03.</span> 進階工作流：會話分支、多帳號與免 TUN 代理</a></li>
+          <li><a href="#sec-4"><span>04.</span> 實驗性 AI 引擎：MCP 子代理、翻譯與 WebGL 流光</a></li>
+          <li><a href="#sec-5"><span>05.</span> 完整安裝教學（Agent 一鍵安裝 & CLI 命令列）</a></li>
+          <li><a href="#sec-6"><span>06.</span> 六大設定分頁、環境變數與資料路徑速查</a></li>
+          <li><a href="#sec-7"><span>07.</span> 互動工具箱：安裝指令產生器與 Composer 模擬器</a></li>
+          <li><a href="#sec-8"><span>08.</span> 應用內熱更新、卸載保留設定與安全邊界</a></li>
+        </ul>
+      </section>
+
+      <!-- Article Body -->
+      <div class="article-body">
+
+        <!-- SECTION 1 -->
+        <h2 id="sec-1">一、什麼是 Agy Powertools？無侵入式 Sidecar 架構原理</h2>
+
+        <p><strong>Agy Powertools</strong>（GitHub 開源專案：<a href="https://github.com/WhiteBr1ck/agy-powertools" target="_blank" rel="noopener"><code>WhiteBr1ck/agy-powertools</code></a>，MIT 授權，最新穩定版 <code>v2.19.16</code>）是專為 <strong>Google Antigravity 2.0</strong> 獨立桌面端打造的開源原生介面與功能增強外掛。</p>
+
+        <p>許多重度使用 Antigravity 2.0 進行大型專案開發的工程師，常會遇到幾個原生痛點：介面缺乏繁體中文／多語系、看不到精確的 5 小時與每週剩餘額度、無法得知 Prompt Cache 是否異常失效、長對話想從某一輪無損「開分支（Fork）」實驗不同方案卻無從下手，或是多帳號與公司內網代理切換不便。Agy Powertools 正是為了徹底補齊這些高階工程師需求而生。</p>
+
+        <blockquote>
+          <strong>核心設計哲學——安全、無侵入、零 Patch：</strong><br>
+          不同於坊間直接反編譯或修改 Electron <code>app.asar</code> 的破解型外掛，Agy Powertools 透過 <strong>本地除錯介面（Local CDP / Debugging Port）+ 背景 Sidecar 進程</strong> 掛載至 Antigravity 2.0 內部，並以<strong>唯讀模式（Read-Only）</strong>解析本地 SQLite 與 JSONL 會話紀錄。它<strong>絕不修改主程式安裝檔，也不開啟外部網頁</strong>，即便官方頻繁推送 Antigravity 新版更新，也能確保本機資料安全無損。
+        </blockquote>
+
+        <pre><code class="language-text">[Google Antigravity 2.0 桌面端 (Electron / v2.33+)]
+       │                                      │
+       │ Local CDP (DevToolsActivePort)       │ Read-Only SQLite / JSONL
+       ▼                                      ▼
+┌──────────────────────────────────────────────────────────┐
+│            Agy Powertools Sidecar (Node.js ≥ 22.13)      │
+│  • 13 語系 TreeWalker DOM 在地化（不動程式碼與聊天正文）    │
+│  • 上下文/快取/TTFT 遙測與 53 週本地用量看板               │
+│  • OS 原生 Keyring 多帳號憑證隔離 & 免 TUN 獨立代理         │
+│  • MCP 子代理橋接（Codex / OpenAI / Anthropic / Gemini）  │
+└──────────────────────────────────────────────────────────┘</code></pre>
+
+        <!-- SECTION 2 -->
+        <h2 id="sec-2">二、核心功能全景：從 13 語系到雙環額度與本地看板</h2>
+
+        <div class="feat-grid">
+          <div class="feat-card">
+            <h3 class="feat-title">🌐 13 種原生介面語系</h3>
+            <p class="feat-desc">支援繁體中文、簡體中文、英、法、日、韓、德、西、俄、越、巴西葡、土、泰等 13 國語系，覆蓋側欄、選單、權限彈窗、設定頁與 Swarm 面板；絕不改動聊天正文與程式碼，並支援 <code>custom-i18n.json</code> 自訂詞典熱重載。</p>
+          </div>
+          <div class="feat-card blue">
+            <h3 class="feat-title">🎯 上下文、速度與雙環額度</h3>
+            <p class="feat-desc">輸入框旁即時顯示上下文拆解圓環（含本步快取複用、壓縮次數）、近期吞吐折線圖（TPS）、首字延遲（<code>TTFT P50/P90</code>）與參考費用；可選開啟「5 小時 + 每週限額」同心雙環與輸入框外框額度光環。</p>
+          </div>
+          <div class="feat-card emerald">
+            <h3 class="feat-title">📊 本地用量看板與 53 週熱力圖</h3>
+            <p class="feat-desc">左側欄新增 <code>Powertools</code> 面板（支援標題列快捷浮窗），合併桌面端與 <code>agy</code> CLI 紀錄；提供 53 週貢獻熱力圖、16 種主流幣別即時匯率（含 TWD/USD/JPY）、模型健康度與短間隔異常掉快取標紅。</p>
+          </div>
+          <div class="feat-card cyan">
+            <h3 class="feat-title">📐 類 Codex 緊湊排版與全文檢索</h3>
+            <p class="feat-desc">保留原字號並將行高收緊至 <code>1.4</code>，提升程式碼閱讀密度；可選開啟 Agent 階段回報並於完成後摺疊；強化原生放大鏡搜尋，同步檢索歷史對話正文、程式碼區塊與終端指令並一鍵跳轉輪次。</p>
+          </div>
+          <div class="feat-card amber">
+            <h3 class="feat-title">🧭 右側概覽強化與未讀提醒</h3>
+            <p class="feat-desc">即時解析原生步驟清單，呈現 3D 粒子球、20 點陣進度條、可折疊帳號額度與單行子代理統計，支援窄視窗圖釘固定；背景會話完成時於視窗與工作列標題顯示 <code>(N)</code> 未讀計數。</p>
+          </div>
+          <div class="feat-card pink">
+            <h3 class="feat-title">📝 匯出 Markdown 與輸入效率</h3>
+            <p class="feat-desc">側欄右鍵一鍵匯出 Markdown（可選附帶工具呼叫與思考過程）或複製對話路徑；支援超長純文字貼上自動轉 <code>.txt</code> 附件（最高 32 MiB）、拖曳 &gt;20 MB 檔案轉原生引用、拖曳資料夾建專案與檔案右鍵 <code>#L:C</code> 行號跳轉。</p>
+          </div>
+        </div>
+
+        <!-- SECTION 3 -->
+        <h2 id="sec-3">三、進階工程工作流：會話分支、多帳號、免 TUN 代理與 SSH/WSL2</h2>
+
+        <h3>1. 無損會話分支（Branch Session）與原位編輯重發</h3>
+        <p>在進行複雜重構或架構探索時，最怕 AI 走偏污染了前 15 輪的黃金上下文。Agy Powertools 內建 <code>branch-session</code> 能力與原生介面按鈕：</p>
+        <ul>
+          <li><strong>任意節點開分支</strong>：可從任一歷史回答或選單無損複製完整本地 Transcript（包含含子代理的會話）分支出獨立新對話，平行測試不同技術方案。</li>
+          <li><strong>原位訊息編輯</strong>：點擊已發送的訊息，直接在原位使用原生輸入框修改並重新提交；若任務正在執行或等待審批，系統會智慧攔截以防止意外中斷當前任務。</li>
+        </ul>
+
+        <h3>2. 多帳號本地隔離切換（預設關閉）</h3>
+        <p>基於作業系統原生憑證庫（Windows 憑證管理員 <code>AgyWinCred</code>、macOS Keychain 鑰匙圈、Linux Secret Service）在本機安全隔離多個 Google 帳號憑證：</p>
+        <ul>
+          <li>集中檢視所有帳號的 5 小時與每週剩餘額度。</li>
+          <li><strong>額度耗盡自動切號</strong>：可設定觸發額度分組（<code>any</code> / <code>active</code> / <code>gemini</code> / <code>claude</code>），並在 5% 預檢與耗盡複核通過後自動切換至有餘額的候選帳號。</li>
+        </ul>
+
+        <h3>3. 免 TUN 獨立代理（預設關閉）</h3>
+        <p>在企業內網或特殊網路環境下，不需要開啟會影響整台電腦的全局 TUN 虛擬網卡。可單獨為 Antigravity 設定 HTTP / SOCKS5 / HTTPS 代理，內建<strong>一鍵自動偵測本機代理、連通性測試與強制 HTTP/1.1</strong>，並會自動將代理環境變數注入子進程。</p>
+
+        <h3>4. SSH 遠端開發、WSL2 與多裝置用量同步</h3>
+        <ul>
+          <li><strong>SSH 遠端零安裝</strong>：當 Antigravity 桌面端連線至 SSH 遠端視窗時，Powertools 直接於本機解析遠端會話與 TPS／上下文用量，<strong>完全不需要在遠端 Linux 伺服器安裝外掛</strong>。</li>
+          <li><strong>Windows + WSL2 適配</strong>：自動處理跨系統 CDP 連線（相容 NAT 與 Mirrored 網路模式）、憑證隔離與優雅重啟。</li>
+          <li><strong>多裝置用量彙整</strong>：可透過共享目錄或 SSH 彙整多台開發機的 Token 與費用統計（嚴格僅同步聚合統計，<strong>絕不同步任何聊天正文</strong>），並支援家庭組共享額度池計算與隱私脫敏匯出。</li>
+        </ul>
+
+        <!-- SECTION 4 -->
+        <h2 id="sec-4">四、實驗性 AI 進階功能（Beta）與 WebGL 流光動效</h2>
+
+        <h3>1. 子代理（Powertools Subagent via MCP）與四協定供應商管理</h3>
+        <p>在「設定 → 進階功能」中，可設定相容 <strong>OpenAI / OpenAI Responses / Anthropic / Gemini</strong> 四大協定的自訂模型供應商（相容 <code>http://</code> 與 <code>https://</code>），並啟用以下強大能力：</p>
+        <ul>
+          <li><strong>官方 MCP 子代理委派</strong>：將本地程式碼庫分析或平行修改任務委派給本機 <strong>OpenAI Codex CLI</strong> 或自訂供應商模型，支援按目前會話隔離、劃詞引用追問、原生摺疊工具群組、四協定 SSE 串流輸出、自動上下文壓縮、停靠側欄與全螢幕工作區。</li>
+          <li><strong>思維過程雙語翻譯</strong>：將模型思考摺疊塊即時翻譯為當前介面語言（內建免登入免費翻譯或指定自訂 AI 模型），保留程式碼區塊與變數識別字，支援僅譯文或雙語對照。</li>
+          <li><strong>新會話標題自動翻譯 &amp; Tab 意圖預測</strong>：自動將新建外語對話標題翻成母語；當主輸入框空閒時，於行內提供下一步續寫建議，按 <code>Tab</code> 一鍵填入。</li>
+        </ul>
+
+        <h3>2. 沒什麼用但超帥的 WebGL SDF 流光動效（預設關閉）</h3>
+        <ul>
+          <li><strong>工作時輸入框流光（Border Beam）</strong>：基於圓角矩形有號距離場（SDF）的輕量 WebGL 著色器。當 Agent 運行時沿輸入框邊框等速旋轉流光，結束後平滑淡出並<strong>完全停止渲染（閒置零 GPU 佔用）</strong>；內建 <code>Gemini</code>、<code>極光</code>、<code>炫彩</code>、<code>霓虹</code>、<code>主題色</code>、<code>額度色</code> 6 套配色與 <code>0.25x - 2.0x</code> 調速。</li>
+          <li><strong>側欄運行中會話流光</strong>：提供「底部掃光」、「內發光脈衝」與「外光暈脈衝」3 種動效，當背景任務進入「等待使用者確認」狀態時自動切換為醒目<strong>琥珀色</strong>。</li>
+        </ul>
+
+        <!-- SECTION 5 -->
+        <h2 id="sec-5">五、完整安裝與使用教學（Windows / macOS / Linux / WSL2）</h2>
+
+        <h3>系統前置需求</h3>
+        <ul>
+          <li><strong>Google Antigravity 2.0</strong>：版本 <code>2.33+</code>（建議最新 <code>2.37 / 2.38+</code>），並已至少啟動過一次。</li>
+          <li><strong>執行環境</strong>：優先使用本機 <code>Node.js &gt;= 22.13</code>；若未安裝，安裝器會自動回退使用 Antigravity 客戶端自帶的 <code>agy-node</code>，<strong>全程無需 <code>npm install</code>，亦無需系統管理員權限</strong>。</li>
+        </ul>
+
+        <h3>方式一：直接交給 Agent 自動安裝（官方最推薦）</h3>
+        <p>只需把以下這段標準指令直接貼給 Antigravity（或其他具備本地命令執行權限的 Agent），Agent 就會自動讀取文件、選擇正確安裝器並保留你現有的設定與聊天紀錄：</p>
+
+        <pre><code class="language-text">請幫我安裝 Agy Powertools：https://github.com/WhiteBr1ck/agy-powertools 。先閱讀 README 和 docs/INSTALL_AGENT.md，使用專案提供的統一安裝器，優先使用已有 Node.js 或 Antigravity 自帶運行環境。保留其他外掛、帳戶設定和聊天紀錄，不要強制退出目前客戶端。安裝後核對版本並告訴我結果；需要重啟時最後提醒我。</code></pre>
+
+        <h3>方式二：命令列手動安裝</h3>
+        <p>前往 <a href="https://github.com/WhiteBr1ck/agy-powertools/releases" target="_blank" rel="noopener">GitHub Releases</a> 下載最新 ZIP 解壓縮（或 <code>git clone https://github.com/WhiteBr1ck/agy-powertools.git</code>），進入專案資料夾後依作業系統執行：</p>
+
+        <pre><code class="language-powershell"># Windows (PowerShell)
+powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1</code></pre>
+
+        <pre><code class="language-bash"># macOS / Linux / WSL2
+sh ./install.sh
+
+# 或透過 curl 一鍵遠端執行 (macOS / Linux)
+bash &lt;(curl -sSL https://raw.githubusercontent.com/WhiteBr1ck/agy-powertools/main/install.sh)</code></pre>
+
+        <blockquote>
+          <strong>啟動與 macOS 特別說明：</strong>
+          <ul>
+            <li>覆蓋安裝會<strong>自動保留既有個人設定</strong>，且不會強制關閉正在執行的 Antigravity。待目前任務完成後手動重啟 Antigravity，左側導覽列出現 <strong>Powertools</strong> 圖示即代表安裝成功！</li>
+            <li><strong>macOS 平台</strong>：正常開啟原版 Antigravity 時若未偵測到除錯端口，外掛會自動帶參數重啟一次生效；你也可以在「設定 → 系統與維護」中建立 <code>~/Applications/Antigravity (Powertools).app</code> 直啟圖示。</li>
+          </ul>
+        </blockquote>
+
+        <!-- SECTION 6 -->
+        <h2 id="sec-6">六、六大設定分頁、環境變數與本機資料目錄速查</h2>
+
+        <p>所有開關都整理在 <strong>Powertools → 設定</strong> 的 6 大分頁中，支援跨組即時搜尋、JSON 設定匯出／匯入（自動排除帳號金鑰與代理憑證）：</p>
+
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>設定分頁</th>
+                <th>核心功能與代表設定項</th>
+                <th>預設狀態 / 備註</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="badge-pill badge-purple">1. 常规与外观</span></td>
+                <td>總開關、13 國語系、本機字型與字重、緊湊排版（行高 <code>1.4</code>）、使用者氣泡著色、持久化 <code>custom.css</code> 熱重載、標題列快捷浮窗。</td>
+                <td>緊湊排版預設開啟；自訂 CSS 更新外掛不覆蓋。</td>
+              </tr>
+              <tr>
+                <td><span class="badge-pill badge-blue">2. 动效与侧栏</span></td>
+                <td>工作時輸入框流光、輸入框額度光環、側欄運行流光、側欄「進行中」監控分組、工作列 <code>(N)</code> 未讀提醒、窄視窗圖釘固定概覽。</td>
+                <td>流光動效預設關閉；未讀提醒與會話目錄預設開啟。</td>
+              </tr>
+              <tr>
+                <td><span class="badge-pill badge-emerald">3. 统计与增强</span></td>
+                <td>16 國幣別即時匯率、上下文拆解圓環、速度碼表、同心雙環額度、階段回報、原生搜尋全文檢索、分支／原位編輯、長文本自動轉附件。</td>
+                <td>v2.19.16 起「階段回報」新安裝預設關閉，可隨時手動開啟。</td>
+              </tr>
+              <tr>
+                <td><span class="badge-pill badge-amber">4. 账号与网络</span></td>
+                <td>OS Keyring 多帳號隔離切換、5% 預檢與耗盡自動切號、免 TUN 獨立代理（HTTP/SOCKS5/HTTPS）與強制 HTTP/1.1。</td>
+                <td>多帳號與獨立代理皆預設關閉，需確認提示後啟用。</td>
+              </tr>
+              <tr>
+                <td><span class="badge-pill badge-cyan">5. 系统与维护</span></td>
+                <td>macOS 冷啟動自動重啟／直啟圖示、實驗性上下文目標（256K/500K/1M）、多裝置用量同步（共享目錄/SSH）、Stable/Beta 更新頻道。</td>
+                <td>底部支援配置匯出、匯入與一鍵恢復預設。</td>
+              </tr>
+              <tr>
+                <td><span class="badge-pill badge-purple">6. 高级功能 (Beta)</span></td>
+                <td>思維過程雙語翻譯、新會話標題自動翻譯、輸入框 <code>Tab</code> 意圖預測、MCP 子代理（Codex / 自訂四協定供應商）。</td>
+                <td>全部預設關閉，按需配置自訂 AI 供應商啟用。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>常用環境變數與本機檔案路徑</h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>名稱 / 路徑</th>
+                <th>用途說明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>~/.gemini/config/plugins/agy-powertools/</code></td>
+                <td>外掛主程式、Sidecar 腳本與 <code>skills/branch-session</code> 安裝目錄。</td>
+              </tr>
+              <tr>
+                <td><code>~/.gemini/antigravity/plugin_data/agy-powertools/</code></td>
+                <td>個人設定 JSON、<code>custom.css</code>、帳號紀錄、配額採樣與匯率單價快取目錄。</td>
+              </tr>
+              <tr>
+                <td><code>ANTIGRAVITY_USER_DATA_DIR</code></td>
+                <td>使用獨立客戶端配置目錄時指定自訂 User Data 路徑。</td>
+              </tr>
+              <tr>
+                <td><code>ANTIGRAVITY_CLI_DATA_DIR</code></td>
+                <td>自訂 <code>agy</code> CLI 資料目錄（預設自動合併 <code>~/.gemini/antigravity-cli</code>）。</td>
+              </tr>
+              <tr>
+                <td><code>ANTIGRAVITY_CDP_PORT_FILE</code></td>
+                <td>顯式指定 <code>DevToolsActivePort</code> 絕對路徑（相容 <code>AGY_BROWSER_ACTIVE_PORT_FILE</code>）。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- SECTION 7 -->
+        <h2 id="sec-7">七、互動硬核工具箱：安裝指令產生器與 Composer 模擬器</h2>
+
+        <!-- Interactive Tool 1: Install / Uninstall Command Generator -->
+        <div class="interactive-card">
+          <div class="interactive-header">
+            <span class="interactive-badge">INTERACTIVE TOOL 1</span>
+            <h3 class="interactive-title">Agy Powertools 跨平台安裝與維護指令產生器</h3>
+          </div>
+          <p class="interactive-desc">
+            選擇你的作業系統與操作類型，立即生成對應的官方標準命令或 Agent 自動安裝提示詞，點擊右上角即可一鍵複製：
+          </p>
+
+          <div class="ctrl-row">
+            <span style="font-weight: 600; font-size: 0.9rem;">操作任務：</span>
+            <button class="ctrl-btn active" onclick="setCmdAction('agent', this)">🤖 Agent 自動安裝 (推薦)</button>
+            <button class="ctrl-btn" onclick="setCmdAction('install', this)">💻 CLI 手動安裝</button>
+            <button class="ctrl-btn" onclick="setCmdAction('uninstall_keep', this)">🧹 卸載 (保留設定)</button>
+            <button class="ctrl-btn" onclick="setCmdAction('uninstall_full', this)">🗑️ 完整移除</button>
+          </div>
+
+          <div class="ctrl-row" id="osRow">
+            <span style="font-weight: 600; font-size: 0.9rem;">作業系統：</span>
+            <button class="ctrl-btn active" onclick="setCmdOs('win', this)">🪟 Windows (PowerShell)</button>
+            <button class="ctrl-btn" onclick="setCmdOs('unix', this)">🍎 macOS / 🐧 Linux / WSL2</button>
+          </div>
+
+          <div class="code-wrap">
+            <button class="copy-btn" id="copyCmdBtn" onclick="copyInstallCmd()">📋 複製內容</button>
+            <pre style="margin: 0; border: none; background: transparent;"><code id="installCmdPreview" style="color: #e2e8f0; white-space: pre-wrap;"></code></pre>
+          </div>
+        </div>
+
+        <!-- Interactive Tool 2: Composer Dual-Ring Quota & Border Beam Simulator -->
+        <div class="interactive-card" style="border-color: #38bdf8;">
+          <div class="interactive-header">
+            <span class="interactive-badge" style="background: #0284c7;">INTERACTIVE TOOL 2</span>
+            <h3 class="interactive-title">Composer 雙環額度、上下文拆解與 WebGL 流光即時預覽</h3>
+          </div>
+          <p class="interactive-desc">
+            親自體驗 Agy Powertools 最受歡迎的輸入框增強套件！調整上下文佔用率、5 小時／每週剩餘額度，並切換「工作時輸入框流光」配色與轉速：
+          </p>
+
+          <div class="ctrl-row">
+            <span style="font-weight: 600; font-size: 0.9rem;">流光配色：</span>
+            <button class="ctrl-btn active" onclick="setBeamTheme('gemini', this)">✨ Gemini</button>
+            <button class="ctrl-btn" onclick="setBeamTheme('aurora', this)">🌌 極光 Aurora</button>
+            <button class="ctrl-btn" onclick="setBeamTheme('neon', this)">⚡ 霓虹 Neon</button>
+            <button class="ctrl-btn" onclick="setBeamTheme('amber', this)">⏳ 等待確認 (琥珀)</button>
+          </div>
+
+          <div class="composer-stage">
+            <div class="beam-shell" id="beamShell">
+              <div class="beam-spinner" id="beamSpinner"></div>
+              <div class="beam-inner">
+                <div style="font-size: 0.92rem; color: #cbd5e1; margin-bottom: 0.4rem;">
+                  <span style="color: #38bdf8; font-weight: 600;">Antigravity 2.0 Composer</span> · <span id="beamStateText" style="color: #a78bfa;">Agent 運行中（Border Beam 旋轉渲染）</span>
+                </div>
+                <div style="font-size: 0.88rem; color: #94a3b8;">
+                  請幫我從第 6 輪對話開立新分支，並透過 MCP 子代理平行重構 <code>src/analytics.mjs</code>...
+                </div>
+
+                <div class="composer-footer">
+                  <div class="gauge-group">
+                    <!-- Context Ring SVG -->
+                    <div style="display: flex; align-items: center; gap: 0.55rem;">
+                      <svg width="34" height="34" viewBox="0 0 36 36">
+                        <circle cx="18" cy="18" r="14" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="4"/>
+                        <circle id="ctxArc" cx="18" cy="18" r="14" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-dasharray="50 88" transform="rotate(-90 18 18)"/>
+                      </svg>
+                      <div>
+                        <div style="color: #f8fafc; font-weight: 700;" id="ctxText">CTX 58%</div>
+                        <div style="font-size: 0.72rem; color: #34d399;" id="cacheText">Cache 92%</div>
+                      </div>
+                    </div>
+
+                    <!-- Dual-Ring Quota SVG (5h Inner + Weekly Outer) -->
+                    <div style="display: flex; align-items: center; gap: 0.55rem;">
+                      <svg width="38" height="38" viewBox="0 0 40 40">
+                        <circle cx="20" cy="20" r="16" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="3.5"/>
+                        <circle id="weeklyArc" cx="20" cy="20" r="16" fill="none" stroke="#10b981" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="80 101" transform="rotate(-90 20 20)"/>
+                        <circle cx="20" cy="20" r="10.5" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="3.5"/>
+                        <circle id="fiveHArc" cx="20" cy="20" r="10.5" fill="none" stroke="#c084fc" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="50 66" transform="rotate(-90 20 20)"/>
+                      </svg>
+                      <div>
+                        <div style="color: #f8fafc; font-weight: 700;" id="quotaText">5h: 76% · Wk: 82%</div>
+                        <div style="font-size: 0.72rem; color: #94a3b8;">同心雙環額度</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div style="color: #38bdf8;">
+                    ⚡ 118 tok/s · TTFT 420ms · NT$ 1.85
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="slider-panel">
+              <div>
+                <label for="ctxSlider">上下文佔用率：<span id="ctxSliderVal">58%</span></label>
+                <input type="range" id="ctxSlider" min="5" max="98" value="58" oninput="updateComposerPreview()">
+              </div>
+              <div>
+                <label for="fiveHSlider">5 小時剩餘額度：<span id="fiveHSliderVal">76%</span></label>
+                <input type="range" id="fiveHSlider" min="0" max="100" value="76" oninput="updateComposerPreview()">
+              </div>
+              <div>
+                <label for="weeklySlider">每週剩餘額度：<span id="weeklySliderVal">82%</span></label>
+                <input type="range" id="weeklySlider" min="0" max="100" value="82" oninput="updateComposerPreview()">
+              </div>
+              <div>
+                <label for="speedSlider">流光旋轉速度：<span id="speedSliderVal">1.0x</span></label>
+                <input type="range" id="speedSlider" min="25" max="200" step="25" value="100" oninput="updateComposerPreview()">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION 8 -->
+        <h2 id="sec-8">八、應用內熱更新、卸載與社區生態延伸</h2>
+
+        <h3>1. 應用內熱更新（含 SHA-256 校驗與自動回滾）</h3>
+        <p>安裝完成後，日常升級完全無需再手動下載 ZIP。前往 <strong>Powertools → 設定 → 關於 → 檢查更新</strong>，點擊「立即更新」即可自動完成下載、SHA-256 完整性雜湊校驗與檔案替換；若新版本 Sidecar 啟動探測超時或失敗，系統會自動執行原子回滾至先前正常版本，並支援在 <code>Stable</code>（穩定版）與 <code>Beta</code>（預發布）頻道間切換。</p>
+
+        <h3>2. 無痛卸載（不影響原有聊天紀錄與其他外掛）</h3>
+        <p>在專案目錄執行對應卸載腳本即可完整移除，末尾加上 <code>--keep-settings</code> 可保留個人設定供未來重裝使用：</p>
+        <pre><code class="language-powershell"># Windows (PowerShell) 卸載並保留個人設定
+powershell -NoProfile -ExecutionPolicy Bypass -File .\uninstall.ps1 --keep-settings</code></pre>
+
+        <h3>3. 社區伴生擴充生態</h3>
+        <p>Agy Powertools 亦透過約定 DOM 邊界（如 <code>data-agy-ext-root</code>）與社區第三方擴充協同運作，例如開源伴生專案 <a href="https://github.com/holoiallo/agy-supplier-models" target="_blank" rel="noopener"><code>agy-supplier-models</code></a>，可復用 Powertools 的自訂供應商設定，將第三方模型直接接入 Antigravity 原生模型選擇器中混用。</p>
+
+        <p><strong>總結：</strong>如果你每天都在 Google Antigravity 2.0 中進行高強度開發，<strong>Agy Powertools</strong> 幾乎是零缺點的必裝神級外掛——它在不破壞官方主程式的前提下，將多語系體驗、成本與快取可觀測性、會話分支實驗、多帳號額度排程與跨平台遠端能力一次拉滿，讓 Antigravity 真正進化為硬核工程師的終極主戰場。</p>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <div>"AI" 硬核工程師</div>
+        <div class="footer-tagline">Talk is cheap. Show me the code.</div>
+      </div>
+      <div class="footer-right">
+        <div>© 2026 "AI" 硬核工程師. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/wave.js"></script>
+  <script src="./js/script.js"></script>
+
+  <!-- Interactive Widgets Script -->
+  <script>
+    // --- Tool 1: Install / Uninstall Command Generator ---
+    let cmdAction = 'agent';
+    let cmdOs = 'win';
+
+    function setCmdAction(action, btn) {
+      cmdAction = action;
+      btn.parentElement.querySelectorAll('.ctrl-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('osRow').style.display = action === 'agent' ? 'none' : 'flex';
+      renderInstallCmd();
+    }
+
+    function setCmdOs(os, btn) {
+      cmdOs = os;
+      btn.parentElement.querySelectorAll('.ctrl-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderInstallCmd();
+    }
+
+    function renderInstallCmd() {
+      const box = document.getElementById('installCmdPreview');
+      if (cmdAction === 'agent') {
+        box.textContent = "請幫我安裝 Agy Powertools：https://github.com/WhiteBr1ck/agy-powertools 。先閱讀 README 和 docs/INSTALL_AGENT.md，使用專案提供的統一安裝器，優先使用已有 Node.js 或 Antigravity 自帶運行環境。保留其他外掛、帳戶設定和聊天紀錄，不要強制退出目前客戶端。安裝後核對版本並告訴我結果；需要重啟時最後提醒我。";
+      } else if (cmdAction === 'install') {
+        box.textContent = cmdOs === 'win'
+          ? "# 1. 下載或 clone 專案並進入目錄\ngit clone https://github.com/WhiteBr1ck/agy-powertools.git\ncd agy-powertools\n\n# 2. 執行 Windows PowerShell 統一安裝器（無需系統管理員權限）\npowershell -NoProfile -ExecutionPolicy Bypass -File .\\install.ps1"
+          : "# 方式 A：curl 一鍵安裝\nbash <(curl -sSL https://raw.githubusercontent.com/WhiteBr1ck/agy-powertools/main/install.sh)\n\n# 方式 B：從本地專案目錄安裝\ngit clone https://github.com/WhiteBr1ck/agy-powertools.git\ncd agy-powertools && sh ./install.sh";
+      } else if (cmdAction === 'uninstall_keep') {
+        box.textContent = cmdOs === 'win'
+          ? "# Windows 卸載外掛，但保留個人設定與 custom.css\npowershell -NoProfile -ExecutionPolicy Bypass -File .\\uninstall.ps1 --keep-settings"
+          : "# macOS / Linux / WSL2 卸載外掛，保留個人設定\nsh ./uninstall.sh --keep-settings";
+      } else {
+        box.textContent = cmdOs === 'win'
+          ? "# Windows 完整卸載（不影響原版 Antigravity 聊天紀錄與其他外掛）\npowershell -NoProfile -ExecutionPolicy Bypass -File .\\uninstall.ps1"
+          : "# macOS / Linux / WSL2 完整卸載（不影響原版聊天紀錄）\nsh ./uninstall.sh";
+      }
+    }
+
+    function copyInstallCmd() {
+      const text = document.getElementById('installCmdPreview').textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = document.getElementById('copyCmdBtn');
+        btn.textContent = '✅ 已複製！';
+        setTimeout(() => { btn.textContent = '📋 複製內容'; }, 1800);
+      });
+    }
+
+    // --- Tool 2: Composer Dual-Ring & Border Beam Preview ---
+    const beamThemes = {
+      gemini: { grad: 'conic-gradient(from 0deg, transparent 0%, #38bdf8 20%, #8b5cf6 45%, #ec4899 65%, transparent 80%)', label: 'Agent 運行中（Gemini 流光）', color: '#a78bfa' },
+      aurora: { grad: 'conic-gradient(from 0deg, transparent 0%, #10b981 25%, #06b6d4 50%, #3b82f6 70%, transparent 85%)', label: 'Agent 運行中（極光流光）', color: '#34d399' },
+      neon:   { grad: 'conic-gradient(from 0deg, transparent 0%, #f43f5e 20%, #a855f7 48%, #22d3ee 72%, transparent 88%)', label: 'Agent 運行中（霓虹流光）', color: '#f472b6' },
+      amber:  { grad: 'conic-gradient(from 0deg, transparent 0%, #f59e0b 30%, #fbbf24 55%, #d97706 75%, transparent 90%)', label: '等待使用者審批確認（自動切換琥珀警示）', color: '#fbbf24' }
+    };
+
+    function setBeamTheme(key, btn) {
+      btn.parentElement.querySelectorAll('.ctrl-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const t = beamThemes[key];
+      document.getElementById('beamSpinner').style.background = t.grad;
+      const stateEl = document.getElementById('beamStateText');
+      stateEl.textContent = t.label;
+      stateEl.style.color = t.color;
+    }
+
+    function updateComposerPreview() {
+      const ctx = parseInt(document.getElementById('ctxSlider').value, 10);
+      const fiveH = parseInt(document.getElementById('fiveHSlider').value, 10);
+      const weekly = parseInt(document.getElementById('weeklySlider').value, 10);
+      const speedPct = parseInt(document.getElementById('speedSlider').value, 10);
+
+      document.getElementById('ctxSliderVal').textContent = ctx + '%';
+      document.getElementById('fiveHSliderVal').textContent = fiveH + '%';
+      document.getElementById('weeklySliderVal').textContent = weekly + '%';
+      document.getElementById('speedSliderVal').textContent = (speedPct / 100).toFixed(2) + 'x';
+
+      // Context arc (r=14 -> C=88)
+      const ctxArc = document.getElementById('ctxArc');
+      ctxArc.setAttribute('stroke-dasharray', `${(ctx / 100) * 88} 88`);
+      ctxArc.setAttribute('stroke', ctx > 85 ? '#ef4444' : (ctx > 65 ? '#f59e0b' : '#38bdf8'));
+      document.getElementById('ctxText').textContent = `CTX ${ctx}%`;
+
+      // Weekly outer arc (r=16 -> C=100.5)
+      const weeklyArc = document.getElementById('weeklyArc');
+      weeklyArc.setAttribute('stroke-dasharray', `${(weekly / 100) * 100.5} 100.5`);
+      weeklyArc.setAttribute('stroke', weekly < 15 ? '#ef4444' : (weekly < 35 ? '#f59e0b' : '#10b981'));
+
+      // 5h inner arc (r=10.5 -> C=66)
+      const fiveHArc = document.getElementById('fiveHArc');
+      fiveHArc.setAttribute('stroke-dasharray', `${(fiveH / 100) * 66} 66`);
+      fiveHArc.setAttribute('stroke', fiveH < 15 ? '#ef4444' : (fiveH < 35 ? '#f59e0b' : '#c084fc'));
+
+      document.getElementById('quotaText').textContent = `5h: ${fiveH}% · Wk: ${weekly}%`;
+
+      // Border beam rotation speed (1.0x = 3s)
+      const durationSec = (3 / (speedPct / 100)).toFixed(2);
+      document.getElementById('beamSpinner').style.animationDuration = durationSec + 's';
+    }
+
+    // Init
+    document.getElementById('osRow').style.display = 'none';
+    renderInstallCmd();
+    document.getElementById('beamSpinner').style.background = beamThemes.gemini.grad;
+    updateComposerPreview();
+  </script>
+
+</body>
+</html>
