@@ -1,93 +1,93 @@
 {
-  "updated": "2026-12-05 05:18",
+  "updated": "2026-12-05 19:41",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
-          "title": "My OpenAI Dot made a discovery without me asking",
-          "link": "https://echo.ls/dots-cwc/",
-          "date": "2026-12-05 00:32",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "date": "2026-12-05 17:22",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50768834"
+          "comments": "https://news.ycombinator.com/item?id=50775641"
         },
         {
-          "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
-          "link": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
-          "date": "2026-12-05 03:53",
+          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+          "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+          "date": "2026-12-05 12:51",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50770069"
+          "comments": "https://news.ycombinator.com/item?id=50772977"
         },
         {
-          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-          "date": "2026-12-05 01:56",
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "link": "https://mistral.ai/products/vibe/",
+          "date": "2026-12-05 15:38",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50769342"
+          "comments": "https://news.ycombinator.com/item?id=50774578"
         },
         {
-          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "link": "https://an.dywa.ng/ecc.html",
-          "date": "2026-12-04 16:00",
+          "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+          "link": "https://dreamstation.systems/personal/dkimdebian.html",
+          "date": "2026-12-05 19:12",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50762585"
+          "comments": "https://news.ycombinator.com/item?id=50776787"
         },
         {
-          "title": "Tinybrowser: A browser running directly in the browser",
-          "link": "https://tinybrowser.ericc.ch/",
-          "date": "2026-12-05 01:48",
+          "title": "Google Play Integrity locks out alternative operating systems",
+          "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+          "date": "2026-12-05 06:44",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50769304"
+          "comments": "https://news.ycombinator.com/item?id=50770970"
         },
         {
-          "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-          "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-          "date": "2026-12-04 22:28",
+          "title": "Why not rewrite ESLint in Rust?",
+          "link": "https://github.com/eslint/eslint/discussions/21626",
+          "date": "2026-12-05 13:19",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50767789"
+          "comments": "https://news.ycombinator.com/item?id=50773224"
         },
         {
-          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-          "link": "https://andonlabs.com/evals/mmm-bench",
-          "date": "2026-12-05 01:02",
+          "title": "OpenEMR Electronic Health Record Platform Under Siege",
+          "link": "https://www.vulncheck.com/blog/openemr-under-siege",
+          "date": "2026-12-05 12:37",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50769052"
+          "comments": "https://news.ycombinator.com/item?id=50772881"
         },
         {
-          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-          "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-          "date": "2026-12-04 22:01",
+          "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+          "link": "https://rlvrbook.com/",
+          "date": "2026-12-05 14:18",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50767519"
+          "comments": "https://news.ycombinator.com/item?id=50773827"
         },
         {
-          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-          "link": "https://cleanyour.tv",
-          "date": "2026-12-04 15:44",
+          "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+          "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+          "date": "2026-12-05 14:23",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50762368"
+          "comments": "https://news.ycombinator.com/item?id=50773867"
         },
         {
-          "title": "Into which trinitarian heresy hath ye fallen?",
-          "link": "https://blesswrong.com",
-          "date": "2026-12-04 17:48",
+          "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "link": "https://kidger.site/thoughts/just-know-stuff/",
+          "date": "2026-12-05 13:36",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50764235"
+          "comments": "https://news.ycombinator.com/item?id=50773386"
         },
         {
-          "title": "Claude still falls for old jailbreak exploits",
-          "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "date": "2026-12-04 18:03",
+          "title": "OpenAI mcpfs: MCP Filesystem Tools",
+          "link": "https://github.com/openai/mcpfs",
+          "date": "2026-12-05 13:06",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50764475"
+          "comments": "https://news.ycombinator.com/item?id=50773105"
         },
         {
-          "title": "The Demise of Deno",
-          "link": "https://kitsonkelly.com/posts/demise-of-deno",
-          "date": "2026-12-03 16:25",
+          "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+          "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+          "date": "2026-12-05 17:09",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50748207"
+          "comments": "https://news.ycombinator.com/item?id=50775540"
         }
       ]
     },
@@ -96,20 +96,20 @@
       "site": "https://edition.cnn.com/business/tech",
       "items": [
         {
+          "title": "Inside the ‘horrible game of telephone’ that set off panic on AI and encryption",
+          "link": "https://edition.cnn.com/2026/12/05/business/ai-companies-doomsday-forecasts-blind-spot",
+          "date": "2026-12-05",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
+        {
+          "title": "Americans are already buying less food, yet grocery bills could go up anyways",
+          "link": "https://edition.cnn.com/2026/12/05/business/grocery-prices-food-companies",
+          "date": "2026-12-05",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
+        {
           "title": "Nvidia delays filing key financial report as it investigates CEO Jensen Huang",
           "link": "https://edition.cnn.com/2026/12/04/tech/nvidia-investigates-jensen-huang-delays-report",
-          "date": "2026-12-04",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "What November’s shockingly weak jobs data means for you",
-          "link": "https://edition.cnn.com/2026/12/04/economy/what-novembers-shocking-jobs-report-means-for-you",
-          "date": "2026-12-04",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "Number of billionaires grows at highest rate for five years amid AI boom, banking giant says",
-          "link": "https://edition.cnn.com/2026/12/04/business/billionaires-grow-amid-ai-boom-intl-scli",
           "date": "2026-12-04",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
@@ -174,6 +174,30 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "iPhone出貨量下滑反而更賺？蘋果拿下全球手機一半營收",
+          "link": "https://3c.ltn.com.tw/news/68550",
+          "date": "2026/12/05 17:00",
+          "summary": "iPhone愈賣愈貴，反而讓蘋果營收再創新高，市調機構Counterpoint Research最新公布2026年第 ..."
+        },
+        {
+          "title": "Pixel手機快更新！Google修復相機黑畫面、無線充電異常",
+          "link": "https://3c.ltn.com.tw/news/68525",
+          "date": "2026/12/05 16:01",
+          "summary": "Google Pixel手機用戶快更新！Google正式釋出12月例行軟體更新，共有23款Pixel裝置受惠，一口氣 ..."
+        },
+        {
+          "title": "安卓手機「碰一碰分享」告別Pixel獨享！最新支援機型一次看",
+          "link": "https://3c.ltn.com.tw/news/68539",
+          "date": "2026/12/05 15:30",
+          "summary": "Android手機跨品牌互傳檔案又更方便了！Google宣布，旗下Quick Share的「碰一碰分享」(Tap t ..."
+        },
+        {
+          "title": "YouTube出手打擊AI音樂！祭3大新措施 這類歌曲拿不到訂閱分潤",
+          "link": "https://3c.ltn.com.tw/news/68561",
+          "date": "2026/12/05 14:01",
+          "summary": "隨著AI生成音樂大量湧入串流平台，YouTube終於出手了！YouTube正式宣布祭出3大新措施，不僅將取消完全由A ..."
+        },
+        {
           "title": "Google高階AI會員炸鍋！使用額度疑遭砍4成 5小時用量9分鐘耗光",
           "link": "https://3c.ltn.com.tw/news/68558",
           "date": "2026/12/05 13:00",
@@ -216,34 +240,10 @@
           "summary": "徠卡（Leica）再次將標誌性的黑白攝影美學推向新高度，正式推出全片幅緊湊型相機 Q3 43 Monochrom，並 ..."
         },
         {
-          "title": "《GTA 6》出現台灣國旗！小粉紅喊抵制 台網笑：根本沒在中國上市",
-          "link": "https://3c.ltn.com.tw/news/68551",
-          "date": "2026/12/05 08:00",
-          "summary": "全球爆紅的遊戲大作《俠盜獵車手6》（GTA 6）自上市以來話題不斷，沒想到遊戲中一個不起眼的場景設計，再度讓「中國小 ..."
-        },
-        {
           "title": "災情頻傳勸退果粉？iPhone Duo台灣價格跳水 最高降逾5千元",
           "link": "https://3c.ltn.com.tw/news/68536",
           "date": "2026/12/04 15:00",
           "summary": "蘋果摺疊手機iPhone Duo自10月下旬開賣以來，上市初期一機難求，甚至遭黃牛炒價。不過，隨著國內外陸續傳出內螢 ..."
-        },
-        {
-          "title": "換手機別再等！明年各大品牌恐漲價1至3成 安卓用戶先哭了",
-          "link": "https://3c.ltn.com.tw/news/68535",
-          "date": "2026/12/04 14:02",
-          "summary": "有打算換手機或筆電嗎？恐怕愈晚買愈貴！受到全球記憶體短缺影響，市調機構IDC發布最新報告，預估2027年各大手機品牌 ..."
-        },
-        {
-          "title": "LINE官方帳號也有假的！4大詐騙話術曝光 認明2種盾牌",
-          "link": "https://3c.ltn.com.tw/news/68534",
-          "date": "2026/12/04 13:00",
-          "summary": "看到LINE免費貼圖、品牌優惠券，先別急著領取！LINE台灣今（4日）發布防詐提醒，指出詐騙集團可能冒用品牌、網路賣 ..."
-        },
-        {
-          "title": "Google相簿竟然能玩遊戲！安卓、iPhone都有 須符合3條件",
-          "link": "https://3c.ltn.com.tw/news/68528",
-          "date": "2026/12/04 12:11",
-          "summary": "Google相簿不只能拿來備份照片，現在竟然還能玩遊戲了！Google推出全新的「相片拼圖」功能，將使用者過去拍攝的 ..."
         }
       ]
     },
