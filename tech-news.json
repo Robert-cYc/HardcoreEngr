@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 02:25",
+  "updated": "2026-12-05 03:39",
   "sources": [
     {
       "name": "Hacker News 熱門",
@@ -18,6 +18,13 @@
           "date": "2026-12-05 01:56",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=50769342"
+        },
+        {
+          "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+          "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+          "date": "2026-12-05 01:08",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50769076"
         },
         {
           "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
@@ -41,32 +48,11 @@
           "comments": "https://news.ycombinator.com/item?id=50769304"
         },
         {
-          "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-          "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-          "date": "2026-12-05 01:08",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50769076"
-        },
-        {
-          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-          "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-          "date": "2026-12-04 22:01",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50767519"
-        },
-        {
           "title": "Claude still falls for old jailbreak exploits",
           "link": "https://spectrum.ieee.org/anthropic-ipo-security",
           "date": "2026-12-04 18:03",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=50764475"
-        },
-        {
-          "title": "Into which trinitarian heresy hath ye fallen?",
-          "link": "https://blesswrong.com",
-          "date": "2026-12-04 17:48",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50764235"
         },
         {
           "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
@@ -76,11 +62,18 @@
           "comments": "https://news.ycombinator.com/item?id=50762368"
         },
         {
-          "title": "Millennium Prize Problems Update",
-          "link": "https://www.claymath.org/news/millennium-prize-problems-update/",
-          "date": "2026-12-05 01:15",
+          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+          "date": "2026-12-04 22:01",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50769114"
+          "comments": "https://news.ycombinator.com/item?id=50767519"
+        },
+        {
+          "title": "Into which trinitarian heresy hath ye fallen?",
+          "link": "https://blesswrong.com",
+          "date": "2026-12-04 17:48",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50764235"
         },
         {
           "title": "Rare books destroyed in truck crash, upending Oakland man's future",
@@ -88,6 +81,13 @@
           "date": "2026-12-04 17:56",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=50764364"
+        },
+        {
+          "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+          "link": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+          "date": "2026-12-03 00:58",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50739109"
         }
       ]
     },
@@ -172,13 +172,99 @@
     {
       "name": "自由 3C 科技",
       "site": "https://3c.ltn.com.tw/",
-      "items": [],
-      "error": "The read operation timed out"
+      "items": [
+        {
+          "title": "三星Galaxy S27全系列售價曝光！Ultra在台起價恐破5萬元",
+          "link": "https://3c.ltn.com.tw/news/68549",
+          "date": "2026/12/05 11:31",
+          "summary": "三星預計於明年1月或2月發表新一代旗艦手機S27系列，除了規格升級，售價也是外界關注的焦點。如今已有外媒搶先曝光全系 ..."
+        },
+        {
+          "title": "安卓車主等到了！YouTube終於登陸Android Auto 但有這些限制",
+          "link": "https://3c.ltn.com.tw/news/68548",
+          "date": "2026/12/05 11:01",
+          "summary": "Android車主等到了！Google今年5月預告，將首度讓Android Auto支援YouTube影片播放功能。 ..."
+        },
+        {
+          "title": "Android 18罕見提前登場！搶先升級名單出爐 3款Pixel舊機出局",
+          "link": "https://3c.ltn.com.tw/news/68557",
+          "date": "2026/12/05 10:21",
+          "summary": "Google新一代手機作業系統Android 18罕見提前亮相！Google今（5日）正式釋出Android 18首 ..."
+        },
+        {
+          "title": "Google搜尋AI模式再升級！可切換更強大腦 免費用戶無緣",
+          "link": "https://3c.ltn.com.tw/news/68555",
+          "date": "2026/12/05 09:00",
+          "summary": "你知道Google搜尋的「AI模式」，其實也能像AI聊天機器人一樣，手動切換不同模型嗎？Google正式將旗下新一代 ..."
+        },
+        {
+          "title": "徠卡Q3 43 Monochrom黑白相機新登場！攜手當代藝術家打造特別版本",
+          "link": "https://3c.ltn.com.tw/news/68537",
+          "date": "2026/12/05 08:40",
+          "summary": "徠卡（Leica）再次將標誌性的黑白攝影美學推向新高度，正式推出全片幅緊湊型相機 Q3 43 Monochrom，並 ..."
+        },
+        {
+          "title": "《GTA 6》出現台灣國旗！小粉紅喊抵制 台網笑：根本沒在中國上市",
+          "link": "https://3c.ltn.com.tw/news/68551",
+          "date": "2026/12/05 08:00",
+          "summary": "全球爆紅的遊戲大作《俠盜獵車手6》（GTA 6）自上市以來話題不斷，沒想到遊戲中一個不起眼的場景設計，再度讓「中國小 ..."
+        },
+        {
+          "title": "災情頻傳勸退果粉？iPhone Duo台灣價格跳水 最高降逾5千元",
+          "link": "https://3c.ltn.com.tw/news/68536",
+          "date": "2026/12/04 15:00",
+          "summary": "蘋果摺疊手機iPhone Duo自10月下旬開賣以來，上市初期一機難求，甚至遭黃牛炒價。不過，隨著國內外陸續傳出內螢 ..."
+        },
+        {
+          "title": "換手機別再等！明年各大品牌恐漲價1至3成 安卓用戶先哭了",
+          "link": "https://3c.ltn.com.tw/news/68535",
+          "date": "2026/12/04 14:02",
+          "summary": "有打算換手機或筆電嗎？恐怕愈晚買愈貴！受到全球記憶體短缺影響，市調機構IDC發布最新報告，預估2027年各大手機品牌 ..."
+        },
+        {
+          "title": "LINE官方帳號也有假的！4大詐騙話術曝光 認明2種盾牌",
+          "link": "https://3c.ltn.com.tw/news/68534",
+          "date": "2026/12/04 13:00",
+          "summary": "看到LINE免費貼圖、品牌優惠券，先別急著領取！LINE台灣今（4日）發布防詐提醒，指出詐騙集團可能冒用品牌、網路賣 ..."
+        },
+        {
+          "title": "Google相簿竟然能玩遊戲！安卓、iPhone都有 須符合3條件",
+          "link": "https://3c.ltn.com.tw/news/68528",
+          "date": "2026/12/04 12:11",
+          "summary": "Google相簿不只能拿來備份照片，現在竟然還能玩遊戲了！Google推出全新的「相片拼圖」功能，將使用者過去拍攝的 ..."
+        },
+        {
+          "title": "上市6年還在搶！Sony PS5全球缺貨 連整新機都得預購",
+          "link": "https://3c.ltn.com.tw/news/68531",
+          "date": "2026/12/04 11:00",
+          "summary": "上市已滿6年的Sony PS5遊戲主機，隨著《俠盜獵車手6》（GTA 6）正式推出，缺貨情況進一步加劇，不僅零售通路 ..."
+        },
+        {
+          "title": "蘋果下架19款可疑App！恐害臉書帳號遭盜 完整名單一次看",
+          "link": "https://3c.ltn.com.tw/news/68532",
+          "date": "2026/12/04 10:10",
+          "summary": "從蘋果官方App Store下載App，就一定安全嗎？近日有資安研究人員發現，短短12天內，竟有19款假冒Meta廣 ..."
+        }
+      ]
     },
     {
       "name": "AI 人工智慧",
       "site": "https://technews.tw/category/ai/",
       "items": [
+        {
+          "title": "「沒多餘晶圓了！」魏哲家幽默點名三大設備商：先找他們要設備",
+          "link": "https://technews.tw/2026/12/05/tsmc-cc-wei-talk-about-the-supply-chain-shortage/",
+          "date": "2026-12-05 03:08",
+          "summary": "台積電美國時間 4 日於亞利桑那州舉行象徵性動土典禮，宣布啟動興建第五座先進半導體製造晶圓廠與南方擴建廠區。台 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "黃仁勳 12/10 再赴國會！將出席眾議院情報委員會閉門聽證",
+          "link": "https://technews.tw/2026/12/05/jensen-huang-1210-congress/",
+          "date": "2026-12-05 02:42",
+          "summary": "據彭博社報導，輝達執行長黃仁勳已同意出席美國眾議院情報委員會（House Intelligence Commi [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "董事會調查黃仁勳及出口管制違規疑雲，輝達延後發布季度財報",
           "link": "https://finance.technews.tw/2026/12/05/nvidia-ceo-huang-sec/",
@@ -248,20 +334,6 @@
           "date": "2026-12-04 07:25",
           "summary": "外界關注人工智慧（AI）投資是否出現泡沫，雲端大廠亞馬遜網路服務（AWS）運算與機器學習服務資深副總裁特雷德威 [&#8230;]",
           "comments": ""
-        },
-        {
-          "title": "OpenAI 公開 AI 對齊三大評測機制，模型越聰明越容易出現「評測感知」",
-          "link": "https://technews.tw/2026/12/04/openai-ai-alignment-evaluation/",
-          "date": "2026-12-04 07:20",
-          "summary": "OpenAI 於 12 月 3 日發布官方說明文章，系統性整理其目前用來衡量 AI 模型「對齊」（Alignm [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "比特幣升級恐耗數年、存亡拉警報  Strategy 慘套牢",
-          "link": "https://finance.technews.tw/2026/12/04/bitcoin-upgrade-years-survival-alarm-strategy-heavy-losses/",
-          "date": "2026-12-04 07:15",
-          "summary": "AI 技術快速突破，引發市場對比特幣底層密碼技術恐遭破解的疑慮，業界高層呼籲加速導入先進加密技術，警告若未能升 [&#8230;]",
-          "comments": ""
         }
       ]
     },
@@ -269,6 +341,27 @@
       "name": "半導體",
       "site": "https://technews.tw/category/semiconductor/",
       "items": [
+        {
+          "title": "「沒多餘晶圓了！」魏哲家幽默點名三大設備商：先找他們要設備",
+          "link": "https://technews.tw/2026/12/05/tsmc-cc-wei-talk-about-the-supply-chain-shortage/",
+          "date": "2026-12-05 03:08",
+          "summary": "台積電美國時間 4 日於亞利桑那州舉行象徵性動土典禮，宣布啟動興建第五座先進半導體製造晶圓廠與南方擴建廠區。台 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "黃仁勳 12/10 再赴國會！將出席眾議院情報委員會閉門聽證",
+          "link": "https://technews.tw/2026/12/05/jensen-huang-1210-congress/",
+          "date": "2026-12-05 02:42",
+          "summary": "據彭博社報導，輝達執行長黃仁勳已同意出席美國眾議院情報委員會（House Intelligence Commi [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "英特爾財務長透露晶圓代工客戶有意入股，持續推進 Intel 18A、14A",
+          "link": "https://technews.tw/2026/12/05/intel-foundry-cfo/",
+          "date": "2026-12-05 02:28",
+          "summary": "英特爾晶圓代工業務傳出新進展，部分客戶已表達直接入股英特爾的興趣，希望透過股權投資，協助公司擴大先進製程產能， [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "它讓台積電找上昔日對手代工，半導體新熱點矽中介層誰受惠？",
           "link": "https://finance.technews.tw/2026/12/05/tsmc-former-rival-foundry-silicon-interposer-benefits/",
@@ -330,27 +423,6 @@
           "link": "https://finance.technews.tw/2026/12/04/intel-advances-emib-foveros-and-glass-substrates-in-parallel/",
           "date": "2026-12-04 08:15",
           "summary": "英特爾晶圓代工先進封裝與後段製造執行副總裁李錫熙近日公布英特爾最新先進封裝技術藍圖，展現透過封裝技術延續摩爾定 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "AI 伺服器引爆高階記憶體商機，三星改寫韓國紀錄奪史上最高出口獎",
-          "link": "https://technews.tw/2026/12/04/samsung-exports-surpass-200-billion-south-korea-record/",
-          "date": "2026-12-04 08:10",
-          "summary": "韓國三星電子 4 日在首爾舉行的第 63 屆「貿易日」典禮上，獲頒「2,000 億美元出口之塔」獎，成為韓國史 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "英特爾宣布 EMIB 出貨突破 1.5 億顆！加速 2027 年先進封裝量產與 CPO 布局",
-          "link": "https://technews.tw/2026/12/04/intel-announces-emib-shipments-surpass-150-million-units/",
-          "date": "2026-12-04 08:00",
-          "summary": "隨著人工智慧（AI）重塑全球半導體產業，先進封裝已從傳統製程的後段環節，躍升為決定 AI 晶片效能、功耗與系統 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "美光與桃園工會最新協商未達共識，提出新獎酬方案盼下週一前回覆",
-          "link": "https://technews.tw/2026/12/04/micron-and-taoyuan-union-fail-to-reach-consensus-in-latest-negotiations/",
-          "date": "2026-12-04 07:50",
-          "summary": "記憶體大廠台灣美光表示，與桃園工會於12 月 4 日的調解會議中未能達成協議。調解過程中，美光請工會於 12 [&#8230;]",
           "comments": ""
         }
       ]
