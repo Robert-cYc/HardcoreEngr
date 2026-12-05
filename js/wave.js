@@ -325,13 +325,19 @@
     }
   }
 
-  /* ── main loop ───────────────────────────────────────────── */
+  /* ── main loop (pauses when tab is hidden) ───────────────── */
   var lastT = null;
   var elapsed = 0;
+  var rafId = null;
 
   function frame(now) {
+    if (document.hidden) {
+      rafId = null;
+      lastT = null;
+      return;
+    }
     if (lastT === null) lastT = now;
-    var dt = now - lastT;
+    var dt = Math.min(now - lastT, 100);
     lastT = now;
     elapsed += dt;
 
@@ -361,8 +367,17 @@
     drawPackets(elapsed, baseHue, dark);
     updateStars(dark);
 
-    requestAnimationFrame(frame);
+    rafId = requestAnimationFrame(frame);
   }
 
-  requestAnimationFrame(frame);
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden && rafId === null) {
+      lastT = null;
+      rafId = requestAnimationFrame(frame);
+    }
+  });
+
+  if (!document.hidden) {
+    rafId = requestAnimationFrame(frame);
+  }
 })();
