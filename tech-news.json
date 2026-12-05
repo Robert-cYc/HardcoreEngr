@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 02:13",
+  "updated": "2026-12-05 02:25",
   "sources": [
     {
       "name": "Hacker News 熱門",
@@ -11,6 +11,13 @@
           "date": "2026-12-05 00:32",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=50768834"
+        },
+        {
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "date": "2026-12-05 01:56",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50769342"
         },
         {
           "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
@@ -34,13 +41,6 @@
           "comments": "https://news.ycombinator.com/item?id=50769304"
         },
         {
-          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-          "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-          "date": "2026-12-05 01:56",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50769342"
-        },
-        {
           "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
           "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
           "date": "2026-12-05 01:08",
@@ -48,18 +48,18 @@
           "comments": "https://news.ycombinator.com/item?id=50769076"
         },
         {
-          "title": "Claude still falls for old jailbreak exploits",
-          "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "date": "2026-12-04 18:03",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50764475"
-        },
-        {
           "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
           "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
           "date": "2026-12-04 22:01",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=50767519"
+        },
+        {
+          "title": "Claude still falls for old jailbreak exploits",
+          "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "date": "2026-12-04 18:03",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50764475"
         },
         {
           "title": "Into which trinitarian heresy hath ye fallen?",
@@ -76,18 +76,18 @@
           "comments": "https://news.ycombinator.com/item?id=50762368"
         },
         {
-          "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-          "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-          "date": "2026-12-04 17:56",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50764364"
-        },
-        {
           "title": "Millennium Prize Problems Update",
           "link": "https://www.claymath.org/news/millennium-prize-problems-update/",
           "date": "2026-12-05 01:15",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=50769114"
+        },
+        {
+          "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+          "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+          "date": "2026-12-04 17:56",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50764364"
         }
       ]
     },
@@ -172,80 +172,8 @@
     {
       "name": "自由 3C 科技",
       "site": "https://3c.ltn.com.tw/",
-      "items": [
-        {
-          "title": "Google搜尋AI模式再升級！可切換更強大腦 免費用戶無緣",
-          "link": "https://3c.ltn.com.tw/news/68555",
-          "date": "2026/12/05 09:00",
-          "summary": "你知道Google搜尋的「AI模式」，其實也能像AI聊天機器人一樣，手動切換不同模型嗎？Google正式將旗下新一代 ..."
-        },
-        {
-          "title": "徠卡Q3 43 Monochrom黑白相機新登場！攜手當代藝術家打造特別版本",
-          "link": "https://3c.ltn.com.tw/news/68537",
-          "date": "2026/12/05 08:40",
-          "summary": "徠卡（Leica）再次將標誌性的黑白攝影美學推向新高度，正式推出全片幅緊湊型相機 Q3 43 Monochrom，並 ..."
-        },
-        {
-          "title": "《GTA 6》出現台灣國旗！小粉紅喊抵制 台網笑：根本沒在中國上市",
-          "link": "https://3c.ltn.com.tw/news/68551",
-          "date": "2026/12/05 08:00",
-          "summary": "全球爆紅的遊戲大作《俠盜獵車手6》（GTA 6）自上市以來話題不斷，沒想到遊戲中一個不起眼的場景設計，再度讓「中國小 ..."
-        },
-        {
-          "title": "災情頻傳勸退果粉？iPhone Duo台灣價格跳水 最高降逾5千元",
-          "link": "https://3c.ltn.com.tw/news/68536",
-          "date": "2026/12/04 15:00",
-          "summary": "蘋果摺疊手機iPhone Duo自10月下旬開賣以來，上市初期一機難求，甚至遭黃牛炒價。不過，隨著國內外陸續傳出內螢 ..."
-        },
-        {
-          "title": "換手機別再等！明年各大品牌恐漲價1至3成 安卓用戶先哭了",
-          "link": "https://3c.ltn.com.tw/news/68535",
-          "date": "2026/12/04 14:02",
-          "summary": "有打算換手機或筆電嗎？恐怕愈晚買愈貴！受到全球記憶體短缺影響，市調機構IDC發布最新報告，預估2027年各大手機品牌 ..."
-        },
-        {
-          "title": "LINE官方帳號也有假的！4大詐騙話術曝光 認明2種盾牌",
-          "link": "https://3c.ltn.com.tw/news/68534",
-          "date": "2026/12/04 13:00",
-          "summary": "看到LINE免費貼圖、品牌優惠券，先別急著領取！LINE台灣今（4日）發布防詐提醒，指出詐騙集團可能冒用品牌、網路賣 ..."
-        },
-        {
-          "title": "Google相簿竟然能玩遊戲！安卓、iPhone都有 須符合3條件",
-          "link": "https://3c.ltn.com.tw/news/68528",
-          "date": "2026/12/04 12:11",
-          "summary": "Google相簿不只能拿來備份照片，現在竟然還能玩遊戲了！Google推出全新的「相片拼圖」功能，將使用者過去拍攝的 ..."
-        },
-        {
-          "title": "上市6年還在搶！Sony PS5全球缺貨 連整新機都得預購",
-          "link": "https://3c.ltn.com.tw/news/68531",
-          "date": "2026/12/04 11:00",
-          "summary": "上市已滿6年的Sony PS5遊戲主機，隨著《俠盜獵車手6》（GTA 6）正式推出，缺貨情況進一步加劇，不僅零售通路 ..."
-        },
-        {
-          "title": "蘋果下架19款可疑App！恐害臉書帳號遭盜 完整名單一次看",
-          "link": "https://3c.ltn.com.tw/news/68532",
-          "date": "2026/12/04 10:10",
-          "summary": "從蘋果官方App Store下載App，就一定安全嗎？近日有資安研究人員發現，短短12天內，竟有19款假冒Meta廣 ..."
-        },
-        {
-          "title": "鋁金屬又要被換掉？蘋果20週年iPhone傳迎回鈦金屬設計",
-          "link": "https://3c.ltn.com.tw/news/68530",
-          "date": "2026/12/04 09:40",
-          "summary": "外傳蘋果計畫在明年推出20週年紀念款iPhone，外界暫稱為iPhone 20 Pro系列，不過目前的設計方向仍不明 ..."
-        },
-        {
-          "title": "寶可夢、演唱會帶動熱門商機 Yahoo 雙 12 購物節最高 18% 回饋",
-          "link": "https://3c.ltn.com.tw/news/68533",
-          "date": "2026/12/04 09:32",
-          "summary": "年末節慶、跨年出遊與大型演唱會旺季接力登場，帶動消費者送禮及犒賞自己的購物需求。Yahoo 購物觀察發現，今年年末消 ..."
-        },
-        {
-          "title": "挑戰iPhone？Meta鬆口不排除推自家手機 智慧錶計畫也重啟",
-          "link": "https://3c.ltn.com.tw/news/68529",
-          "date": "2026/12/04 09:20",
-          "summary": "Meta將AI助理Muse變成一款可隨身攜帶的小裝置「Muse Charm」，近日已在美國開賣，讓使用者不必拿出手機 ..."
-        }
-      ]
+      "items": [],
+      "error": "The read operation timed out"
     },
     {
       "name": "AI 人工智慧",
