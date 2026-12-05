@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 03:39",
+  "updated": "2026-12-05 05:18",
   "sources": [
     {
       "name": "Hacker News 熱門",
@@ -13,18 +13,18 @@
           "comments": "https://news.ycombinator.com/item?id=50768834"
         },
         {
+          "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+          "link": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+          "date": "2026-12-05 03:53",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50770069"
+        },
+        {
           "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
           "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
           "date": "2026-12-05 01:56",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=50769342"
-        },
-        {
-          "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-          "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-          "date": "2026-12-05 01:08",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50769076"
         },
         {
           "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
@@ -34,13 +34,6 @@
           "comments": "https://news.ycombinator.com/item?id=50762585"
         },
         {
-          "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-          "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-          "date": "2026-12-04 22:28",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50767789"
-        },
-        {
           "title": "Tinybrowser: A browser running directly in the browser",
           "link": "https://tinybrowser.ericc.ch/",
           "date": "2026-12-05 01:48",
@@ -48,18 +41,18 @@
           "comments": "https://news.ycombinator.com/item?id=50769304"
         },
         {
-          "title": "Claude still falls for old jailbreak exploits",
-          "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "date": "2026-12-04 18:03",
+          "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+          "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+          "date": "2026-12-04 22:28",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50764475"
+          "comments": "https://news.ycombinator.com/item?id=50767789"
         },
         {
-          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-          "link": "https://cleanyour.tv",
-          "date": "2026-12-04 15:44",
+          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "link": "https://andonlabs.com/evals/mmm-bench",
+          "date": "2026-12-05 01:02",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50762368"
+          "comments": "https://news.ycombinator.com/item?id=50769052"
         },
         {
           "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
@@ -69,6 +62,13 @@
           "comments": "https://news.ycombinator.com/item?id=50767519"
         },
         {
+          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "link": "https://cleanyour.tv",
+          "date": "2026-12-04 15:44",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50762368"
+        },
+        {
           "title": "Into which trinitarian heresy hath ye fallen?",
           "link": "https://blesswrong.com",
           "date": "2026-12-04 17:48",
@@ -76,18 +76,18 @@
           "comments": "https://news.ycombinator.com/item?id=50764235"
         },
         {
-          "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-          "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-          "date": "2026-12-04 17:56",
+          "title": "Claude still falls for old jailbreak exploits",
+          "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "date": "2026-12-04 18:03",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50764364"
+          "comments": "https://news.ycombinator.com/item?id=50764475"
         },
         {
-          "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
-          "link": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
-          "date": "2026-12-03 00:58",
+          "title": "The Demise of Deno",
+          "link": "https://kitsonkelly.com/posts/demise-of-deno",
+          "date": "2026-12-03 16:25",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50739109"
+          "comments": "https://news.ycombinator.com/item?id=50748207"
         }
       ]
     },
@@ -174,6 +174,18 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "Google高階AI會員炸鍋！使用額度疑遭砍4成 5小時用量9分鐘耗光",
+          "link": "https://3c.ltn.com.tw/news/68558",
+          "date": "2026/12/05 13:00",
+          "summary": "花大錢訂閱高階AI服務，使用額度卻無預警縮水？Google近日再度引發付費會員不滿，多名Google AI Ultr ..."
+        },
+        {
+          "title": "LINE付費貼圖不用買也能傳！隱藏免費福利曝光 網友嗨翻",
+          "link": "https://3c.ltn.com.tw/news/68552",
+          "date": "2026/12/05 12:00",
+          "summary": "LINE付費貼圖不用花錢買！近日有網友在Threads分享，發現LINE聊天室輸入文字時，竟會跳出可免費試傳的付費貼 ..."
+        },
+        {
           "title": "三星Galaxy S27全系列售價曝光！Ultra在台起價恐破5萬元",
           "link": "https://3c.ltn.com.tw/news/68549",
           "date": "2026/12/05 11:31",
@@ -232,18 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68528",
           "date": "2026/12/04 12:11",
           "summary": "Google相簿不只能拿來備份照片，現在竟然還能玩遊戲了！Google推出全新的「相片拼圖」功能，將使用者過去拍攝的 ..."
-        },
-        {
-          "title": "上市6年還在搶！Sony PS5全球缺貨 連整新機都得預購",
-          "link": "https://3c.ltn.com.tw/news/68531",
-          "date": "2026/12/04 11:00",
-          "summary": "上市已滿6年的Sony PS5遊戲主機，隨著《俠盜獵車手6》（GTA 6）正式推出，缺貨情況進一步加劇，不僅零售通路 ..."
-        },
-        {
-          "title": "蘋果下架19款可疑App！恐害臉書帳號遭盜 完整名單一次看",
-          "link": "https://3c.ltn.com.tw/news/68532",
-          "date": "2026/12/04 10:10",
-          "summary": "從蘋果官方App Store下載App，就一定安全嗎？近日有資安研究人員發現，短短12天內，竟有19款假冒Meta廣 ..."
         }
       ]
     },
@@ -251,20 +251,6 @@
       "name": "AI 人工智慧",
       "site": "https://technews.tw/category/ai/",
       "items": [
-        {
-          "title": "「沒多餘晶圓了！」魏哲家幽默點名三大設備商：先找他們要設備",
-          "link": "https://technews.tw/2026/12/05/tsmc-cc-wei-talk-about-the-supply-chain-shortage/",
-          "date": "2026-12-05 03:08",
-          "summary": "台積電美國時間 4 日於亞利桑那州舉行象徵性動土典禮，宣布啟動興建第五座先進半導體製造晶圓廠與南方擴建廠區。台 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "黃仁勳 12/10 再赴國會！將出席眾議院情報委員會閉門聽證",
-          "link": "https://technews.tw/2026/12/05/jensen-huang-1210-congress/",
-          "date": "2026-12-05 02:42",
-          "summary": "據彭博社報導，輝達執行長黃仁勳已同意出席美國眾議院情報委員會（House Intelligence Commi [&#8230;]",
-          "comments": ""
-        },
         {
           "title": "董事會調查黃仁勳及出口管制違規疑雲，輝達延後發布季度財報",
           "link": "https://finance.technews.tw/2026/12/05/nvidia-ceo-huang-sec/",
@@ -334,6 +320,20 @@
           "date": "2026-12-04 07:25",
           "summary": "外界關注人工智慧（AI）投資是否出現泡沫，雲端大廠亞馬遜網路服務（AWS）運算與機器學習服務資深副總裁特雷德威 [&#8230;]",
           "comments": ""
+        },
+        {
+          "title": "OpenAI 公開 AI 對齊三大評測機制，模型越聰明越容易出現「評測感知」",
+          "link": "https://technews.tw/2026/12/04/openai-ai-alignment-evaluation/",
+          "date": "2026-12-04 07:20",
+          "summary": "OpenAI 於 12 月 3 日發布官方說明文章，系統性整理其目前用來衡量 AI 模型「對齊」（Alignm [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "比特幣升級恐耗數年、存亡拉警報  Strategy 慘套牢",
+          "link": "https://finance.technews.tw/2026/12/04/bitcoin-upgrade-years-survival-alarm-strategy-heavy-losses/",
+          "date": "2026-12-04 07:15",
+          "summary": "AI 技術快速突破，引發市場對比特幣底層密碼技術恐遭破解的疑慮，業界高層呼籲加速導入先進加密技術，警告若未能升 [&#8230;]",
+          "comments": ""
         }
       ]
     },
@@ -341,27 +341,6 @@
       "name": "半導體",
       "site": "https://technews.tw/category/semiconductor/",
       "items": [
-        {
-          "title": "「沒多餘晶圓了！」魏哲家幽默點名三大設備商：先找他們要設備",
-          "link": "https://technews.tw/2026/12/05/tsmc-cc-wei-talk-about-the-supply-chain-shortage/",
-          "date": "2026-12-05 03:08",
-          "summary": "台積電美國時間 4 日於亞利桑那州舉行象徵性動土典禮，宣布啟動興建第五座先進半導體製造晶圓廠與南方擴建廠區。台 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "黃仁勳 12/10 再赴國會！將出席眾議院情報委員會閉門聽證",
-          "link": "https://technews.tw/2026/12/05/jensen-huang-1210-congress/",
-          "date": "2026-12-05 02:42",
-          "summary": "據彭博社報導，輝達執行長黃仁勳已同意出席美國眾議院情報委員會（House Intelligence Commi [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "英特爾財務長透露晶圓代工客戶有意入股，持續推進 Intel 18A、14A",
-          "link": "https://technews.tw/2026/12/05/intel-foundry-cfo/",
-          "date": "2026-12-05 02:28",
-          "summary": "英特爾晶圓代工業務傳出新進展，部分客戶已表達直接入股英特爾的興趣，希望透過股權投資，協助公司擴大先進製程產能， [&#8230;]",
-          "comments": ""
-        },
         {
           "title": "它讓台積電找上昔日對手代工，半導體新熱點矽中介層誰受惠？",
           "link": "https://finance.technews.tw/2026/12/05/tsmc-former-rival-foundry-silicon-interposer-benefits/",
@@ -423,6 +402,27 @@
           "link": "https://finance.technews.tw/2026/12/04/intel-advances-emib-foveros-and-glass-substrates-in-parallel/",
           "date": "2026-12-04 08:15",
           "summary": "英特爾晶圓代工先進封裝與後段製造執行副總裁李錫熙近日公布英特爾最新先進封裝技術藍圖，展現透過封裝技術延續摩爾定 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "AI 伺服器引爆高階記憶體商機，三星改寫韓國紀錄奪史上最高出口獎",
+          "link": "https://technews.tw/2026/12/04/samsung-exports-surpass-200-billion-south-korea-record/",
+          "date": "2026-12-04 08:10",
+          "summary": "韓國三星電子 4 日在首爾舉行的第 63 屆「貿易日」典禮上，獲頒「2,000 億美元出口之塔」獎，成為韓國史 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "英特爾宣布 EMIB 出貨突破 1.5 億顆！加速 2027 年先進封裝量產與 CPO 布局",
+          "link": "https://technews.tw/2026/12/04/intel-announces-emib-shipments-surpass-150-million-units/",
+          "date": "2026-12-04 08:00",
+          "summary": "隨著人工智慧（AI）重塑全球半導體產業，先進封裝已從傳統製程的後段環節，躍升為決定 AI 晶片效能、功耗與系統 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "美光與桃園工會最新協商未達共識，提出新獎酬方案盼下週一前回覆",
+          "link": "https://technews.tw/2026/12/04/micron-and-taoyuan-union-fail-to-reach-consensus-in-latest-negotiations/",
+          "date": "2026-12-04 07:50",
+          "summary": "記憶體大廠台灣美光表示，與桃園工會於12 月 4 日的調解會議中未能達成協議。調解過程中，美光請工會於 12 [&#8230;]",
           "comments": ""
         }
       ]
