@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-06 03:15",
+  "updated": "2026-12-06 04:55",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
-        {
-          "title": "Owls in Towels",
-          "link": "https://owlsintowels.org/",
-          "date": "2026-12-04 14:55",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50761662"
-        },
         {
           "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
           "link": "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -27,25 +20,11 @@
           "comments": "https://news.ycombinator.com/item?id=50779419"
         },
         {
-          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-          "link": "https://github.com/ActionRetro/nugget-linux",
-          "date": "2026-12-06 00:37",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "date": "2026-12-06 04:03",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50779630"
-        },
-        {
-          "title": "OpenBridge, a modern standard for industrial UIs",
-          "link": "https://www.openbridge.no",
-          "date": "2026-12-05 21:31",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50778049"
-        },
-        {
-          "title": "I gave Claude a $100 drone and some instructions",
-          "link": "https://oleksgorpynich.com/blog/claude-drone",
-          "date": "2026-12-05 23:13",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50778976"
+          "comments": "https://news.ycombinator.com/item?id=50780836"
         },
         {
           "title": "Open Music Theory",
@@ -55,25 +34,39 @@
           "comments": "https://news.ycombinator.com/item?id=50780145"
         },
         {
-          "title": "Your Attention Costs $100k",
-          "link": "https://tornikeo.com/your-attention-costs-100k/",
-          "date": "2026-12-05 10:41",
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+          "date": "2026-12-06 02:14",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50772169"
+          "comments": "https://news.ycombinator.com/item?id=50780204"
         },
         {
-          "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
-          "link": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
-          "date": "2026-12-06 02:29",
+          "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+          "link": "https://github.com/ActionRetro/nugget-linux",
+          "date": "2026-12-06 00:37",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50780292"
+          "comments": "https://news.ycombinator.com/item?id=50779630"
         },
         {
-          "title": "Show HN: Bebox – back end in a box, inside a single process",
-          "link": "https://bebox.run",
-          "date": "2026-12-06 02:25",
+          "title": "I gave Claude a $100 drone and some instructions",
+          "link": "https://oleksgorpynich.com/blog/claude-drone",
+          "date": "2026-12-05 23:13",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50780266"
+          "comments": "https://news.ycombinator.com/item?id=50778976"
+        },
+        {
+          "title": "OpenBridge, a modern standard for industrial UIs",
+          "link": "https://www.openbridge.no",
+          "date": "2026-12-05 21:31",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50778049"
+        },
+        {
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "date": "2026-12-06 02:30",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50780294"
         },
         {
           "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
@@ -83,11 +76,18 @@
           "comments": "https://news.ycombinator.com/item?id=50772977"
         },
         {
-          "title": "The need for at least a third mobile OS option",
-          "link": "https://blog.ovalerio.net/archives/3359",
-          "date": "2026-12-05 19:30",
+          "title": "Two-Photon Mesoscope",
+          "link": "https://github.com/benkrasnow/Two_photon_mesoscope",
+          "date": "2026-12-02 10:05",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50776982"
+          "comments": "https://news.ycombinator.com/item?id=50727227"
+        },
+        {
+          "title": "Owls in Towels",
+          "link": "https://owlsintowels.org/",
+          "date": "2026-12-04 14:55",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50761662"
         }
       ]
     },
@@ -174,6 +174,12 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "AirPods音質還能再升級！蘋果藏了一項實用功能 舊款耳機也能用",
+          "link": "https://3c.ltn.com.tw/news/68544",
+          "date": "2026/12/06 12:00",
+          "summary": "使用AirPods聽音樂，總覺得低音不夠強、人聲不夠突出嗎？其實，蘋果今年9月透過軟體更新，為多款AirPods加入 ..."
+        },
+        {
           "title": "你的手機能用「真5G」嗎？三大電信支援機型完整名單一次看",
           "link": "https://3c.ltn.com.tw/news/68554",
           "date": "2026/12/06 11:00",
@@ -238,12 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68549",
           "date": "2026/12/05 11:31",
           "summary": "三星預計於明年1月或2月發表新一代旗艦手機S27系列，除了規格升級，售價也是外界關注的焦點。如今已有外媒搶先曝光全系 ..."
-        },
-        {
-          "title": "安卓車主等到了！YouTube終於登陸Android Auto 但有這些限制",
-          "link": "https://3c.ltn.com.tw/news/68548",
-          "date": "2026/12/05 11:01",
-          "summary": "Android車主等到了！Google今年5月預告，將首度讓Android Auto支援YouTube影片播放功能。 ..."
         }
       ]
     },
