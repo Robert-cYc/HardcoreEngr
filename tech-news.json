@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13 03:34",
+  "updated": "2026-12-13 09:40",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
+        {
+          "title": "Memory safe C and C++, checked at compile time",
+          "link": "https://safe-c-project.github.io/",
+          "date": "2026-12-13 05:21",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50873078"
+        },
         {
           "title": "I found re-used images in Alzheimer's papers",
           "link": "https://science.caseyhandmer.com/alzheimers/",
@@ -13,11 +20,32 @@
           "comments": "https://news.ycombinator.com/item?id=50870018"
         },
         {
-          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "title": "The extended Riemann hypothesis",
           "link": "https://math.mit.edu/~drew/erh/",
           "date": "2026-12-12 22:48",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=50870672"
+        },
+        {
+          "title": "Ask HN: What are you optimistic about?",
+          "link": "https://news.ycombinator.com/item?id=50872798",
+          "date": "2026-12-13 04:16",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50872798"
+        },
+        {
+          "title": "Oxford Handbooks",
+          "link": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+          "date": "2026-12-13 06:54",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50873458"
+        },
+        {
+          "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+          "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+          "date": "2026-12-13 04:34",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50872883"
         },
         {
           "title": "The abc conjecture [pdf]",
@@ -27,11 +55,11 @@
           "comments": "https://news.ycombinator.com/item?id=50867875"
         },
         {
-          "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-          "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
-          "date": "2026-12-13 01:03",
+          "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+          "link": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+          "date": "2026-12-13 08:54",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50871717"
+          "comments": "https://news.ycombinator.com/item?id=50874099"
         },
         {
           "title": "Installing PWA just became way easier",
@@ -41,20 +69,6 @@
           "comments": "https://news.ycombinator.com/item?id=50871407"
         },
         {
-          "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-          "link": "https://github.com/McFredward/TableTop-Beamer",
-          "date": "2026-12-12 17:02",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50867196"
-        },
-        {
-          "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-          "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
-          "date": "2026-12-12 21:13",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50869674"
-        },
-        {
           "title": "Cat Petting Simulator",
           "link": "https://pet-the-cat.pages.dev/",
           "date": "2026-12-12 20:19",
@@ -62,32 +76,18 @@
           "comments": "https://news.ycombinator.com/item?id=50869171"
         },
         {
-          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-          "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-          "date": "2026-12-12 17:42",
+          "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+          "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+          "date": "2026-12-13 01:03",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50867581"
+          "comments": "https://news.ycombinator.com/item?id=50871717"
         },
         {
-          "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-          "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-          "date": "2026-12-12 01:44",
+          "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+          "link": "https://github.com/McFredward/TableTop-Beamer",
+          "date": "2026-12-12 17:02",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50861722"
-        },
-        {
-          "title": "Critical security update in Home Assistant 2026.12.2",
-          "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-          "date": "2026-12-12 17:04",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50867211"
-        },
-        {
-          "title": "BMDS – Bare Metal Do Stuff",
-          "link": "https://github.com/jthwho/bmds",
-          "date": "2026-12-12 22:17",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50870327"
+          "comments": "https://news.ycombinator.com/item?id=50867196"
         }
       ]
     },
@@ -95,6 +95,12 @@
       "name": "CNN 科技",
       "site": "https://edition.cnn.com/business/tech",
       "items": [
+        {
+          "title": "Cyberattacks are ravaging the world. And AI is just getting started",
+          "link": "https://edition.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
+          "date": "2026-12-13",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
         {
           "title": "Can livestreams sell Gen Z on vintage Chanel and diamonds? TikTok says yes",
           "link": "https://edition.cnn.com/2026/12/12/business/tiktok-shop-gen-z",
@@ -105,12 +111,6 @@
           "title": "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider",
           "link": "https://edition.cnn.com/2026/12/11/investing/millions-of-customers-locked-out-of-their-savings-after-service-disruption-at-401-k-investment-firm",
           "date": "2026-12-11",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "Airlines say data from over half a million customers has been compromised",
-          "link": "https://edition.cnn.com/2026/12/12/business/european-airlines-data-compromised",
-          "date": "2026-12-12",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
@@ -174,6 +174,48 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "想買便宜手機更難了！連全球最熱賣的三星A系列都恐大砍出貨",
+          "link": "https://3c.ltn.com.tw/news/68638",
+          "date": "2026/12/13 17:00",
+          "summary": "受到記憶體等零組件成本上漲影響，手機愈賣愈貴，想買一支價格親民、規格又夠用的手機，明年恐怕更難了！市調機構Smart ..."
+        },
+        {
+          "title": "手機加密技術恐有一天不夠用！Google揭Android新安全布局",
+          "link": "https://3c.ltn.com.tw/news/68641",
+          "date": "2026/12/13 16:00",
+          "summary": "手機裡的個人資料，從照片、聊天紀錄到銀行交易，都仰賴加密技術保護，不過，隨著量子電腦技術不斷進步，現有的部分加密機制 ..."
+        },
+        {
+          "title": "外媒點名2026年最令人失望手機！三星這款旗艦慘中槍",
+          "link": "https://3c.ltn.com.tw/news/68628",
+          "date": "2026/12/13 15:00",
+          "summary": "2026年即將進入尾聲，外媒PhoneArena公布年度手機大賞，除了選出今年表現最出色的手機，也點名最令人失望的機 ..."
+        },
+        {
+          "title": "慘敗退場逾10年！電商巨頭傳重返手機市場 高層鬆口了",
+          "link": "https://3c.ltn.com.tw/news/68612",
+          "date": "2026/12/13 14:00",
+          "summary": "你還記得電商巨頭亞馬遜(Amazon)曾推出自家智慧型手機嗎？當年因銷售慘敗黯然退場，如今搭上AI熱潮，似乎有意捲土 ..."
+        },
+        {
+          "title": "冷氣冬天不用也在偷吃電！很多人只關機卻忘了這動作",
+          "link": "https://3c.ltn.com.tw/news/68640",
+          "date": "2026/12/13 13:00",
+          "summary": "天氣逐漸轉涼，不少人家中的冷氣已經好一陣子沒開了，但你是用遙控器關機就不管了，還是會特地拔掉插頭？其實，即使冷氣沒有 ..."
+        },
+        {
+          "title": "只有4GB也能順順跑！Google優化Android 18 拯救小記憶體手機",
+          "link": "https://3c.ltn.com.tw/news/68608",
+          "date": "2026/12/13 12:01",
+          "summary": "記憶體價格持續飆漲，讓手機廠商面臨不小的成本壓力，新款手機的記憶體容量難以再往上提升。不過，Android用戶迎來一 ..."
+        },
+        {
+          "title": "法國特福首款空氣清淨機 超靜音瞄準臥室與個人空間",
+          "link": "https://3c.ltn.com.tw/news/68574",
+          "date": "2026/12/13 12:00",
+          "summary": "法國家電品牌法國特福（Tefal），在台灣推出首款空氣清淨機 Pure Air Mini「小泡福」，鎖定小坪數住宅、 ..."
+        },
+        {
           "title": "新手機太貴買不下手！市調曝2027年「這類手機」將更吃香",
           "link": "https://3c.ltn.com.tw/news/68639",
           "date": "2026/12/13 11:08",
@@ -202,48 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68626",
           "date": "2026/12/12 15:00",
           "summary": "2026年哪款手機最出色？科技外媒Android Authority公布2026年度最佳手機評選結果，從今年實測的超 ..."
-        },
-        {
-          "title": "貴到連果粉都縮手了！市調揭iPhone 18 Pro系列賣輸前代",
-          "link": "https://3c.ltn.com.tw/news/68624",
-          "date": "2026/12/12 14:05",
-          "summary": "蘋果新款iPhone的魅力不如以往了嗎？市調機構Smart Analytics Global（SAG）公布2026年 ..."
-        },
-        {
-          "title": "被讚史上最美iPhone！蘋果20週年四曲面新機渲染圖曝光",
-          "link": "https://3c.ltn.com.tw/news/68634",
-          "date": "2026/12/12 13:00",
-          "summary": "蘋果明年將迎來iPhone問世20週年，外界盛傳將迎來一波外觀大改款，其中最受矚目的就是四曲面螢幕設計。知名爆料客I ..."
-        },
-        {
-          "title": "這家安卓品牌要重返台灣旗艦市場了！首款Ultra新機即將亮相",
-          "link": "https://3c.ltn.com.tw/news/68636",
-          "date": "2026/12/12 12:00",
-          "summary": "過去一年在台灣手機市場很低調的realme，終於又要有大動作了，realme宣布啟用全新品牌標語「Own Your ..."
-        },
-        {
-          "title": "ChatGPT大升級！首度真正看懂影片、聽懂聲音 使用額度還增至3倍",
-          "link": "https://3c.ltn.com.tw/news/68633",
-          "date": "2026/12/12 10:51",
-          "summary": "OpenAI今(12日)宣布推出新一代旗艦AI模型GPT-6.3 Astra，最大亮點是首度能直接理解影片及聲音，不 ..."
-        },
-        {
-          "title": "安卓早就有了！iPhone傳加入防窺功能 動態島變身「隱私島」",
-          "link": "https://3c.ltn.com.tw/news/68630",
-          "date": "2026/12/12 10:00",
-          "summary": "手機螢幕防窺功能，未來可能成為iPhone的新賣點。知名爆料客Ice Universe透露，蘋果有望在iPhone ..."
-        },
-        {
-          "title": "新機還沒上市就傳「被賜死」！超薄iPhone Air恐成兩代短命機",
-          "link": "https://3c.ltn.com.tw/news/68629",
-          "date": "2026/12/12 09:31",
-          "summary": "蘋果去年推出主打超薄設計的iPhone Air，原本希望為手機市場帶來新鮮感，沒想到買氣不如預期，如今再度傳出可能只 ..."
-        },
-        {
-          "title": "Android Auto 大改版正式展開測試！滿足「這些條件」可以搶先體驗",
-          "link": "https://3c.ltn.com.tw/news/68632",
-          "date": "2026/12/12 08:40",
-          "summary": "Google 近日在社群媒體貼文中證實，備受車主期待的 Android Auto 重大介面改版已正式進入測試階段並開 ..."
         }
       ]
     },
