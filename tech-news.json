@@ -1,93 +1,93 @@
 {
-  "updated": "2026-12-12 11:51",
+  "updated": "2026-12-13 03:34",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
-          "title": "GPT-6.3 Astra",
-          "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-          "date": "2026-12-11 18:57",
+          "title": "I found re-used images in Alzheimer's papers",
+          "link": "https://science.caseyhandmer.com/alzheimers/",
+          "date": "2026-12-12 21:44",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50857431"
+          "comments": "https://news.ycombinator.com/item?id=50870018"
         },
         {
-          "title": "Search smuggling: AI rigs its research to prove its point",
-          "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-          "date": "2026-12-12 06:09",
+          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "link": "https://math.mit.edu/~drew/erh/",
+          "date": "2026-12-12 22:48",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50863065"
+          "comments": "https://news.ycombinator.com/item?id=50870672"
         },
         {
-          "title": "Notes on the TRACE Act",
-          "link": "https://neilmacintyre.com/posts/trace-act/",
-          "date": "2026-12-12 05:16",
+          "title": "The abc conjecture [pdf]",
+          "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "date": "2026-12-12 18:11",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50862859"
+          "comments": "https://news.ycombinator.com/item?id=50867875"
         },
         {
-          "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-          "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-          "date": "2026-12-12 10:20",
+          "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+          "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+          "date": "2026-12-13 01:03",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50864368"
+          "comments": "https://news.ycombinator.com/item?id=50871717"
         },
         {
-          "title": "Cosmopolitan v5.0",
-          "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-          "date": "2026-12-11 23:10",
+          "title": "Installing PWA just became way easier",
+          "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+          "date": "2026-12-13 00:21",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50860580"
+          "comments": "https://news.ycombinator.com/item?id=50871407"
         },
         {
-          "title": "How Diplomats See the World",
-          "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-          "date": "2026-12-12 01:09",
+          "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+          "link": "https://github.com/McFredward/TableTop-Beamer",
+          "date": "2026-12-12 17:02",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50861500"
+          "comments": "https://news.ycombinator.com/item?id=50867196"
         },
         {
-          "title": "Show HN: I built a retro game console for my kids",
-          "link": "https://simedw.com/2026/12/10/skiva-retro-console/",
-          "date": "2026-12-10 14:04",
+          "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+          "link": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+          "date": "2026-12-12 21:13",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50838363"
+          "comments": "https://news.ycombinator.com/item?id=50869674"
         },
         {
-          "title": "Portable Markdown – A PDF Alternative",
-          "link": "https://portablemarkdown.com",
-          "date": "2026-12-11 21:32",
+          "title": "Cat Petting Simulator",
+          "link": "https://pet-the-cat.pages.dev/",
+          "date": "2026-12-12 20:19",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50859578"
+          "comments": "https://news.ycombinator.com/item?id=50869171"
         },
         {
-          "title": "Detecting unreported random number generation in scientific papers",
-          "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-          "date": "2026-12-11 21:40",
+          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+          "link": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+          "date": "2026-12-12 17:42",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50859662"
+          "comments": "https://news.ycombinator.com/item?id=50867581"
         },
         {
-          "title": "Show HN: Building a Peer to Peer \"Internet\"",
-          "link": "https://github.com/plainprince/pwb",
-          "date": "2026-12-12 10:35",
+          "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+          "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+          "date": "2026-12-12 01:44",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50864434"
+          "comments": "https://news.ycombinator.com/item?id=50861722"
         },
         {
-          "title": "Continual Learning with Symbolic World Models",
-          "link": "https://neocognition.io/blog/continual-learning-is-world-modeling",
-          "date": "2026-12-09 20:03",
+          "title": "Critical security update in Home Assistant 2026.12.2",
+          "link": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+          "date": "2026-12-12 17:04",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50828034"
+          "comments": "https://news.ycombinator.com/item?id=50867211"
         },
         {
-          "title": "Managing Ubuntu Desktops \"As Code\"",
-          "link": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
-          "date": "2026-12-09 21:45",
+          "title": "BMDS – Bare Metal Do Stuff",
+          "link": "https://github.com/jthwho/bmds",
+          "date": "2026-12-12 22:17",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50829379"
+          "comments": "https://news.ycombinator.com/item?id=50870327"
         }
       ]
     },
@@ -96,15 +96,21 @@
       "site": "https://edition.cnn.com/business/tech",
       "items": [
         {
-          "title": "His reality TV antics were mocked. Now, they power his real estate empire",
-          "link": "https://edition.cnn.com/2026/12/12/business/serhant-real-estate-owning-manhattan",
+          "title": "Can livestreams sell Gen Z on vintage Chanel and diamonds? TikTok says yes",
+          "link": "https://edition.cnn.com/2026/12/12/business/tiktok-shop-gen-z",
           "date": "2026-12-12",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
-          "title": "This cute 9-inch robot tour guide is operated by people with disabilities",
-          "link": "https://edition.cnn.com/2026/11/23/business/robot-tour-guide-operated-by-people-with-disabilities-spc",
-          "date": "2026-11-23",
+          "title": "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider",
+          "link": "https://edition.cnn.com/2026/12/11/investing/millions-of-customers-locked-out-of-their-savings-after-service-disruption-at-401-k-investment-firm",
+          "date": "2026-12-11",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
+        {
+          "title": "Airlines say data from over half a million customers has been compromised",
+          "link": "https://edition.cnn.com/2026/12/12/business/european-airlines-data-compromised",
+          "date": "2026-12-12",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
@@ -160,12 +166,6 @@
           "link": "https://edition.cnn.com/2026/12/04/tech/china-robot-relationship-rules-intl-hnk",
           "date": "2026-12-04",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "Jensen Huang made his first public remarks since the Nvidia scandal began. He did it in front of the friendliest crowd in DC",
-          "link": "https://edition.cnn.com/2026/12/02/tech/jensen-huang-surprise-gtc-conference",
-          "date": "2026-12-02",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         }
       ]
     },
@@ -173,6 +173,18 @@
       "name": "自由 3C 科技",
       "site": "https://3c.ltn.com.tw/",
       "items": [
+        {
+          "title": "新手機太貴買不下手！市調曝2027年「這類手機」將更吃香",
+          "link": "https://3c.ltn.com.tw/news/68639",
+          "date": "2026/12/13 11:08",
+          "summary": "手機愈賣愈貴，每次換機都愈來愈傷荷包，你還會堅持買最新款手機嗎？受到記憶體等零組件成本上漲影響，加上平價新機的選擇恐 ..."
+        },
+        {
+          "title": "蘋果明年傳推8款iPhone創史上最多！新機陣容一次看",
+          "link": "https://3c.ltn.com.tw/news/68635",
+          "date": "2026/12/13 09:00",
+          "summary": "明年想換iPhone的果粉，要有選擇障礙了，綜合傳聞指出，蘋果2027年可能一口氣推出多達8款新iPhone，創下 ..."
+        },
         {
           "title": "不只賣手機了！OPPO證實跨界推相機 4大規格搶先曝光",
           "link": "https://3c.ltn.com.tw/news/68637",
@@ -232,18 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68632",
           "date": "2026/12/12 08:40",
           "summary": "Google 近日在社群媒體貼文中證實，備受車主期待的 Android Auto 重大介面改版已正式進入測試階段並開 ..."
-        },
-        {
-          "title": "蘋果摺疊iPhone被狂摺100萬次！螢幕沒壞 轉軸先撐不住",
-          "link": "https://3c.ltn.com.tw/news/68625",
-          "date": "2026/12/12 08:30",
-          "summary": "摺疊手機到底耐不耐用？蘋果摺疊手機iPhone Duo迎來驚人的實測結果。美國科技媒體CNET歷經約7週的極限耐用度 ..."
-        },
-        {
-          "title": "免費仔快衝！出示這張圖領千元手機彩貼 加碼送最多30包衛生紙",
-          "link": "https://3c.ltn.com.tw/news/68631",
-          "date": "2026/12/12 08:07",
-          "summary": "想幫手機換個新造型，又不想多花錢？迎接雙12購物節，傑昇通信宣布，今(12日)起至12月31日推出年終回饋活動，民眾 ..."
         }
       ]
     },
@@ -251,6 +251,34 @@
       "name": "AI 人工智慧",
       "site": "https://technews.tw/category/ai/",
       "items": [
+        {
+          "title": "叫 AI「再檢查一次」沒用？專家揭自我審查盲點：模型只是在替舊答案找理由",
+          "link": "https://technews.tw/2026/12/13/generative-ai-self-correction-pitfalls/",
+          "date": "2026-12-13 03:30",
+          "summary": "生成式 AI 常被描述為能推理、比較選項，甚至自我審視，但實際使用時，卻常出現一種耐人尋味的現象：當模型先給出 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "AI 只看腹部 3D 外型，就能預測心臟衰竭等疾病風險",
+          "link": "https://technews.tw/2026/12/13/new-ai-predicts-disease-risk-from-3d-scans-of-your-abdomen/",
+          "date": "2026-12-13 01:30",
+          "summary": "美國團隊開發出一套人工智慧（AI）模型，只需分析腹部 3D 外型，就能估算內臟脂肪，並預測心臟衰竭、慢性腎臟病 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "比利時新創 Belfort Labs 推端對端加密 AI 聊天機器人 Bel-0，速度與隱私仍有明顯限制",
+          "link": "https://finance.technews.tw/2026/12/13/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of/",
+          "date": "2026-12-13 00:30",
+          "summary": "比利時新創 Belfort Labs 11 月 30 日發表研究預覽版大型語言模型 Bel-0，號稱全球首款端 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "太陽黑子相撞累積磁能，模擬重現 X 級閃焰爆發過程",
+          "link": "https://technews.tw/2026/12/13/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-16/",
+          "date": "2026-12-12 16:00",
+          "summary": "太陽黑子相撞產生的龐大能量，可能是太陽最強烈爆發的推手。美國國家科學基金會國家大氣研究中心（NSF NCAR） [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "AI 挖掘舊文獻找回 33 種 MXene、再造 11 種新材料，數秒環保製程助攻儲能與磁性科技",
           "link": "https://technews.tw/2026/12/12/ai-uncovers-forgotten-2d-materials/",
@@ -305,34 +333,6 @@
           "link": "https://technews.tw/2026/12/12/openai-first-chinese-subsidiary-shanghai-ai-hardware/",
           "date": "2026-12-12 01:55",
           "summary": "據外電報導，OpenAI 已在中國大陸成立首家子公司，主要負責支援供應鏈營運。OpenAI 去年斥資 65 億 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "台灣十年拚 2 GW 算力建設，沙崙智慧創新算力中心動土",
-          "link": "https://technews.tw/2026/12/12/taiwan-2gw-computing-power-shalun-smart-center-breaks-ground/",
-          "date": "2026-12-12 01:09",
-          "summary": "總統賴清德 11 日出席台南沙崙「智慧創新算力中心」動土典禮，宣布推動「台灣智慧國家行動方案」，規劃未來 10 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "AI 新藥早期實驗過關率高，但二期臨床成功率僅 19.5%",
-          "link": "https://technews.tw/2026/12/12/ais-drug-discovery-boom-faces-new-test-proving-its-medicines-work/",
-          "date": "2026-12-12 00:30",
-          "summary": "人工智慧（AI）研發新藥的資金持續湧入，但早期臨床數據顯示，藥物探索加速，未必等於提高成功率。AI 設計藥物能 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "星展前三季賺 103 億超車去年！執行總裁陳淑珊喊讓每項任務都有 AI 代理",
-          "link": "https://finance.technews.tw/2026/12/11/dbs-remit/",
-          "date": "2026-12-11 08:16",
-          "summary": "星展集團執行總裁陳淑珊今日來台與星展銀行（台灣）現任總經理黃思翰及候任總經理林子聰（Chu Chong）交流， [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "美封殺中國獲取晶片管道，東南亞資料中心多項建設急喊卡",
-          "link": "https://technews.tw/2026/12/11/southeast-asia-data-center-stopped/",
-          "date": "2026-12-11 08:08",
-          "summary": "隨著美國限制中國企業透過海外資料中心遠端存取先進 AI 晶片，原本蓬勃發展的東南亞資料中心產業，正面臨一波停擺 [&#8230;]",
           "comments": ""
         }
       ]
