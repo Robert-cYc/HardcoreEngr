@@ -1,19 +1,12 @@
 {
-  "updated": "2026-12-14 02:57",
+  "updated": "2026-12-14 09:59",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
-          "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-          "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-          "date": "2026-12-14 00:31",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50883369"
-        },
-        {
-          "title": "Why I Am Leaving Canonical",
+          "title": "I’m leaving Canonical and planning to support open source software in Namibia",
           "link": "https://vurt.org/articles/leaving-canonical/",
           "date": "2026-12-13 23:31",
           "summary": "Hacker News 全球技術社群熱門熱議",
@@ -27,11 +20,18 @@
           "comments": "https://news.ycombinator.com/item?id=50880229"
         },
         {
-          "title": "Young viewers are rapidly losing interest in AI-made content",
-          "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-          "date": "2026-12-14 01:37",
+          "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+          "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+          "date": "2026-12-10 19:32",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50883914"
+          "comments": "https://news.ycombinator.com/item?id=50843049"
+        },
+        {
+          "title": "An Update from Woolworths Group",
+          "link": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
+          "date": "2026-12-14 08:18",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50887013"
         },
         {
           "title": "Ask HN: What are you working on? (December 2026)",
@@ -41,11 +41,18 @@
           "comments": "https://news.ycombinator.com/item?id=50880426"
         },
         {
-          "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-          "link": "https://colo.to/vtv.html",
-          "date": "2026-12-14 00:45",
+          "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+          "link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+          "date": "2026-12-10 15:54",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50883499"
+          "comments": "https://news.ycombinator.com/item?id=50839932"
+        },
+        {
+          "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+          "link": "https://lasergrid.app/?from=rd-hn2",
+          "date": "2026-12-11 15:41",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50854572"
         },
         {
           "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
@@ -55,25 +62,18 @@
           "comments": "https://news.ycombinator.com/item?id=50851402"
         },
         {
-          "title": "At 17, Hannah Cairo Solved a Major Math Mystery (2025)",
-          "link": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
-          "date": "2026-12-14 01:18",
+          "title": "Slatedb, Etcd in Rust",
+          "link": "https://github.com/slatedb/slatedb",
+          "date": "2026-12-06 21:47",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50883757"
+          "comments": "https://news.ycombinator.com/item?id=50788156"
         },
         {
-          "title": "Native macOS on OnePlus Pad 2 Pro",
-          "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-          "date": "2026-12-13 21:00",
+          "title": "Loading the Dice in SQLite",
+          "link": "https://philipotoole.com/loading-the-dice-in-sqlite/",
+          "date": "2026-12-11 14:27",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50881180"
-        },
-        {
-          "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-          "link": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-          "date": "2026-12-10 15:54",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50839932"
+          "comments": "https://news.ycombinator.com/item?id=50853562"
         },
         {
           "title": "First steps on a new server",
@@ -83,11 +83,11 @@
           "comments": "https://news.ycombinator.com/item?id=50876802"
         },
         {
-          "title": "MIT CADR Lisp Machine Emulator in the Browser",
-          "link": "https://stass.github.io/webcadr/",
-          "date": "2026-12-14 00:25",
+          "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+          "link": "https://colo.to/vtv.html",
+          "date": "2026-12-14 00:45",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50883325"
+          "comments": "https://news.ycombinator.com/item?id=50883499"
         }
       ]
     },
@@ -96,21 +96,21 @@
       "site": "https://edition.cnn.com/business/tech",
       "items": [
         {
+          "title": "‘2027 is going to be worse than 2026’: America’s housing market shows few signs of relief",
+          "link": "https://edition.cnn.com/2026/12/14/economy/housing-market-2027",
+          "date": "2026-12-14",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
+        {
+          "title": "Instagram, WhatsApp and other Meta products report outages, says internet watchdog",
+          "link": "https://edition.cnn.com/2026/12/14/tech/whatsapp-instagram-facebook-report-outages-intl-hnk",
+          "date": "2026-12-14",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
+        {
           "title": "Cyberattacks are ravaging the world. And AI is just getting started",
           "link": "https://edition.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
           "date": "2026-12-13",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "Christmas means splurging for some families. For this one, it means hanging lights to make ends meet",
-          "link": "https://edition.cnn.com/2026/12/13/economy/christmas-lights-family-affordability-squeeze",
-          "date": "2026-12-13",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "Can livestreams sell Gen Z on vintage Chanel and diamonds? TikTok says yes",
-          "link": "https://edition.cnn.com/2026/12/12/business/tiktok-shop-gen-z",
-          "date": "2026-12-12",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
@@ -174,6 +174,42 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "foodpanda會員賺到了！免費送1年Agoda鑽石會籍 訂房最低75折",
+          "link": "https://3c.ltn.com.tw/news/68619",
+          "date": "2026/12/14 14:10",
+          "summary": "迎接年末旅遊旺季，foodpanda宣布攜手旅遊訂房平台Agoda展開區域策略合作，涵蓋台灣、新加坡、香港等8大外送 ..."
+        },
+        {
+          "title": "柯達宣布重啟微縮膠片生產！號稱保存500年 以老技術防範駭客攻擊",
+          "link": "https://3c.ltn.com.tw/news/68647",
+          "date": "2026/12/14 14:00",
+          "summary": "以底片起家的柯達（Eastman Kodak）宣布重返微縮膠片（microfilm）生產，4 類 8 款產品 202 ..."
+        },
+        {
+          "title": "Meta驚傳大當機！FB、IG、Threads無法正常發文",
+          "link": "https://3c.ltn.com.tw/news/68650",
+          "date": "2026/12/14 13:43",
+          "summary": "Meta 旗下多項服務今（14）日都傳出異常，Facebook、Instagram、WhatsApp 及 AI 助理 ..."
+        },
+        {
+          "title": "LINE狂收費網喊棄用！替代App被推爆 改訊息、預約發送都免費",
+          "link": "https://3c.ltn.com.tw/news/68649",
+          "date": "2026/12/14 13:25",
+          "summary": "LINE愈來愈多功能要收費，讓不少台灣用戶忍不住喊出「不想再用了」，近期有網友在Threads發文號召抵制LINE， ..."
+        },
+        {
+          "title": "《俠盜獵車手 6》線上模式消息曝光！有望明年第二季登場 PC版蓄勢待發",
+          "link": "https://3c.ltn.com.tw/news/68645",
+          "date": "2026/12/14 12:00",
+          "summary": "今年 11 月 19 日《俠盜獵車手 6》正式上線，全球玩家都陷入瘋狂，探討主線劇情、搜索地圖彩蛋等，而隨著玩家普遍 ..."
+        },
+        {
+          "title": "2026最佳拍照手機是它！攝影專家票選 冠軍不是蘋果、三星",
+          "link": "https://3c.ltn.com.tw/news/68646",
+          "date": "2026/12/14 11:01",
+          "summary": "手機拍照已成為不少人選購新機的重要考量，究竟今年哪款手機最受攝影專家青睞？知名攝影專業外媒《PetaPixel》公布 ..."
+        },
+        {
           "title": "2026 年度相機評選出爐！Sony 大獲全勝 這款評為「攝影師最後一台相機」",
           "link": "https://3c.ltn.com.tw/news/68642",
           "date": "2026/12/14 10:00",
@@ -208,42 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68641",
           "date": "2026/12/13 16:00",
           "summary": "手機裡的個人資料，從照片、聊天紀錄到銀行交易，都仰賴加密技術保護，不過，隨著量子電腦技術不斷進步，現有的部分加密機制 ..."
-        },
-        {
-          "title": "外媒點名2026年最令人失望手機！三星這款旗艦慘中槍",
-          "link": "https://3c.ltn.com.tw/news/68628",
-          "date": "2026/12/13 15:00",
-          "summary": "2026年即將進入尾聲，外媒PhoneArena公布年度手機大賞，除了選出今年表現最出色的手機，也點名最令人失望的機 ..."
-        },
-        {
-          "title": "慘敗退場逾10年！電商巨頭傳重返手機市場 高層鬆口了",
-          "link": "https://3c.ltn.com.tw/news/68612",
-          "date": "2026/12/13 14:00",
-          "summary": "你還記得電商巨頭亞馬遜(Amazon)曾推出自家智慧型手機嗎？當年因銷售慘敗黯然退場，如今搭上AI熱潮，似乎有意捲土 ..."
-        },
-        {
-          "title": "冷氣冬天不用也在偷吃電！很多人只關機卻忘了這動作",
-          "link": "https://3c.ltn.com.tw/news/68640",
-          "date": "2026/12/13 13:00",
-          "summary": "天氣逐漸轉涼，不少人家中的冷氣已經好一陣子沒開了，但你是用遙控器關機就不管了，還是會特地拔掉插頭？其實，即使冷氣沒有 ..."
-        },
-        {
-          "title": "只有4GB也能順順跑！Google優化Android 18 拯救小記憶體手機",
-          "link": "https://3c.ltn.com.tw/news/68608",
-          "date": "2026/12/13 12:01",
-          "summary": "記憶體價格持續飆漲，讓手機廠商面臨不小的成本壓力，新款手機的記憶體容量難以再往上提升。不過，Android用戶迎來一 ..."
-        },
-        {
-          "title": "法國特福首款空氣清淨機 超靜音瞄準臥室與個人空間",
-          "link": "https://3c.ltn.com.tw/news/68574",
-          "date": "2026/12/13 12:00",
-          "summary": "法國家電品牌法國特福（Tefal），在台灣推出首款空氣清淨機 Pure Air Mini「小泡福」，鎖定小坪數住宅、 ..."
-        },
-        {
-          "title": "新手機太貴買不下手！市調曝2027年「這類手機」將更吃香",
-          "link": "https://3c.ltn.com.tw/news/68639",
-          "date": "2026/12/13 11:08",
-          "summary": "手機愈賣愈貴，每次換機都愈來愈傷荷包，你還會堅持買最新款手機嗎？受到記憶體等零組件成本上漲影響，加上平價新機的選擇恐 ..."
         }
       ]
     },
@@ -252,87 +252,87 @@
       "site": "https://technews.tw/category/ai/",
       "items": [
         {
-          "title": "美聯準會官員卡西卡里：未見 AI 產業完全泡沫化跡象",
-          "link": "https://finance.technews.tw/2026/12/14/fed-kashkari-no-signs-ai-bubble/",
-          "date": "2026-12-14 02:00",
-          "summary": "美國明尼阿波利斯聯邦準備銀行總裁卡西卡里（Neel Kashkari）今天表示，他目前並未看到人工智慧（AI） [&#8230;]",
+          "title": "短影音恐影響孩子專注力，專家籲每日閱讀 1 小時",
+          "link": "https://technews.tw/2026/12/14/short-videos-affect-children-attention-experts-urge-daily-reading/",
+          "date": "2026-12-14 09:50",
+          "summary": "短影音導致注意力碎片化，專家呼籲在 AI 快速普及的時代，孩子更需要透過深度閱讀累積知識，建立自己的「大腦資料 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "數學奇才陶哲軒：人類不再是智識宇宙中心，AI 正掀起認知界的哥白尼革命",
-          "link": "https://technews.tw/2026/12/14/terence-tao-ai-revolution/",
-          "date": "2026-12-14 01:40",
-          "summary": "任教於加州大學洛杉磯分校（UCLA）的知名數學家陶哲軒（Terence Tao），近期接受「世界科學節」（Wo [&#8230;]",
+          "title": "主動式 ETF 幾乎全軍覆沒！0056 定期定額飆破 27.6 億創天量",
+          "link": "https://finance.technews.tw/2026/12/14/00981a/",
+          "date": "2026-12-14 09:16",
+          "summary": "台股 11 月面臨劇烈震盪，市場避險情緒升溫，台股主動式 ETF 則面臨超乎預期的修正壓力，資金明顯流向具備息 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "AI 與 ASIC 浪潮推升測試需求，高盛力挺精測將迎接強勁成長",
-          "link": "https://finance.technews.tw/2026/12/14/ai-is-exhibiting-neuro-language-communication-that-is-difficult-for-humans-to-understand/",
-          "date": "2026-12-14 01:30",
-          "summary": "外資高盛（Goldman Sachs）最新研究報告指出，隨著人工智慧（AI）基礎設施投資持續擴大，以及雲端超大 [&#8230;]",
+          "title": "AI 模型難以預測，Anthropic 執行長坦言連專家也未必懂",
+          "link": "https://technews.tw/2026/12/14/ai-models-unpredictable-anthropic-ceo-experts/",
+          "date": "2026-12-14 09:10",
+          "summary": "人工智慧（AI）巨頭 Anthropic 執行長阿莫迪表示，Anthropic 並不了解 AI 模型內部的運作 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "AI 技術發展助長網攻風險，川普下令聯邦機關盤點資安漏洞",
-          "link": "https://infosecu.technews.tw/2026/12/14/ai-tech-fuels-cyber-attack-risks-trump-orders-federal-agencies-audit-vulnerabilities/",
-          "date": "2026-12-14 01:30",
-          "summary": "美國白宮 11 日公布備忘錄，總統川普要求各個聯邦政府非軍事機關 90 天內評估連網系統面臨的資安風險。 法新 [&#8230;]",
+          "title": "AI 末日預言引焦慮，韋氏辭典 2026 年度代表字：能動性",
+          "link": "https://ccc.technews.tw/2026/12/14/ai-doomsday-anxiety-merriam-webster-2026-word-agency/",
+          "date": "2026-12-14 09:00",
+          "summary": "人工智慧（AI）末日預言層出不窮，甚至促使部分民眾開始囤積食物、飲用水和發電機，美國辭典出版商韋氏公司今天評選 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "美加強管制輝達晶片，專家籲台灣 AI 供應鏈正視地緣政治風險",
-          "link": "https://technews.tw/2026/12/14/us-tightens-nvidia-chip-controls-taiwan-ai-supply-chain-geopolitical-risks/",
-          "date": "2026-12-14 01:30",
-          "summary": "輝達執行長黃仁勳外遇風波引發美國政府一系列加強出口管制措施，輝達也擬定計畫限制中國取得輝達晶片。長期研究地緣政 [&#8230;]",
+          "title": "昇騰晶片出貨量已逾百萬顆！華為徐直軍：今年營收有望首破 1 兆人民幣",
+          "link": "https://technews.tw/2026/12/14/huawei-ascend-ai-chip-shipments/",
+          "date": "2026-12-14 08:39",
+          "summary": "華為預期，旗下昇騰（Ascend）AI 晶片出貨量在 2026 年突破 100 萬顆後，未來五年還將成長 10 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "OpenAI 上月營收幾乎全線落後目標，寄望新模型救火",
-          "link": "https://finance.technews.tw/2026/12/14/openai-revenue-misses-targets-hopes-new-model/",
-          "date": "2026-12-14 01:10",
-          "summary": "《華爾街日報》報導，OpenAI 11 月幾乎所有業務部門的第四季營收都落後目標，突顯近期推出的模型表現平平， [&#8230;]",
+          "title": "美擬推「一毫秒點名」防堵輝達晶片外流，公開數據揭中國 AI 大廠疑早在用 Blackwell",
+          "link": "https://technews.tw/2026/12/14/us-investigates-nvidia-chips-flow-china/",
+          "date": "2026-12-14 08:30",
+          "summary": "美國國會正加速研擬一套更嚴格的晶片追蹤機制，試圖堵住輝達（Nvidia）高階 AI 晶片流向中國的漏洞。最新構 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "Nscale 停工燒向戴爾、租金回收添憂  PC 出貨恐縮",
-          "link": "https://finance.technews.tw/2026/12/14/nscale-shutdown-dell-rental-recovery-pc-shipments-drop/",
-          "date": "2026-12-14 00:40",
-          "summary": "獲輝達 (Nvidia Corp.) 投資的新興 AI 雲端 (Neocloud) 服務商 Nscale 因融 [&#8230;]",
+          "title": "AI 晶片融資激增＋抵押品折舊快  FT：景氣反轉不妙",
+          "link": "https://technews.tw/2026/12/14/rapid-ai-chip-depreciation-could-leave-borrowers-struggling-to-repay-debt/",
+          "date": "2026-12-14 08:10",
+          "summary": "隨著 AI 開發商、新興 AI 雲端服務商（Neocloud）紛紛透過舉債籌措晶片採購資金，AI 晶片抵押融資 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "新創 World Mechanics 獲 a16z 領投 3,000 萬美元，專攻機器人 AI 可解釋性",
-          "link": "https://finance.technews.tw/2026/12/14/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-          "date": "2026-12-14 00:35",
-          "summary": "專注研究實體 AI（Physical AI）可解釋性的新創 World Mechanics 9 日宣布成立，並 [&#8230;]",
+          "title": "美中科技交鋒加劇，中國學者：2027 年恐開打新一輪科技戰",
+          "link": "https://finance.technews.tw/2026/12/14/us-china-tech-clash-intensifies-chinese-scholar-warns-new-tech-war-2027/",
+          "date": "2026-12-14 07:50",
+          "summary": "今年第四次「川習會」將隨 G20 邁阿密峰會同時登場，近來美中貿易領域較趨緩和，但科技領域交鋒加劇。中國學者認 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "史上最大合併案告吹，特斯拉、SpaceX 破局原因是這三個",
-          "link": "https://finance.technews.tw/2026/12/14/tesla-spacex-merger-talks-end-over-valuation-disagreement/",
-          "date": "2026-12-13 23:50",
-          "summary": "12 月 7 日，特斯拉（Tesla）與 SpaceX 同步宣布終止合併談判。特斯拉股價當天重挫 10.36% [&#8230;]",
+          "title": "台股跌破 4 萬點何時止穩回升？統一投信董永寬：關鍵轉折看兩大訊號",
+          "link": "https://finance.technews.tw/2026/12/14/00428a/",
+          "date": "2026-12-14 07:16",
+          "summary": "台股在跌破 4 萬點大關後進入修正整理格局，面對投資人對 AI 產業投資放緩的疑慮，統一投信總經理董永寬表示， [&#8230;]",
           "comments": ""
         },
         {
-          "title": "資工不再是鐵飯碗？AI 改寫升學版圖，美國大學生改選資安、醫療與實體技職",
-          "link": "https://technews.tw/2026/12/14/ai-implementation-talent-truth/",
-          "date": "2026-12-13 23:45",
-          "summary": "人工智慧（AI）持續重塑全球勞動市場，也正提早改變年輕世代的升學選擇。最新觀察顯示，如今學生挑選科系時，不再只 [&#8230;]",
+          "title": "與台積電競爭 17 年！中芯創辦人嘆「三大關鍵」難複製：張忠謀早已定調",
+          "link": "https://technews.tw/2026/12/14/smic-see-tsmc/",
+          "date": "2026-12-14 07:10",
+          "summary": "中芯國際共同創辦人謝志峰近日接受中媒騰訊網專訪，在被問到台積電最難被複製的是什麼？他認為是台積電的文化，這不是 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "雲端大廠從買家變賣家！亞馬遜明年底開賣自研 AI 晶片 Trainium，如何突圍輝達、Google 兩座大山？",
-          "link": "https://technews.tw/2026/12/14/google-tpu-shipments-rival-nvidia-amazon-worries-cloud-chips/",
-          "date": "2026-12-13 23:30",
-          "summary": "亞馬遜自研 AI 晶片 Trainium 即將對外銷售，開啟新事業。從晶片成熟度到軟體生態系，這場追趕輝達與 [&#8230;]",
+          "title": "彭博 2027 經濟八大風險台海入列，若開戰全球損失逾 165 兆",
+          "link": "https://technews.tw/2026/12/14/bloomberg-2027-economic-risks-taiwan-strait-conflict-global-losses/",
+          "date": "2026-12-14 07:10",
+          "summary": "彭博今天在報導中，分析明年全球經濟八大風險，將台海衝突列為重大威脅之一，並稱一旦戰事導致台灣半導體供應中斷，全 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
-          "link": "https://finance.technews.tw/2026/12/13/ai-cost-myth/",
-          "date": "2026-12-13 14:45",
-          "summary": "AI 模型價格持續走低，但企業在實際使用上的支出，卻未必因此明顯下降。最新產業分析指出，雖然每單位運算成本正在 [&#8230;]",
+          "title": "AI 股賣壓加重  美股基金單週慘失血 209 億美元",
+          "link": "https://finance.technews.tw/2026/12/14/us-equity-funds-suffer-20-9-billion-weekly-outflow/",
+          "date": "2026-12-14 06:40",
+          "summary": "先前全球股市高度依賴 AI 熱潮，但隨著估值疑慮逐漸浮現，加上美國聯準會（Fed）釋出進一步升息訊號，市場樂觀 [&#8230;]",
           "comments": ""
         }
       ]
@@ -342,87 +342,87 @@
       "site": "https://technews.tw/category/semiconductor/",
       "items": [
         {
-          "title": "三星 HBM 市占率急追  與 SK 海力士差距縮至個位數",
-          "link": "https://technews.tw/2026/12/14/samsung-narrows-hbm-market-share-gap-with-sk-hynix-to-single-digits/",
-          "date": "2026-12-14 02:40",
-          "summary": "全球高頻寬記憶體（HBM）市場競爭升溫，隨著主流產品由 HBM3E 轉向 HBM4，韓系記憶體大廠三星電子（S [&#8230;]",
+          "title": "主動式 ETF 幾乎全軍覆沒！0056 定期定額飆破 27.6 億創天量",
+          "link": "https://finance.technews.tw/2026/12/14/00981a/",
+          "date": "2026-12-14 09:16",
+          "summary": "台股 11 月面臨劇烈震盪，市場避險情緒升溫，台股主動式 ETF 則面臨超乎預期的修正壓力，資金明顯流向具備息 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "三星考慮以 3 千億韓圜入股 AI 晶片設計公司 Rebellions，估值達 5 兆韓圜",
-          "link": "https://finance.technews.tw/2026/12/14/samsung-considers-226-mil-investment-in-korean-chipmaker-rebellions/",
-          "date": "2026-12-14 02:30",
-          "summary": "韓聯社（Yonhap）13 日引述市場消息人士報導，三星電子（Samsung Electronics）正考慮股 [&#8230;]",
+          "title": "昇騰晶片出貨量已逾百萬顆！華為徐直軍：今年營收有望首破 1 兆人民幣",
+          "link": "https://technews.tw/2026/12/14/huawei-ascend-ai-chip-shipments/",
+          "date": "2026-12-14 08:39",
+          "summary": "華為預期，旗下昇騰（Ascend）AI 晶片出貨量在 2026 年突破 100 萬顆後，未來五年還將成長 10 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "台積電帶來人潮，熊本機場對外鐵道估 2034 年度營運",
-          "link": "https://technews.tw/2026/12/14/tsmc-crowds-kumamoto-airport-railway-2034/",
-          "date": "2026-12-14 02:20",
-          "summary": "旅客進出日本熊本機場，目前以搭乘巴士或自駕為主，熊本縣廳官員表示，規劃興建熊本機場對外聯絡鐵道，終點站為台積電 [&#8230;]",
+          "title": "AI 晶片融資激增＋抵押品折舊快  FT：景氣反轉不妙",
+          "link": "https://technews.tw/2026/12/14/rapid-ai-chip-depreciation-could-leave-borrowers-struggling-to-repay-debt/",
+          "date": "2026-12-14 08:10",
+          "summary": "隨著 AI 開發商、新興 AI 雲端服務商（Neocloud）紛紛透過舉債籌措晶片採購資金，AI 晶片抵押融資 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "美光財報公布前夕，德銀逆勢看多指 AI 記憶體超級週期延續至 2028 年",
-          "link": "https://finance.technews.tw/2026/12/14/bucking-the-trend-deutsche-bank-remains-bullish-predicting-the-ai-%e2%80%8b%e2%80%8bmemory-supercycle-will-extend-through-2028/",
-          "date": "2026-12-14 02:00",
-          "summary": "記憶體大廠美光（Micron）本周即將公布最新一季財報。針對近期股價較6月歷史高點回檔約四成，市場對記憶體景氣 [&#8230;]",
+          "title": "美中科技交鋒加劇，中國學者：2027 年恐開打新一輪科技戰",
+          "link": "https://finance.technews.tw/2026/12/14/us-china-tech-clash-intensifies-chinese-scholar-warns-new-tech-war-2027/",
+          "date": "2026-12-14 07:50",
+          "summary": "今年第四次「川習會」將隨 G20 邁阿密峰會同時登場，近來美中貿易領域較趨緩和，但科技領域交鋒加劇。中國學者認 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "中國七大 AI 實驗室加速導入華為昇騰，國產算力崛起仍面臨三大瓶頸",
-          "link": "https://technews.tw/2026/12/14/seven-major-chinese-ai-labs-accelerate-adoption-of-huawei-ascend/",
-          "date": "2026-12-14 01:45",
-          "summary": "根據中國媒體報導，中國AI產業近期出現重要變化，短短一個月內，已有七家AI實驗室或相關機構陸續導入華為昇騰（A [&#8230;]",
+          "title": "台股跌破 4 萬點何時止穩回升？統一投信董永寬：關鍵轉折看兩大訊號",
+          "link": "https://finance.technews.tw/2026/12/14/00428a/",
+          "date": "2026-12-14 07:16",
+          "summary": "台股在跌破 4 萬點大關後進入修正整理格局，面對投資人對 AI 產業投資放緩的疑慮，統一投信總經理董永寬表示， [&#8230;]",
           "comments": ""
         },
         {
-          "title": "產能利用率持高檔、12 吋晶圓助攻！高盛評級世界中立，目標價 127 元",
-          "link": "https://technews.tw/2026/12/14/goldman-sachs-2026-11-vanguard/",
-          "date": "2026-12-14 01:32",
-          "summary": "美系外資高盛出具最新報告指出，隨著世界先進產能利用率維持高檔，加上產品組合逐步朝 12 吋晶圓升級，有助於帶動 [&#8230;]",
+          "title": "與台積電競爭 17 年！中芯創辦人嘆「三大關鍵」難複製：張忠謀早已定調",
+          "link": "https://technews.tw/2026/12/14/smic-see-tsmc/",
+          "date": "2026-12-14 07:10",
+          "summary": "中芯國際共同創辦人謝志峰近日接受中媒騰訊網專訪，在被問到台積電最難被複製的是什麼？他認為是台積電的文化，這不是 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "AI 與 ASIC 浪潮推升測試需求，高盛力挺精測將迎接強勁成長",
-          "link": "https://finance.technews.tw/2026/12/14/ai-is-exhibiting-neuro-language-communication-that-is-difficult-for-humans-to-understand/",
-          "date": "2026-12-14 01:30",
-          "summary": "外資高盛（Goldman Sachs）最新研究報告指出，隨著人工智慧（AI）基礎設施投資持續擴大，以及雲端超大 [&#8230;]",
+          "title": "習近平會德總理後，中國商務部解除 ASML 德國供應商管制",
+          "link": "https://technews.tw/2026/12/14/xi-meets-german-chancellor-china-lifts-asml-supplier-controls/",
+          "date": "2026-12-14 06:30",
+          "summary": "中國國家主席習近平台灣時間今天上午在美國邁阿密會見德國總理梅爾茨，習近平並提到中歐貿易摩擦問題。兩人會面後不久 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "聯電 11 月營收維持高檔，高盛微調目標價至 99 元",
-          "link": "https://finance.technews.tw/2026/12/14/umcs-november-revenue-remains-at-a-high-level/",
-          "date": "2026-12-14 01:15",
-          "summary": "外資高盛（Goldman Sachs）最新研究報告指出，晶圓代工大廠聯電11月營收達新台幣250億元，較202 [&#8230;]",
+          "title": "小摩：LTA 重塑記憶體超級週期，2028 年價格回檔不再等於獲利崩盤",
+          "link": "https://finance.technews.tw/2026/12/14/lta-reshapes-the-memory-supercycle/",
+          "date": "2026-12-14 06:00",
+          "summary": "針對市場普遍擔憂記憶體價格終將反轉的情況，外資摩根大通（J.P. Morgan；小摩）的報告指出，本輪記憶體超 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "AI 晶片大型化台積電成主要受惠者，2030 年 CoWoS-L 占比達77%，EMIB-T 為 17%",
-          "link": "https://finance.technews.tw/2026/12/14/tsmc-set-to-be-major-beneficiary-of-trend-toward-larger-ai-chips/",
-          "date": "2026-12-14 01:00",
-          "summary": "曾經支撐AI晶片爆發性成長的CoWoS封裝技術，正迎來世代交替。隨著AI加速器持續擴大運算裸晶（Compute [&#8230;]",
+          "title": "記憶體價格恐提前轉跌  韓券商下修三星目標價",
+          "link": "https://finance.technews.tw/2026/12/14/south-korean-brokerages-cut-samsung-price-targets/",
+          "date": "2026-12-14 06:00",
+          "summary": "受限於 PC 與智慧型手機需求復甦不如預期，通路庫存壓力上升，傳統記憶體價格恐提前反轉向下。韓國券商 Kiwo [&#8230;]",
           "comments": ""
         },
         {
-          "title": "美團隊開發免調校微型光子晶片，單束紅外光直轉紅綠藍三色光",
-          "link": "https://technews.tw/2026/12/14/infrared-laser-rgb-photonic-chip-quantum-computing/",
-          "date": "2026-12-14 00:10",
-          "summary": "美國馬里蘭大學與聯合量子研究所（JQI）研究團隊近日宣布，已成功打造出一款微型光子晶片，能將單一頻率的紅外線雷 [&#8230;]",
+          "title": "大亞布局低軌衛星、無人機！董事長沈尚弘：台灣不缺電但綠電卡關",
+          "link": "https://finance.technews.tw/2026/12/14/ultra-high-voltage-cable/",
+          "date": "2026-12-14 05:21",
+          "summary": "大亞 2026 年前 10 月合併營收達 311.72 億元，年增 20.46%，董事長沈尚弘今日表示，儘管今 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "雲端大廠從買家變賣家！亞馬遜明年底開賣自研 AI 晶片 Trainium，如何突圍輝達、Google 兩座大山？",
-          "link": "https://technews.tw/2026/12/14/google-tpu-shipments-rival-nvidia-amazon-worries-cloud-chips/",
-          "date": "2026-12-13 23:30",
-          "summary": "亞馬遜自研 AI 晶片 Trainium 即將對外銷售，開啟新事業。從晶片成熟度到軟體生態系，這場追趕輝達與 [&#8230;]",
+          "title": "百度 GitHub 錯誤回報急刪反露餡，疑似動用逾 6,000 顆禁售輝達 B300 晶片訓練 AI",
+          "link": "https://technews.tw/2026/12/14/baidu-banned-nvidia-b300-chips-ai-training/",
+          "date": "2026-12-14 04:40",
+          "summary": "百度深度學習框架 PaddlePaddle 的一名開發者，日前在調查 ERNIE-5.5-Omni-Flash [&#8230;]",
           "comments": ""
         },
         {
-          "title": "實驗為何失敗一看就知道，比米粒還小的微型晶片每半秒回傳反應數據",
-          "link": "https://technews.tw/2026/12/14/this-tiny-chip-could-solve-one-of-chemistrys-biggest-challenges/",
-          "date": "2026-12-13 23:20",
-          "summary": "研究人員開發出一款比米粒還小的無線晶片，能直接放入試管內，連續追蹤化學反應進行中的變化，為化學實驗帶來新的監測 [&#8230;]",
+          "title": "護盤台積電慘賠 104 億元？台銀嚴正澄清是「客戶分點下單」",
+          "link": "https://finance.technews.tw/2026/12/14/brokerage/",
+          "date": "2026-12-14 04:12",
+          "summary": "針對近日社群引用券商分點交易數據，指稱「台灣銀行護盤台積電慘賠 104 億元」，引發市場關注。台灣銀行今日發布 [&#8230;]",
           "comments": ""
         }
       ]
@@ -431,6 +431,62 @@
       "name": "零組件",
       "site": "https://technews.tw/category/component/",
       "items": [
+        {
+          "title": "光寶科加碼高雄廠 6.8 億元投資，擴大全球 AI 電源產能",
+          "link": "https://technews.tw/2026/12/14/lite-on-kaohsiung-power-upgrade-capex-growth/",
+          "date": "2026-12-14 09:06",
+          "summary": "因應 AI 資料中心高功率電源需求成長，光寶科持續擴大台灣及海外生產布局。光寶科今（14）日公告，董事會通過高 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "元太董事會通過購置友達華亞段土地，交易金額逾 27 億元",
+          "link": "https://finance.technews.tw/2026/12/14/e-ink-and-auo/",
+          "date": "2026-12-14 08:34",
+          "summary": "E Ink 元太科技的董事會決議通過，向友達光電購置現有元太林口廠房所在的華亞段土地。 友達 14 日下午在重 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "川湖營運穩守基本盤，明年 Q1~Q2 可望重拾動能",
+          "link": "https://finance.technews.tw/2026/12/14/king-slide-expected-to-regain-momentum-in-q1-and-q2-next-year/",
+          "date": "2026-12-14 07:20",
+          "summary": "伺服器導軌廠川湖經歷 7、8 月急單效應，受客戶產品轉換以及長短料等影響，近幾月營收回落，不過仍持穩在 45 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "習近平會德總理後，中國商務部解除 ASML 德國供應商管制",
+          "link": "https://technews.tw/2026/12/14/xi-meets-german-chancellor-china-lifts-asml-supplier-controls/",
+          "date": "2026-12-14 06:30",
+          "summary": "中國國家主席習近平台灣時間今天上午在美國邁阿密會見德國總理梅爾茨，習近平並提到中歐貿易摩擦問題。兩人會面後不久 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "氣溫下探小心手機「凍壞」，低於 0°C 恐傷 iPhone 電池、加速老化",
+          "link": "https://technews.tw/2026/12/14/iphone-low-temperature-protection-guide/",
+          "date": "2026-12-14 04:10",
+          "summary": "隨著氣溫下探，iPhone 在寒冷環境中的表現也可能明顯變差。蘋果（Apple）官方指出，iPhone 的建議 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "啟發自小提琴木製零件，瑞士科學家研發木製衛星",
+          "link": "https://technews.tw/2026/12/14/falling-satellites-could-damage-the-ozone-layer-swiss-scientists-build-a-wooden-satellite/",
+          "date": "2026-12-14 03:29",
+          "summary": "隨著低軌衛星產業蓬勃發展，太空活動對地球環境造成的影響日益受到關注。目前地球軌道上約有 1.7 萬顆運作中的衛 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "美國電池 232 調查啟動，儲能硬體與軟體皆納入審查",
+          "link": "https://technews.tw/2026/12/14/us-battery-232-investigation-energy-storage-hardware-software/",
+          "date": "2026-12-14 03:01",
+          "summary": "美國商務部於 11 日披露，已依據《1962 年貿易擴展法》第 232 條，針對進口電池及其衍生產品啟動國家安 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "Google AI 開發工具 Antigravity 傳異常耗損 SSD，單一用戶累計寫入高達 210TB",
+          "link": "https://technews.tw/2026/12/14/developers-report-google-ai-antigravity-writes-massively-ssd/",
+          "date": "2026-12-14 03:00",
+          "summary": "據外媒報導，Google 旗下的代理式 AI 寫程式工具「Antigravity」近期傳出異常大量寫入固態硬碟 [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "美光財報公布前夕，德銀逆勢看多指 AI 記憶體超級週期延續至 2028 年",
           "link": "https://finance.technews.tw/2026/12/14/bucking-the-trend-deutsche-bank-remains-bullish-predicting-the-ai-%e2%80%8b%e2%80%8bmemory-supercycle-will-extend-through-2028/",
@@ -458,62 +514,6 @@
           "date": "2026-12-14 01:00",
           "summary": "曾經支撐AI晶片爆發性成長的CoWoS封裝技術，正迎來世代交替。隨著AI加速器持續擴大運算裸晶（Compute [&#8230;]",
           "comments": ""
-        },
-        {
-          "title": "Nscale 停工燒向戴爾、租金回收添憂  PC 出貨恐縮",
-          "link": "https://finance.technews.tw/2026/12/14/nscale-shutdown-dell-rental-recovery-pc-shipments-drop/",
-          "date": "2026-12-14 00:40",
-          "summary": "獲輝達 (Nvidia Corp.) 投資的新興 AI 雲端 (Neocloud) 服務商 Nscale 因融 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "美團隊開發免調校微型光子晶片，單束紅外光直轉紅綠藍三色光",
-          "link": "https://technews.tw/2026/12/14/infrared-laser-rgb-photonic-chip-quantum-computing/",
-          "date": "2026-12-14 00:10",
-          "summary": "美國馬里蘭大學與聯合量子研究所（JQI）研究團隊近日宣布，已成功打造出一款微型光子晶片，能將單一頻率的紅外線雷 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "淺談 DIY PC 會消失嗎？",
-          "link": "https://technews.tw/2026/12/14/will-diy-pcs-disappear/",
-          "date": "2026-12-14 00:00",
-          "summary": "對許多資深 PC 玩家而言，自己挑選處理器、主機板、顯示卡，再搭配喜歡的機殼與散熱系統，曾經是玩電腦的一大樂趣 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "工業、鐵道及醫療需求齊揚，博大高階電源迎收割期",
-          "link": "https://technews.tw/2026/12/14/industrial-railway-medical-demands-surge-mornsun-high-end-power-harvest/",
-          "date": "2026-12-13 22:00",
-          "summary": "利基型電源廠博大受惠高階工業、鐵道及醫療三大應用需求增溫，開發多年的高階電源產品陸續進入收割期。博大董事長廖本 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "輝達加強自主審查！技嘉葉培城稱「審過才排產」，肯定黃仁勳貢獻",
-          "link": "https://finance.technews.tw/2026/12/12/gigabyte-ceo-agree-wz-nvidia-kyc/",
-          "date": "2026-12-12 07:00",
-          "summary": "美國收緊 AI 晶片出口管制，輝達（NVIDIA）日前也表示加強 GPU 採購審查，延後申報的 10-Q 則揭 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "台灣十年拚 2GW 算力建設，沙崙智慧創新算力中心動土",
-          "link": "https://technews.tw/2026/12/12/taiwan-2gw-computing-power-shalun-smart-center-breaks-ground/",
-          "date": "2026-12-12 01:09",
-          "summary": "總統賴清德 11 日出席台南沙崙「智慧創新算力中心」動土典禮，宣布推動「台灣智慧國家行動方案」，規劃未來 10 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "台灣無人機出口首破百億元！「非紅」供應鏈缺口成搶單關鍵",
-          "link": "https://technews.tw/2026/12/12/can-the-non-chinese-supply-chain-drive-further-growth-in-taiwan-drone-exports/",
-          "date": "2026-12-12 01:00",
-          "summary": "俄烏戰爭使無人機產業發展備受關注，據估計，至 2030 年，整體無人載具市場規模，可達 470 億美元，在這個 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "Garmin 擴張全球生產據點，台灣產值高達九成",
-          "link": "https://finance.technews.tw/2026/12/11/garmin-playground-2026/",
-          "date": "2026-12-11 09:29",
-          "summary": "Garmin 近年來透過多元化的收購與生產布局，進一步擴展全球供應鏈，並持續以台灣為根基，深化研發與生產能量。 [&#8230;]",
-          "comments": ""
         }
       ]
     },
@@ -521,6 +521,27 @@
       "name": "CCC 追新聞",
       "site": "https://ccc.technews.tw/",
       "items": [
+        {
+          "title": "AI 末日預言引焦慮，韋氏辭典 2026 年度代表字：能動性",
+          "link": "https://ccc.technews.tw/2026/12/14/ai-doomsday-anxiety-merriam-webster-2026-word-agency/",
+          "date": "2026-12-14 09:00",
+          "summary": "人工智慧（AI）末日預言層出不窮，甚至促使部分民眾開始囤積食物、飲用水和發電機，美國辭典出版商韋氏公司今天評選 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "「嵐」成日本年度漢字，反映男團告別、颱風侵襲",
+          "link": "https://ccc.technews.tw/2026/12/14/arashi-japan-kanji-year-boy-band-farewells-typhoon/",
+          "date": "2026-12-14 08:50",
+          "summary": "日本漢字能力檢定協會今天在京都市清水寺發布年度漢字為「嵐」，代表日本知名偶像團體「嵐」為期 26 年多的團體活 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "Anthropic 執行長 Amodei 談決策習慣：面臨重大決定時會找愛馬對話、釐清思緒",
+          "link": "https://ccc.technews.tw/2026/12/14/anthropic-ceo-amodei-consults-horse-major-decisions/",
+          "date": "2026-12-14 05:20",
+          "summary": "Anthropic 執行長 Dario Amodei 近日透露，自己在面臨重大決策時，會與愛馬 Calypso [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "遊戲帶旺 Switch 2 日本銷量飆增 1.7 倍、PS5 翻倍",
           "link": "https://ccc.technews.tw/2026/12/14/games-drive-switch-2-japan-sales-surge-ps5-doubles/",
@@ -582,27 +603,6 @@
           "link": "https://ccc.technews.tw/2026/12/07/singapore-young-jensen-huang-viral/",
           "date": "2026-12-07 08:30",
           "summary": "據《財星》（Fortune）報導，一名就讀新加坡國立大學（National University of Sin [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "再尋 iPhone 護殼環保替代品，傳蘋果瞄準菌絲體",
-          "link": "https://ccc.technews.tw/2026/12/07/iphone-case-mycelium/",
-          "date": "2026-12-07 03:23",
-          "summary": "自 2023 年基於環保考量停止推出皮革配件以來，蘋果先後推出 FineWoven（精細織紋）及 TechWo [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "XBOX 開放零售主機當開發機，取消概念審核加速遊戲上架",
-          "link": "https://ccc.technews.tw/2026/12/03/game-makers-can-now-build-and-test-games-on-the-xbox-they-already-own/",
-          "date": "2026-12-03 08:00",
-          "summary": "微軟 XBOX 執行長莎瑪（Asha Sharma）2 日在社群平台宣布 12 項開發者改善措施，最受矚目是零 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "HTC 再推實體 AI 產品，VIVEE 將於 12/3 在台開賣",
-          "link": "https://ccc.technews.tw/2026/12/01/htc-vivee-2/",
-          "date": "2026-12-01 10:36",
-          "summary": "繼推出 VIVE Eagle AI 智慧眼鏡後，宏達電（HTC）持續拓展實體 AI 產品布局，今日宣布旗下全新 [&#8230;]",
           "comments": ""
         }
       ]
