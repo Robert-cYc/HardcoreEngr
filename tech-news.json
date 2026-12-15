@@ -1,16 +1,65 @@
 {
-  "updated": "2026-12-15 09:10",
+  "updated": "2026-12-15 16:01",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
+          "title": "Principles of Loop Engineering",
+          "link": "https://jonathannen.com/principles-of-loop-engineering/",
+          "date": "2026-12-15 11:35",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50903585"
+        },
+        {
+          "title": "Perplexity: The Browser in the Agent API",
+          "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+          "date": "2026-12-15 15:13",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50905922"
+        },
+        {
+          "title": "Polish Diacritics: How To?",
+          "link": "https://www.twardoch.com/download/polishhowto/index.html",
+          "date": "2026-12-14 09:21",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50887502"
+        },
+        {
           "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
           "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
           "date": "2026-12-15 00:41",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=50899404"
+        },
+        {
+          "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+          "link": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+          "date": "2026-12-12 21:46",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50870037"
+        },
+        {
+          "title": "This Weight Does Not Spark Joy",
+          "link": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+          "date": "2026-12-15 14:54",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50905672"
+        },
+        {
+          "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+          "link": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5",
+          "date": "2026-12-12 16:13",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50866753"
+        },
+        {
+          "title": "Ask HN: How do I stop getting dumber",
+          "link": "https://news.ycombinator.com/item?id=50906074",
+          "date": "2026-12-15 15:26",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50906074"
         },
         {
           "title": "Skydive",
@@ -27,67 +76,18 @@
           "comments": "https://news.ycombinator.com/item?id=50889013"
         },
         {
-          "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-          "link": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-          "date": "2026-12-13 04:18",
+          "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+          "link": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+          "date": "2026-12-15 11:12",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50872804"
+          "comments": "https://news.ycombinator.com/item?id=50903429"
         },
         {
-          "title": "How to get P-384 certificates from Let's Encrypt",
-          "link": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-          "date": "2026-12-11 15:14",
+          "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+          "link": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+          "date": "2026-12-13 01:53",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50854178"
-        },
-        {
-          "title": "Beal's Conjecture Solved [pdf]",
-          "link": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-          "date": "2026-12-15 08:37",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50902382"
-        },
-        {
-          "title": "Technical Review at Oxide",
-          "link": "https://rfd.shared.oxide.computer/rfd/0801",
-          "date": "2026-12-14 19:25",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50895419"
-        },
-        {
-          "title": "Mecari – Japanese pronunciation and pitch accent predictor",
-          "link": "https://google.github.io/mecari/",
-          "date": "2026-12-12 14:41",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50865952"
-        },
-        {
-          "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-          "link": "https://github.com/ds-kimi/keytremor",
-          "date": "2026-12-14 20:43",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50896804"
-        },
-        {
-          "title": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
-          "link": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-          "date": "2026-12-15 06:54",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50901760"
-        },
-        {
-          "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-          "link": "https://taggart-tech.com/edge/",
-          "date": "2026-12-15 01:44",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50899866"
-        },
-        {
-          "title": "Unauthorized access to the information system of France's Ministry of Finance",
-          "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-          "date": "2026-12-14 21:12",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50897197"
+          "comments": "https://news.ycombinator.com/item?id=50872035"
         }
       ]
     },
@@ -96,15 +96,21 @@
       "site": "https://edition.cnn.com/business/tech",
       "items": [
         {
-          "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
-          "link": "https://edition.cnn.com/2026/12/14/business/warren-buffett-will-charity-employees",
-          "date": "2026-12-14",
+          "title": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
+          "link": "https://edition.cnn.com/2026/12/15/investing/bitcoin-price-falling-explained",
+          "date": "2026-12-15",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
-          "title": "Can livestreams sell Gen Z on vintage Chanel and diamonds? TikTok says yes",
-          "link": "https://edition.cnn.com/2026/12/12/business/tiktok-shop-gen-z",
-          "date": "2026-12-12",
+          "title": "US economy faces ‘a new kind of fragility’ as cyber risks grow, Fed official warns",
+          "link": "https://edition.cnn.com/2026/12/15/economy/cyber-threat-economy-fed-warning",
+          "date": "2026-12-15",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
+        {
+          "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+          "link": "https://edition.cnn.com/2026/12/14/business/warren-buffett-will-charity-employees",
+          "date": "2026-12-14",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
@@ -159,12 +165,6 @@
           "title": "Building the Middle East’s digital economy",
           "link": "https://edition.cnn.com/2026/12/07/business/video/mme-digital-economy-and-entrpreneurship",
           "date": "2026-12-07",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "Nvidia delays filing key financial report as it investigates CEO Jensen Huang",
-          "link": "https://edition.cnn.com/2026/12/04/tech/nvidia-investigates-jensen-huang-delays-report",
-          "date": "2026-12-04",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         }
       ]
@@ -252,6 +252,41 @@
       "site": "https://technews.tw/category/ai/",
       "items": [
         {
+          "title": "開拓智慧音訊及新世代人機介面市場，美律、致伸股份交換策略結盟",
+          "link": "https://finance.technews.tw/2026/12/15/merry-electronics-and-primax-electronics-form-strategic-alliance-via-share-swap/",
+          "date": "2026-12-15 12:15",
+          "summary": "美律與致伸科技於15日分別召開董事會，決議透過股份交換建立策略合作夥伴關係，攜手搶攻邊緣AI（Edge AI） [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "密會蘋果、OpenAI 執行長後發聲，英相柏南：數週內恐見危險 AI 事故",
+          "link": "https://technews.tw/2026/12/15/uk-pm-g20-ai-risk-warning/",
+          "date": "2026-12-15 09:50",
+          "summary": "英國首相柏南（Andy Burnham）在美國邁阿密出席 G20 峰會時對記者表示，他前一晚與 AI 產業的主 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "產品迭代縮短至 9 個月！SEMI 揭 AI 時代半導體材料業「五大轉變」",
+          "link": "https://technews.tw/2026/12/15/semi-semicon-japan-2026/",
+          "date": "2026-12-15 09:40",
+          "summary": "隨著晶片迭代加快、先進製程與異質整合日益複雜，SEMI 指出，材料產業正面臨五大結構性轉變，包括產業分工從線性 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "彭博：阿里巴巴高層旗下公司，曾是 Megaspeed 關聯企業客戶",
+          "link": "https://technews.tw/2026/12/15/bloomberg-alibaba-executive-company-megaspeed-customer/",
+          "date": "2026-12-15 09:40",
+          "summary": "彭博（Bloomberg News）報導，中國阿里巴巴集團高層蔣江偉掌控的上海公司，曾是 Megaspeed [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "Claude 打造專屬小工具，支援 iPhone、iPad 及 Android 手機主畫面",
+          "link": "https://technews.tw/2026/12/15/make-your-own-home-screen-widgets-with-claude/",
+          "date": "2026-12-15 09:34",
+          "summary": "想在手機上快速查看事物，個人化的小工具（widget）是很適合的功能。現在只要告訴 Claude 你想看到什麼 [&#8230;]",
+          "comments": ""
+        },
+        {
           "title": "研調：AI 驅動全球半導體連六季創高，2026 年總營收衝 1.9 兆美元",
           "link": "https://finance.technews.tw/2026/12/15/global-semiconductor-market-1-9-trillion-2026/",
           "date": "2026-12-15 09:00",
@@ -299,41 +334,6 @@
           "date": "2026-12-15 06:40",
           "summary": "網路基礎設施業者 Cloudflare 執行長 Matthew Prince 14 日表示，人工智慧（AI）長 [&#8230;]",
           "comments": ""
-        },
-        {
-          "title": "Sakana AI 推出程式開發代理「Sakana Code」，整合核心模型 Fugu 擴大代理型 AI 布局",
-          "link": "https://technews.tw/2026/12/15/sakana-ai-launches-coding-agent-fugu/",
-          "date": "2026-12-15 06:30",
-          "summary": "日本人工智慧（AI）新創公司 Sakana AI 於 12 月 15 日宣布，推出可支援軟體開發工作的程式開發 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "輝達晶片流向中國惹議，盧特尼克參院聽證會將面臨五大拷問",
-          "link": "https://finance.technews.tw/2026/12/15/nvidia-china-chips-controversy-lutnick-senate-hearing-five-questions/",
-          "date": "2026-12-15 06:00",
-          "summary": "美國商務部長盧特尼克本週將在聯邦參議院銀行委員會聽證會面臨嚴厲質詢，內容將聚焦商務部在中國取得部分輝達（Nvi [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "AI 工具 ARTEX 流竄逾千變體，駭客靠「自然語言」低門檻發動規模化網攻",
-          "link": "https://infosecu.technews.tw/2026/12/15/ai-penetration-tool-artex-variants-exceed-1000/",
-          "date": "2026-12-15 05:50",
-          "summary": "最新資安研究指出，人工智慧（AI）滲透測試工具「ARTEX」的衍生版本已超過 1,000 個，顯示這款原本用於 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "美中 AI 戰火延燒至訓練資料，獨角獸 Surge AI 逐步縮減對中業務",
-          "link": "https://finance.technews.tw/2026/12/15/surge-ai-exits-chinese-market/",
-          "date": "2026-12-15 05:40",
-          "summary": "美國 AI 訓練公司 Surge AI 於 15 日表示，正逐步縮減對中國公司的銷售業務。這項動作發生在美國國 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "加密本就不安全？阿莫戴：中國 AI 一年內掌握漏洞",
-          "link": "https://infosecu.technews.tw/2026/12/15/encryption-never-secure-amodei-china-master-vulnerabilities-year/",
-          "date": "2026-12-15 05:30",
-          "summary": "AI 新創巨擘 Anthropic 執行長阿莫戴 (Dario Amodei) 指出，保護全球網路的密碼系統從 [&#8230;]",
-          "comments": ""
         }
       ]
     },
@@ -341,6 +341,20 @@
       "name": "半導體",
       "site": "https://technews.tw/category/semiconductor/",
       "items": [
+        {
+          "title": "產品迭代縮短至 9 個月！SEMI 揭 AI 時代半導體材料業「五大轉變」",
+          "link": "https://technews.tw/2026/12/15/semi-semicon-japan-2026/",
+          "date": "2026-12-15 09:40",
+          "summary": "隨著晶片迭代加快、先進製程與異質整合日益複雜，SEMI 指出，材料產業正面臨五大結構性轉變，包括產業分工從線性 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "彭博：阿里巴巴高層旗下公司，曾是 Megaspeed 關聯企業客戶",
+          "link": "https://technews.tw/2026/12/15/bloomberg-alibaba-executive-company-megaspeed-customer/",
+          "date": "2026-12-15 09:40",
+          "summary": "彭博（Bloomberg News）報導，中國阿里巴巴集團高層蔣江偉掌控的上海公司，曾是 Megaspeed [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "研調：AI 驅動全球半導體連六季創高，2026 年總營收衝 1.9 兆美元",
           "link": "https://finance.technews.tw/2026/12/15/global-semiconductor-market-1-9-trillion-2026/",
@@ -410,20 +424,6 @@
           "date": "2026-12-15 05:40",
           "summary": "三星電子計畫大幅提高2027年DRAM設備投資，加速推動韓國平澤廠區Mega Fab（超大型晶圓廠）建設。然而 [&#8230;]",
           "comments": ""
-        },
-        {
-          "title": "AI 狂熱降溫進入「冷靜期」？專家解析台股有實質獲利不易重演腰斬",
-          "link": "https://finance.technews.tw/2026/12/15/risk-first/",
-          "date": "2026-12-15 05:16",
-          "summary": "AI 狂熱降溫引發市場對科技股估值的擔憂，復華投信副總經理許家榮分析，現階段 AI 產業與歷史上的系統性危機本 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "DeepSeek 升級 V4.1，採用輝達／華為晶片聯合訓練",
-          "link": "https://technews.tw/2026/12/15/deepseek-adopts-nvidia-gpus-and-ascend-950dt/",
-          "date": "2026-12-15 04:50",
-          "summary": "中國人工智慧（AI）公司 DeepSeek 14 日宣布，採用輝達（Nvidia）GPU 和昇騰 950DT [&#8230;]",
-          "comments": ""
         }
       ]
     },
@@ -431,6 +431,20 @@
       "name": "零組件",
       "site": "https://technews.tw/category/component/",
       "items": [
+        {
+          "title": "開拓智慧音訊及新世代人機介面市場，美律、致伸股份交換策略結盟",
+          "link": "https://finance.technews.tw/2026/12/15/merry-electronics-and-primax-electronics-form-strategic-alliance-via-share-swap/",
+          "date": "2026-12-15 12:15",
+          "summary": "美律與致伸科技於15日分別召開董事會，決議透過股份交換建立策略合作夥伴關係，攜手搶攻邊緣AI（Edge AI） [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "產品迭代縮短至 9 個月！SEMI 揭 AI 時代半導體材料業「五大轉變」",
+          "link": "https://technews.tw/2026/12/15/semi-semicon-japan-2026/",
+          "date": "2026-12-15 09:40",
+          "summary": "隨著晶片迭代加快、先進製程與異質整合日益複雜，SEMI 指出，材料產業正面臨五大結構性轉變，包括產業分工從線性 [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "環科搶攻 AI 與太空電源商機，800V HVDC 輔助電源拚明年量產",
           "link": "https://technews.tw/2026/12/15/sinotech-ai-space-power-800v-hvdc-mass-production-next-year/",
@@ -499,20 +513,6 @@
           "link": "https://technews.tw/2026/12/14/xi-meets-german-chancellor-china-lifts-asml-supplier-controls/",
           "date": "2026-12-14 06:30",
           "summary": "中國國家主席習近平台灣時間今天上午在美國邁阿密會見德國總理梅爾茨，習近平並提到中歐貿易摩擦問題。兩人會面後不久 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "氣溫下探小心手機「凍壞」，低於 0°C 恐傷 iPhone 電池、加速老化",
-          "link": "https://technews.tw/2026/12/14/iphone-low-temperature-protection-guide/",
-          "date": "2026-12-14 04:10",
-          "summary": "隨著氣溫下探，iPhone 在寒冷環境中的表現也可能明顯變差。蘋果（Apple）官方指出，iPhone 的建議 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "啟發自小提琴木製零件，瑞士科學家研發木製衛星",
-          "link": "https://technews.tw/2026/12/14/falling-satellites-could-damage-the-ozone-layer-swiss-scientists-build-a-wooden-satellite/",
-          "date": "2026-12-14 03:29",
-          "summary": "隨著低軌衛星產業蓬勃發展，太空活動對地球環境造成的影響日益受到關注。目前地球軌道上約有 1.7 萬顆運作中的衛 [&#8230;]",
           "comments": ""
         }
       ]
