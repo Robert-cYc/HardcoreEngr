@@ -1,10 +1,31 @@
 {
-  "updated": "2026-12-16 09:51",
+  "updated": "2026-12-16 13:47",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
+        {
+          "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+          "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+          "date": "2026-12-16 11:02",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50917761"
+        },
+        {
+          "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+          "link": "https://cloud-lab-lovis.vercel.app",
+          "date": "2026-12-16 10:14",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50917360"
+        },
+        {
+          "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+          "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+          "date": "2026-12-16 12:26",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50918608"
+        },
         {
           "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
           "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
@@ -20,6 +41,13 @@
           "comments": "https://news.ycombinator.com/item?id=50906571"
         },
         {
+          "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+          "link": "https://blog.ui.com/article/introducing-unifi-remote",
+          "date": "2026-12-16 12:02",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50918356"
+        },
+        {
           "title": "AI attack tools are making margin calls on tech debt",
           "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
           "date": "2026-12-16 03:26",
@@ -27,25 +55,18 @@
           "comments": "https://news.ycombinator.com/item?id=50914441"
         },
         {
-          "title": "OpenPilot 1.0",
-          "link": "https://blog.comma.ai/openpilot1.0/",
-          "date": "2026-12-15 19:14",
+          "title": "Pwned Rewind: Your Data Breach History in Review",
+          "link": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+          "date": "2026-12-16 10:19",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50909348"
+          "comments": "https://news.ycombinator.com/item?id=50917420"
         },
         {
-          "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-          "link": "https://www.health100.com/phr_privacy_policy",
-          "date": "2026-12-15 20:48",
+          "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
+          "link": "https://www.ycombinator.com/companies/truevault",
+          "date": "2026-12-16 12:00",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50910525"
-        },
-        {
-          "title": "Gemini Decision 2",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-          "date": "2026-12-15 22:07",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50911482"
+          "comments": "https://news.ycombinator.com/item?id=50918333"
         },
         {
           "title": "Myths of Maths: The Golden Ratio",
@@ -55,39 +76,18 @@
           "comments": "https://news.ycombinator.com/item?id=50873515"
         },
         {
-          "title": "I figured out how to handle cell phones in my classroom",
-          "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-          "date": "2026-12-16 04:54",
+          "title": "Want to avoid mosquito bites? Skip the beer and sleep alone",
+          "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+          "date": "2026-12-11 23:19",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50915069"
+          "comments": "https://news.ycombinator.com/item?id=50860679"
         },
         {
-          "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-          "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-          "date": "2026-12-16 03:48",
+          "title": "OpenPilot 1.0",
+          "link": "https://blog.comma.ai/openpilot1.0/",
+          "date": "2026-12-15 19:14",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50914594"
-        },
-        {
-          "title": "Way faster lossless compression with LLMs",
-          "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-          "date": "2026-12-16 01:42",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50913660"
-        },
-        {
-          "title": "New Number Theory Results",
-          "link": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
-          "date": "2026-12-13 19:37",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50880194"
-        },
-        {
-          "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-          "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-          "date": "2026-12-16 09:09",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50916849"
+          "comments": "https://news.ycombinator.com/item?id=50909348"
         }
       ]
     },
@@ -96,25 +96,25 @@
       "site": "https://edition.cnn.com/business/tech",
       "items": [
         {
-          "title": "MacKenzie Scott donates record $1 billion to Feeding America, as food banks face rising demand",
-          "link": "https://edition.cnn.com/2026/12/15/business/ap-mackenzie-scott-donates-usd1-billion-to-feeding-america-her-largest-publicly-disclosed-gift",
-          "date": "2026-12-15",
+          "title": "Meta is making it harder for teens to endlessly scroll on Instagram",
+          "link": "https://edition.cnn.com/2026/12/16/tech/meta-instagram-facebook-teen-restrictions",
+          "date": "2026-12-16",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
-          "title": "The Dow just wiped out its 2026 gains",
-          "link": "https://edition.cnn.com/2026/12/15/investing/us-stocks-dow",
-          "date": "2026-12-15",
+          "title": "States sue AI companies to block ‘out-of-control’ models",
+          "link": "https://edition.cnn.com/2026/12/16/business/states-sue-ai-companies",
+          "date": "2026-12-16",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
-          "title": "Why CNBC’s Becky Quick had to turn down Warren Buffett’s highly unusual gift",
-          "link": "https://edition.cnn.com/2026/12/15/media/cnbc-becky-quick-warren-buffett-trust-fund",
-          "date": "2026-12-15",
+          "title": "Pay $200 to watch TV or risk going to court. Welcome to Britain’s new reality",
+          "link": "https://edition.cnn.com/2026/12/16/business/bbc-license-fee-public-broadcaster-intl",
+          "date": "2026-12-16",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
-          "title": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
+          "title": "Nvidia CEO Jensen Huang admits to having sex with more foreign women: NY Times",
           "link": "https://edition.cnn.com/2026/12/15/business/video/nvidia-huang-congress-testimony",
           "date": "2026-12-15",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
@@ -174,6 +174,18 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "全球個資外洩頻傳！台灣詐騙電話、簡訊暴增 93%",
+          "link": "https://3c.ltn.com.tw/news/68679",
+          "date": "2026/12/16 18:22",
+          "summary": "駭客組織使用 AI 進行自動化攻擊，台灣個資外洩事件頻傳，自今年 9 月起，已有至少 48 家上市櫃公司發布涉及會員 ..."
+        },
+        {
+          "title": "Apple Music新增「自拍唱歌」功能！前鏡頭錄下跟唱影片",
+          "link": "https://3c.ltn.com.tw/news/68678",
+          "date": "2026/12/16 18:15",
+          "summary": "蘋果今日為旗下音樂串流服務 Apple Music 新增全新互動功能「自拍唱歌」（Selfie Sing），將原本「 ..."
+        },
+        {
           "title": "三星這系列手機傳遭砍掉！最新線索曝光 明年有望續命",
           "link": "https://3c.ltn.com.tw/news/68667",
           "date": "2026/12/16 17:30",
@@ -232,18 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68664",
           "date": "2026/12/16 08:40",
           "summary": "蘋果（Apple）近日釋出的 iOS 27.3 更新雖一口氣修補了超過 100 項安全性問題，卻意外讓過去曾引發集體 ..."
-        },
-        {
-          "title": "果粉注意！更多iPhone恐告別實體SIM卡 蘋果傳明年有大動作",
-          "link": "https://3c.ltn.com.tw/news/68666",
-          "date": "2026/12/16 08:20",
-          "summary": "蘋果近年積極推動iPhone告別實體SIM卡，旗下超薄手機iPhone Air和摺疊手機iPhone Duo，均已在 ..."
-        },
-        {
-          "title": "Dyson HushJet航空噴射淨化空氣 20公尺遠距離送風無死角 雙機型涵蓋大小居家格局",
-          "link": "https://3c.ltn.com.tw/news/68663",
-          "date": "2026/12/16 05:38",
-          "summary": "Dyson HushJet航空噴射空氣清淨機BP10，適合用於大坪數空間，33,900元。圖為星曜紫配色。 Dyso ..."
         }
       ]
     },
@@ -251,6 +251,13 @@
       "name": "AI 人工智慧",
       "site": "https://technews.tw/category/ai/",
       "items": [
+        {
+          "title": "美南加州警破獲重大貨運竊案，追回逾 2 億美元輝達晶片並逮兩嫌",
+          "link": "https://technews.tw/2026/12/16/nvidia-chips-stolen-recovered-southern-california/",
+          "date": "2026-12-16 10:00",
+          "summary": "美國南加州警方於台灣時間 16 日（當地時間 15 日）宣布，已在加州尋回一批遭竊的輝達（Nvidia）晶片， [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "推敲筆跡、重建碎紙圖像，GPT‑6.3 Astra 模型展現強大視覺處理能力",
           "link": "https://technews.tw/2026/12/16/gpt%e2%80%916-3-astra-pushes-the-frontier-in-coding-visual-design-and-professional-work/",
@@ -327,13 +334,6 @@
           "date": "2026-12-16 05:40",
           "summary": "OpenAI 新推出的 ChatGPT 電腦操作代理 Skydive 目前只能在 Mac 使用，但透過蘋果（A [&#8230;]",
           "comments": ""
-        },
-        {
-          "title": "三星 Galaxy AI 打消收費念頭？測試版洩漏端倪",
-          "link": "https://technews.tw/2026/12/16/%e4%b8%89%e6%98%9f-galaxy-ai%e7%96%91%e4%bc%bc%e5%87%ba%e7%8f%be%e5%8f%96%e6%b6%88%e6%94%b6%e8%b2%bbsamsung-galaxy-ai-reportedly-remains-free-for-now/",
-          "date": "2026-12-16 05:10",
-          "summary": "三星電子（Samsung Electronics）旗下人工智慧（AI）服務 Galaxy AI 收費計畫傳出喊 [&#8230;]",
-          "comments": ""
         }
       ]
     },
@@ -341,6 +341,13 @@
       "name": "半導體",
       "site": "https://technews.tw/category/semiconductor/",
       "items": [
+        {
+          "title": "美南加州警破獲重大貨運竊案，追回逾 2 億美元輝達晶片並逮兩嫌",
+          "link": "https://technews.tw/2026/12/16/nvidia-chips-stolen-recovered-southern-california/",
+          "date": "2026-12-16 10:00",
+          "summary": "美國南加州警方於台灣時間 16 日（當地時間 15 日）宣布，已在加州尋回一批遭竊的輝達（Nvidia）晶片， [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "黃仁勳婚外情、晶片走私疑雲延燒，傳紐約州跟進調查輝達",
           "link": "https://technews.tw/2026/12/16/jensen-huang-affair-chip-smuggling-new-york-investigates-nvidia/",
@@ -398,6 +405,13 @@
           "comments": ""
         },
         {
+          "title": "聯電與 Silicon Box 攜手推進面板級封裝解決方案，推動可擴展的 2.5D 與 3D 整合",
+          "link": "https://finance.technews.tw/2026/12/16/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solutions/",
+          "date": "2026-12-16 07:00",
+          "summary": "晶圓代工大廠聯電宣布與Silicon Box進行合作，加速推動面板級封裝解決方案商用化，滿足下世代AI基礎設施 [&#8230;]",
+          "comments": ""
+        },
+        {
           "title": "矽晶圓上種腦細胞，中國團隊培育「迷你大腦」 鎖定下一代 AI 活體運算",
           "link": "https://technews.tw/2026/12/16/chinese-team-cultivates-mini-brains-silicon-wafers-ai-hardware-breakthrough/",
           "date": "2026-12-16 04:50",
@@ -409,20 +423,6 @@
           "link": "https://finance.technews.tw/2026/12/16/cc-wei-tsmc-texas-advanced-processes-stay-taiwan/",
           "date": "2026-12-16 04:30",
           "summary": "台積電宣布赴德州投資建新廠，經濟部長龔明鑫今天表示，台積電最先進的技術與製程一定會留在台灣，最大產能和最完整的 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "甲骨文雲端業績強勁挹注 AI 信心，輝達仍受出口審查與高波動陰影籠罩",
-          "link": "https://finance.technews.tw/2026/12/16/watch-oracles-cloud-boom-meets-nvidias-ai-jitters/",
-          "date": "2026-12-16 03:40",
-          "summary": "甲骨文最新財報顯示雲端業務強勁成長，成為近期震盪的 AI 交易少見的正面訊號，也讓市場對大型 AI 基礎設施投 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "AMD 進軍腦機介面攜手矽谷新創 Sabi 研發腦波感測帽，明年 CES 2027 首秀",
-          "link": "https://technews.tw/2026/12/16/amd-sabi-brain-computer-interface-beanie/",
-          "date": "2026-12-16 03:20",
-          "summary": "超微半導體（AMD）正將其 AI 版圖延伸至腦機介面（BCI）領域。根據 15 日前後公布的消息，AMD 已與 [&#8230;]",
           "comments": ""
         }
       ]
