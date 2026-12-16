@@ -1,93 +1,93 @@
 {
-  "updated": "2026-12-16 13:47",
+  "updated": "2026-12-16 20:36",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
-          "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-          "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-          "date": "2026-12-16 11:02",
+          "title": "The End of Anna's Archive",
+          "link": "https://annas-archive.gl/",
+          "date": "2026-12-16 18:58",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50917761"
+          "comments": "https://news.ycombinator.com/item?id=50924202"
         },
         {
-          "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-          "link": "https://cloud-lab-lovis.vercel.app",
-          "date": "2026-12-16 10:14",
+          "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+          "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+          "date": "2026-12-16 19:19",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50917360"
+          "comments": "https://news.ycombinator.com/item?id=50924548"
         },
         {
-          "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-          "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-          "date": "2026-12-16 12:26",
+          "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+          "link": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+          "date": "2026-12-16 19:15",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50918608"
+          "comments": "https://news.ycombinator.com/item?id=50924467"
         },
         {
-          "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-          "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-          "date": "2026-12-16 00:26",
+          "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+          "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+          "date": "2026-12-16 18:45",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50912948"
+          "comments": "https://news.ycombinator.com/item?id=50923985"
         },
         {
-          "title": "Researcher releases iOS zero-day after no response from Apple",
-          "link": "https://github.com/lostfnm/hotd0g",
-          "date": "2026-12-15 16:03",
+          "title": "Own Your Phone Initiative",
+          "link": "https://www.ownyourphone.org/",
+          "date": "2026-12-16 19:58",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50906571"
+          "comments": "https://news.ycombinator.com/item?id=50925154"
         },
         {
-          "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-          "link": "https://blog.ui.com/article/introducing-unifi-remote",
-          "date": "2026-12-16 12:02",
+          "title": "Micron and Apple expand partnership with American-made memory",
+          "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+          "date": "2026-12-16 14:29",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50918356"
+          "comments": "https://news.ycombinator.com/item?id=50920167"
         },
         {
-          "title": "AI attack tools are making margin calls on tech debt",
-          "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-          "date": "2026-12-16 03:26",
+          "title": "AI undermines decades of research on effective problem solving",
+          "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+          "date": "2026-12-16 16:23",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50914441"
+          "comments": "https://news.ycombinator.com/item?id=50921804"
         },
         {
-          "title": "Pwned Rewind: Your Data Breach History in Review",
-          "link": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-          "date": "2026-12-16 10:19",
+          "title": "Gemini Live 1 and Gemini Live Duplex 1",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "date": "2026-12-16 20:07",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50917420"
+          "comments": "https://news.ycombinator.com/item?id=50925298"
         },
         {
-          "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
-          "link": "https://www.ycombinator.com/companies/truevault",
-          "date": "2026-12-16 12:00",
+          "title": "Opensky – Open-source alternative to OpenAI Skydive",
+          "link": "https://github.com/saadkamal/opensky",
+          "date": "2026-12-16 15:19",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50918333"
+          "comments": "https://news.ycombinator.com/item?id=50920909"
         },
         {
-          "title": "Myths of Maths: The Golden Ratio",
-          "link": "https://plus.maths.org/myths-maths-golden-ratio",
-          "date": "2026-12-13 07:04",
+          "title": "Gemini Titanium",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "date": "2026-12-16 16:03",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50873515"
+          "comments": "https://news.ycombinator.com/item?id=50921547"
         },
         {
-          "title": "Want to avoid mosquito bites? Skip the beer and sleep alone",
-          "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-          "date": "2026-12-11 23:19",
+          "title": "Allstate has been attacked almost continuously by AI tools",
+          "link": "https://www.allstate.com/serviceupdate",
+          "date": "2026-12-16 16:22",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50860679"
+          "comments": "https://news.ycombinator.com/item?id=50921788"
         },
         {
-          "title": "OpenPilot 1.0",
-          "link": "https://blog.comma.ai/openpilot1.0/",
-          "date": "2026-12-15 19:14",
+          "title": "SDR32 – A Modern RTL-SDR Alternative",
+          "link": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+          "date": "2026-12-16 17:54",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50909348"
+          "comments": "https://news.ycombinator.com/item?id=50923155"
         }
       ]
     },
@@ -96,8 +96,8 @@
       "site": "https://edition.cnn.com/business/tech",
       "items": [
         {
-          "title": "Meta is making it harder for teens to endlessly scroll on Instagram",
-          "link": "https://edition.cnn.com/2026/12/16/tech/meta-instagram-facebook-teen-restrictions",
+          "title": "New York Attorney General Letitia James opened probe into Nvidia",
+          "link": "https://edition.cnn.com/2026/12/16/tech/new-york-attorney-general-is-investigating-nvidia",
           "date": "2026-12-16",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
@@ -110,6 +110,12 @@
         {
           "title": "Pay $200 to watch TV or risk going to court. Welcome to Britain’s new reality",
           "link": "https://edition.cnn.com/2026/12/16/business/bbc-license-fee-public-broadcaster-intl",
+          "date": "2026-12-16",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
+        {
+          "title": "Meta is making it harder for teens to endlessly scroll on Instagram",
+          "link": "https://edition.cnn.com/2026/12/16/tech/meta-instagram-facebook-teen-restrictions",
           "date": "2026-12-16",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
@@ -159,12 +165,6 @@
           "title": "Microsoft calls for urgent action to legally restrict AI before a ‘crisis’",
           "link": "https://edition.cnn.com/2026/12/08/tech/microsoft-ai-law",
           "date": "2026-12-08",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "How femtech is trying to fill the menopause-care gap",
-          "link": "https://edition.cnn.com/2026/12/07/tech/femtech-menopause-care-gap-spc",
-          "date": "2026-12-07",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         }
       ]
