@@ -1,5 +1,22 @@
 [
   {
+    "url": "chatgpt-skydive-guide.html",
+    "title": "ChatGPT Skydive 完全深度解析：OpenAI 即時桌面操控架構、GPT-6.1 Terra 全雙工串流、視覺疊加標註、方案額度與安全邊界全指南",
+    "excerpt": "全方位深度解析 OpenAI 推出的即時電腦操控功能 ChatGPT Skydive（2026 年 12 月首發於 macOS 桌面端）。詳解 GPT-6.1 Terra 如何以即時視訊串流與原生語音 Token 取代傳統截圖輪詢迴圈，實現 17x–26x 反應提速與每分鐘 300 次點擊；深入拆解隨時插話轉向、Visual Overlay 視覺標註、跨 App 實戰案例、Pro/Business 每週額度規則、安全防線與競品對比。內建互動額度試算器與串流模擬器。",
+    "tags": [
+      "ChatGPT Skydive",
+      "OpenAI",
+      "GPT-6.1 Terra",
+      "Computer Use",
+      "即時視訊串流",
+      "Visual Overlay",
+      "macOS",
+      "AI Agent"
+    ],
+    "description": "全方位深度解析 OpenAI 推出的即時電腦操控功能 ChatGPT Skydive（2026 年 12 月首發於 macOS 桌面端）。詳解 GPT-6.1 Terra 如何以即時視訊串流與原生語音 Token 取代傳統截圖輪詢迴圈，實現 17x–26x 反應提速與每分鐘 300 次點擊；深入拆解隨時插話轉向、Visual Overlay 視覺標註、跨 App 實戰案例、Pro/Business 每週額度規則、安全防線與競品對比。內建互動額度試算器與串流模擬器。",
+    "image": "./images/chatgpt-skydive-guide.jpg"
+  },
+  {
     "url": "agy-powertools-guide.html",
     "title": "Agy Powertools 完全實戰指南：Google Antigravity 2.0 開源原生介面與功能增強外掛深度解析、安裝教學與進階配置",
     "excerpt": "全方位深度解析專為 Google Antigravity 2.0 打造的開源原生介面增強外掛 Agy Powertools（v2.19.16）。詳解無侵入式本地 CDP 與唯讀 SQLite/JSONL 架構、13 種多語系介面、雙環額度與上下文拆解、53 週本地用量看板、會話分支與原位編輯、多帳號 Keyring 隔離、免 TUN 獨立代理、SSH/WSL2 遠端支援、MCP 子代理與 WebGL 流光動效，並提供完整安裝與卸載教學。",

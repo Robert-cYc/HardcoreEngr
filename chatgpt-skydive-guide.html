@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChatGPT Skydive 完全深度解析：OpenAI 即時桌面操控架構、GPT-6.1 Terra 全雙工串流、視覺疊加標註、方案額度與安全邊界全指南 — "AI" 硬核工程師</title>
+  <link rel="icon" href="data:,⚡">
+  <meta name="description" content="全方位深度解析 OpenAI 推出的即時電腦操控功能 ChatGPT Skydive（2026 年 12 月首發於 macOS 桌面端）。詳解 GPT-6.1 Terra 底層架構如何以即時視訊串流與原生語音 Token 取代傳統截圖輪詢迴圈，實現 17x–26x 反應提速與每分鐘 300 次點擊；深入拆解隨時插話轉向（Interrupt & Steer）、即時視覺疊加標註（Visual Overlay）、跨 App 實戰應用、Pro 100/200/500 與 Business Premium 每週額度規則、隱私安全機制與 Claude Computer Use / Operator / Codex 橫向對比。內建互動額度試算器與串流延遲模擬器。">
+  <link rel="canonical" href="https://ai-hardcore-engineer.com/chatgpt-skydive-guide.html">
+  <meta property="og:title" content="ChatGPT Skydive 完全深度解析：OpenAI 即時桌面操控架構、GPT-6.1 Terra 全雙工串流、視覺疊加標註與安全邊界全指南 — &quot;AI&quot; 硬核工程師">
+  <meta property="og:description" content="深度剖析 ChatGPT Skydive：從即時視訊語音串流、Visual Overlay 視覺標註、隨時插話轉向，到方案額度、隱私安全與競品架構對比。內建互動式額度試算器與串流模擬器。">
+  <meta property="og:url" content="https://ai-hardcore-engineer.com/chatgpt-skydive-guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="./images/chatgpt-skydive-guide.jpg">
+  <meta property="og:site_name" content="&quot;AI&quot; 硬核工程師">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ChatGPT Skydive 完全深度解析：OpenAI 即時桌面操控與 GPT-6.1 Terra 串流架構">
+  <meta name="twitter:description" content="OpenAI ChatGPT Skydive 核心功能全景、GPT-6.1 Terra 即時串流架構、方案額度與 macOS 設定教學。">
+  <meta name="twitter:image" content="./images/chatgpt-skydive-guide.jpg">
+  <script>if(localStorage.getItem('theme')==='dark'||(!localStorage.getItem('theme')&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark-mode');</script>
+  <link rel="alternate" type="application/rss+xml" title="AI 硬核工程師 RSS" href="https://ai-hardcore-engineer.com/feed.xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="./css/style.css">
+
+  <style>
+    .article-hero { text-align: center; padding: 3.5rem 0 2rem; }
+    .article-hero h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 1rem; letter-spacing: -0.02em; line-height: 1.28; }
+    .article-hero .article-meta { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.6rem; color: var(--text-muted); font-size: 1.05rem; margin-bottom: 1.8rem; }
+    .hero-image-wrap { position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 32px rgba(0,0,0,0.2); border: 1px solid var(--border); margin-bottom: 2.2rem; }
+    .hero-image-wrap img { width: 100%; max-height: 520px; object-fit: cover; display: block; }
+    .article-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; justify-content: center; margin-bottom: 1.5rem; }
+    .tag { background: var(--bg-alt); border: 1px solid var(--border); padding: 0.25rem 0.75rem; border-radius: 6px; font-size: 0.85rem; color: var(--text-muted); }
+    .article-body { max-width: 66em; margin: 0 auto; line-height: 1.88; font-size: 1.05rem; }
+    .article-body h2 { font-size: 2.15rem; font-weight: 700; margin: 3.2rem 0 1.2rem; padding-bottom: 0.6rem; border-bottom: 2px solid var(--border); display: flex; align-items: center; gap: 0.6rem; }
+    .article-body h3 { font-size: 1.55rem; font-weight: 600; margin: 2.2rem 0 0.9rem; color: var(--text); }
+    .article-body h4 { font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 0.6rem; color: var(--text); }
+    .article-body p { margin-bottom: 1.25rem; }
+    .article-body code { font-family: "Fira Code", "SF Mono", Consolas, monospace; background: var(--bg-alt); padding: 0.2rem 0.45rem; border-radius: 4px; font-size: 0.94em; color: #0ea5e9; border: 1px solid var(--border); }
+    .dark-mode .article-body code { color: #38bdf8; }
+    .article-body pre { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px; padding: 1.2rem; overflow-x: auto; margin: 1.6rem 0; position: relative; }
+    .article-body pre code { background: none; padding: 0; border: none; color: var(--text); font-size: 0.92rem; }
+    .article-body blockquote { border-left: 4px solid #0ea5e9; background: var(--bg-alt); padding: 1.1rem 1.6rem; margin: 1.8rem 0; border-radius: 0 10px 10px 0; }
+    .article-body ul, .article-body ol { margin: 1.2rem 0; padding-left: 2rem; }
+    .article-body li { margin-bottom: 0.6rem; line-height: 1.75; }
+
+    /* Tables */
+    .table-container { width: 100%; overflow-x: auto; margin: 2rem 0; border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,0.04); }
+    .article-body table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 860px; }
+    .article-body th, .article-body td { padding: 0.85rem 1.1rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .article-body th { font-weight: 700; color: var(--text); background: var(--bg-alt); white-space: nowrap; position: sticky; top: 0; z-index: 2; }
+    .article-body tr:hover td { background: rgba(14, 165, 233, 0.05); }
+
+    .badge-pill { display: inline-block; padding: 0.25rem 0.65rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
+    .badge-cyan { background: #cffafe; color: #0e7490; border: 1px solid rgba(6, 182, 212, 0.4); }
+    .badge-blue { background: #dbeafe; color: #1e40af; border: 1px solid rgba(59, 130, 246, 0.4); }
+    .badge-emerald { background: #dcfce7; color: #15803d; border: 1px solid rgba(16, 185, 129, 0.4); }
+    .badge-amber { background: #fef3c7; color: #92400e; border: 1px solid rgba(245, 158, 11, 0.4); }
+    .badge-purple { background: #f3e8ff; color: #6b21a8; border: 1px solid rgba(168, 85, 247, 0.4); }
+    .badge-rose { background: #ffe4e6; color: #be123c; border: 1px solid rgba(244, 63, 94, 0.4); }
+
+    .dark-mode .badge-cyan { background: #164e63; color: #a5f3fc; border-color: #06b6d4; }
+    .dark-mode .badge-blue { background: #1e3a8a; color: #bfdbfe; border-color: #3b82f6; }
+    .dark-mode .badge-emerald { background: #064e3b; color: #a7f3d0; border-color: #10b981; }
+    .dark-mode .badge-amber { background: #78350f; color: #fde68a; border-color: #f59e0b; }
+    .dark-mode .badge-purple { background: #581c87; color: #e9d5ff; border-color: #a855f7; }
+    .dark-mode .badge-rose { background: #881337; color: #fecdd3; border-color: #f43f5e; }
+
+    /* Quick TOC */
+    .quick-nav-box { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem 1.8rem; margin: 2.2rem 0; }
+    .quick-nav-title { font-size: 1.15rem; font-weight: 700; margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem; color: var(--text); }
+    .quick-nav-list { list-style: none; padding-left: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 0.6rem 1.5rem; }
+    .quick-nav-list li a { color: var(--text-muted); text-decoration: none; font-size: 0.95rem; display: flex; align-items: center; gap: 0.4rem; transition: color 0.2s ease, transform 0.2s ease; }
+    .quick-nav-list li a:hover { color: #0ea5e9; transform: translateX(3px); }
+    .dark-mode .quick-nav-list li a:hover { color: #38bdf8; }
+
+    /* Metrics Strip */
+    .metrics-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 2rem 0; }
+    .metric-box { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem 1.4rem; text-align: center; }
+    .metric-val { font-size: 1.9rem; font-weight: 800; color: #0ea5e9; line-height: 1.2; margin-bottom: 0.35rem; font-family: "Fira Code", monospace; }
+    .dark-mode .metric-val { color: #38bdf8; }
+    .metric-label { font-size: 0.88rem; color: var(--text-muted); }
+
+    /* Feature Grid */
+    .feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.25rem; margin: 2rem 0; }
+    .feat-card { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; border-top: 4px solid #0ea5e9; transition: transform 0.2s, box-shadow 0.2s; }
+    .feat-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(14, 165, 233, 0.14); }
+    .feat-card.emerald { border-top-color: #10b981; }
+    .feat-card.purple { border-top-color: #8b5cf6; }
+    .feat-card.amber { border-top-color: #f59e0b; }
+    .feat-card.rose { border-top-color: #f43f5e; }
+    .feat-card.indigo { border-top-color: #6366f1; }
+    .feat-title { font-size: 1.18rem; font-weight: 700; margin: 0 0 0.55rem; color: var(--text); }
+    .feat-desc { font-size: 0.94rem; color: var(--text-muted); margin: 0; line-height: 1.68; }
+
+    /* Warning / Callout */
+    .callout-box { background: var(--bg-alt); border: 1px solid var(--border); border-left: 4px solid #f59e0b; border-radius: 0 10px 10px 0; padding: 1.2rem 1.5rem; margin: 1.8rem 0; }
+    .callout-box.danger { border-left-color: #f43f5e; }
+    .callout-box.success { border-left-color: #10b981; }
+
+    /* Interactive Cards */
+    .interactive-card { background: var(--bg-alt); border: 2px solid #0ea5e9; border-radius: 14px; padding: 2rem; margin: 2.8rem 0; box-shadow: 0 8px 30px rgba(14, 165, 233, 0.12); }
+    .interactive-header { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.2rem; flex-wrap: wrap; }
+    .interactive-badge { background: #0ea5e9; color: #fff; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.65rem; border-radius: 6px; letter-spacing: 0.05em; text-transform: uppercase; }
+    .interactive-title { font-size: 1.42rem; font-weight: 700; margin: 0; color: var(--text); }
+    .interactive-desc { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.6; }
+
+    .ctrl-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.1rem; align-items: center; }
+    .ctrl-btn { padding: 0.55rem 1rem; border-radius: 8px; border: 1.5px solid var(--border); background: var(--bg); color: var(--text); font-size: 0.88rem; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+    .ctrl-btn:hover { border-color: #0ea5e9; color: #0ea5e9; }
+    .ctrl-btn.active { background: #0ea5e9; color: #fff; border-color: #0ea5e9; box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3); }
+    .ctrl-btn.danger-btn { border-color: #f43f5e; color: #f43f5e; }
+    .ctrl-btn.danger-btn:hover { background: #f43f5e; color: #fff; }
+
+    .slider-panel { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1.2rem 0; background: var(--bg); padding: 1.2rem; border-radius: 10px; border: 1px solid var(--border); }
+    .slider-panel label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 0.4rem; color: var(--text); }
+    .slider-panel input[type="range"] { width: 100%; accent-color: #0ea5e9; }
+
+    .quota-result-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin-top: 1.2rem; }
+    .quota-stat { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.2rem; }
+    .quota-stat-label { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 0.3rem; }
+    .quota-stat-val { font-size: 1.45rem; font-weight: 800; font-family: "Fira Code", monospace; color: var(--text); }
+    .quota-bar-track { width: 100%; height: 12px; background: var(--bg); border: 1px solid var(--border); border-radius: 999px; overflow: hidden; margin-top: 1rem; }
+    .quota-bar-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #0ea5e9, #10b981); transition: width 0.35s ease, background 0.35s ease; }
+
+    /* Desktop Stream Simulator */
+    .sim-stage { background: #090d16; border: 1px solid #1e293b; border-radius: 12px; padding: 1.4rem; color: #e2e8f0; position: relative; overflow: hidden; }
+    .sim-topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; padding-bottom: 0.9rem; margin-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.1); font-family: "Fira Code", monospace; font-size: 0.82rem; }
+    .sim-dot-group { display: flex; gap: 6px; align-items: center; }
+    .sim-dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+    .sim-canvas { position: relative; height: 220px; background: radial-gradient(circle at 20% 20%, rgba(14,165,233,0.12), transparent 55%), #0f172a; border: 1px solid rgba(148,163,184,0.2); border-radius: 10px; overflow: hidden; }
+    .sim-app-box { position: absolute; border: 1px solid rgba(148,163,184,0.35); background: rgba(30,41,59,0.75); border-radius: 8px; padding: 0.55rem 0.75rem; font-size: 0.78rem; color: #cbd5e1; transition: all 0.25s ease; }
+    .sim-app-box.targeted { border-color: #38bdf8; box-shadow: 0 0 0 2px rgba(56,189,248,0.45), 0 0 18px rgba(56,189,248,0.28); }
+    .sim-cursor { position: absolute; width: 18px; height: 18px; border-radius: 50%; background: #38bdf8; box-shadow: 0 0 16px #38bdf8; transform: translate(-50%, -50%); transition: left 0.35s cubic-bezier(0.22,1,0.36,1), top 0.35s cubic-bezier(0.22,1,0.36,1), background 0.2s; z-index: 5; pointer-events: none; }
+    .sim-overlay-tag { position: absolute; background: rgba(14,165,233,0.92); color: #fff; font-family: "Fira Code", monospace; font-size: 0.72rem; padding: 0.2rem 0.55rem; border-radius: 5px; z-index: 6; transition: left 0.35s, top 0.35s; white-space: nowrap; pointer-events: none; }
+    .sim-log { margin-top: 1rem; background: #050810; border: 1px solid #1e293b; border-radius: 8px; padding: 0.85rem 1rem; font-family: "Fira Code", monospace; font-size: 0.8rem; color: #94a3b8; min-height: 84px; line-height: 1.65; }
+    .sim-log .hl-cyan { color: #38bdf8; }
+    .sim-log .hl-green { color: #34d399; }
+    .sim-log .hl-amber { color: #fbbf24; }
+    .sim-log .hl-rose { color: #fb7185; }
+  </style>
+</head>
+<body>
+
+  <!-- =============== Header =============== -->
+  <header class="site-header" id="top">
+    <div aria-hidden="true" class="waves">
+      <canvas id="wave-canvas"></canvas>
+    </div>
+    <div class="container header-inner">
+      <div class="logo">
+        <div>"AI" 硬核工程師</div>
+        <div class="tagline">Talk is cheap. Show me the code</div>
+      </div>
+      <button aria-expanded="false" aria-label="選單" class="menu-toggle"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <a href="./index.html">首頁</a>
+        <a href="./tech-news.html">科技新知</a>
+        <a class="active" href="./articles.html">文章</a>
+        <a href="./about.html">關於</a>
+        <a aria-label="搜尋" class="nav-search-toggle" href="#">🔍</a>
+        <a aria-label="切換深淺色模式" class="theme-toggle" href="#" id="theme-toggle">🌙</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =============== Search Overlay =============== -->
+  <div class="search-overlay">
+    <div class="search-container">
+      <input autocomplete="off" placeholder="搜尋文章..." type="text"/>
+      <div class="search-results"></div>
+      <div class="search-close">按 Esc 關閉</div>
+    </div>
+  </div>
+
+  <main class="container">
+    <article class="article-container">
+
+      <!-- Hero Header -->
+      <header class="article-hero">
+        <span class="badge-pill badge-cyan" style="font-size: 0.9rem; padding: 0.35rem 1rem; margin-bottom: 1.2rem;">OPENAI · REAL-TIME COMPUTER USE</span>
+        <h1>ChatGPT Skydive 完全深度解析：OpenAI 即時桌面操控架構、GPT-6.1 Terra 全雙工串流、視覺疊加標註、方案額度與安全邊界全指南</h1>
+        <div class="article-meta">
+          <span>📅 2026-12-16</span>
+          <span>•</span>
+          <span>⏱️ 32 分鐘深度閱讀</span>
+          <span>•</span>
+          <span>✍️ 作者："AI" 硬核工程師</span>
+        </div>
+
+        <div class="article-tags">
+          <span class="tag">ChatGPT Skydive</span>
+          <span class="tag">OpenAI</span>
+          <span class="tag">GPT-6.1 Terra</span>
+          <span class="tag">Computer Use</span>
+          <span class="tag">即時視訊串流</span>
+          <span class="tag">Visual Overlay</span>
+          <span class="tag">macOS</span>
+          <span class="tag">AI Agent</span>
+        </div>
+
+        <div class="hero-image-wrap">
+          <img src="./images/chatgpt-skydive-guide.jpg" alt="ChatGPT Skydive 即時桌面操控與視覺疊加標註架構概念圖" width="1200" height="630">
+        </div>
+      </header>
+
+      <!-- Quick TOC Box -->
+      <section class="quick-nav-box">
+        <div class="quick-nav-title">
+          <span>📑</span> 本文核心目錄導覽 (Quick Navigation)
+        </div>
+        <ul class="quick-nav-list">
+          <li><a href="#sec-1"><span>01.</span> 什麼是 ChatGPT Skydive？從輪詢走向串流的典範轉移</a></li>
+          <li><a href="#sec-2"><span>02.</span> 底層核心引擎：GPT-6.1 Terra 與全雙工多模態架構</a></li>
+          <li><a href="#sec-3"><span>03.</span> 六大核心功能全景詳解（語音、插話與視覺疊加）</a></li>
+          <li><a href="#sec-4"><span>04.</span> 實戰應用場景與官方 Demo 案例剖析</a></li>
+          <li><a href="#sec-5"><span>05.</span> 訂閱方案、系統需求、每週額度與計費陷阱</a></li>
+          <li><a href="#sec-6"><span>06.</span> 安全防護堆疊、三道急停防線與隱私邊界</a></li>
+          <li><a href="#sec-7"><span>07.</span> 橫向技術對比：Skydive vs Claude / Operator / Codex</a></li>
+          <li><a href="#sec-8"><span>08.</span> macOS 啟用設定教學與省額度實戰建議</a></li>
+          <li><a href="#sec-9"><span>09.</span> 互動工具箱：額度試算器與串流延遲模擬器</a></li>
+        </ul>
+      </section>
+
+      <!-- Article Body -->
+      <div class="article-body">
+
+        <!-- SECTION 1 -->
+        <h2 id="sec-1">一、什麼是 ChatGPT Skydive？從「截圖輪詢」邁向「即時串流」的典範轉移</h2>
+
+        <p>2026 年 12 月 14 日，OpenAI 正式在 <strong>macOS 版 ChatGPT 桌面應用程式</strong> 中推出了震撼業界的即時桌面協作與電腦操控功能——<strong>ChatGPT Skydive</strong>。如果說過去的 AI 助理是「坐在螢幕對面給你文字建議的顧問」，那麼 Skydive 就是直接「坐在你身旁、看著同一個螢幕、隨時聽你口頭指揮並親手幫你滑鼠點擊與打字」的即時數位副駕駛。</p>
+
+        <p>過去兩年，從 Anthropic 的 Computer Use 到 OpenAI 早期的 Operator，AI 操作電腦的痛點始終繞不開「慢」與「僵硬」。傳統方案採用<strong>回合制截圖輪詢迴圈（Turn-Based Polling Loop）</strong>：截一張靜態螢幕圖 → 上傳雲端模型推理 → 回傳座標 <code>click(x, y)</code> → 本機執行點擊 → 等待介面動畫完成 → 再截下一張圖。這種「幻燈片式」的運作節奏不僅耗時漫長，一旦中途 UI 彈窗改變或使用者想臨時改口，往往必須中斷重來。</p>
+
+        <blockquote>
+          <strong>Skydive 的本質突破：</strong><br>
+          Skydive 徹底拋棄了「截圖 → 等待 → 點擊」的離散迴圈，改由 macOS 原生 <code>ScreenCaptureKit</code>（H.264 即時串流）搭配麥克風原始音訊 Token，建立<strong>全雙工（Full-Duplex）連續多模態推論串流</strong>。模型在「看到畫面」與「聽到你說話」的當下就能同步輸出游標軌跡、鍵盤輸入與螢幕視覺標註，讓 AI 操作電腦的速度首次逼近甚至超越人類反射神經。
+        </blockquote>
+
+        <div class="metrics-strip">
+          <div class="metric-box">
+            <div class="metric-val">17× ~ 26×</div>
+            <div class="metric-label">相較傳統截圖輪詢的反應提速</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">300 / min</div>
+            <div class="metric-label">最高即時 GUI 點擊執行速率</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">~2 min</div>
+            <div class="metric-label">OSWorld 2.1 基準（原約 11 分鐘）</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val">2× Esc</div>
+            <div class="metric-label">實體滑鼠／連按兩次 Esc 毫秒急停</div>
+          </div>
+        </div>
+
+        <!-- SECTION 2 -->
+        <h2 id="sec-2">二、底層核心引擎：GPT-6.1 Terra 與全雙工多模態串流架構</h2>
+
+        <p>驅動 ChatGPT Skydive 的核心大腦，是 OpenAI 專門針對「視覺空間推理、超低延遲介面操控與自然即時對話」所優化的 <strong>GPT-6.1 Terra</strong> 模型家族。相較於龐大且推論延遲較高的超旗艦推理模型，GPT-6.1 Terra 精準卡位在中高階即時多模態甜蜜點——不僅在專業視覺代理基準測試（如讀懂工程技術圖面、逐格檢視動畫影格等 Agents' Last Exam 任務）大幅領先舊世代模型，更能在極低延遲與可控算力成本下，維持高頻率的畫面理解與動作輸出。</p>
+
+        <pre><code class="language-text">[傳統 Computer Use 輪詢架構 (Legacy Polling Loop)]
+靜態截圖 ──▶ 上傳等待 ──▶ LLM 思考座標 ──▶ 單次 Click ──▶ 等待 UI 重繪 ──▶ 下一張截圖
+(每步延遲 3~8 秒，無法邊說邊改，OSWorld 2.1 耗時 ~11 分鐘)
+
+──────────────────────────────────────────────────────────────────────────────
+
+[ChatGPT Skydive 全雙工串流架構 (GPT-6.1 Terra)]
+macOS ScreenCaptureKit (H.264 連續視訊流) ──┐
+                                           ├──▶ GPT-6.1 Terra 統一串流推論引擎
+麥克風原始音訊 Token / 即時文字指令 ─────────┘            │
+                                                        ▼
+                                            [Real-Time Safety Stack 安全閘道]
+                                                        │
+                         ┌──────────────────────────────┼──────────────────────────────┐
+                         ▼                              ▼                              ▼
+              原生游標點擊 / 鍵盤輸入           Visual Overlay 螢幕疊加標註       高風險動作暫停請求確認
+             (最高 300 clicks/min)              (框選目標 / 箭頭 / 即時繪圖)      (刪檔 / 傳訊息 / 結帳)</code></pre>
+
+        <p>這種統一串流架構帶來兩個過去完全無法實現的體驗：</p>
+        <ul>
+          <li><strong>邊說邊做（Act While You Speak）：</strong>你甚至不需要等整段冗長指令講完再按送出。當你開口說「幫我打開 Finder 把桌面上的 PNG 檔…」，Skydive 在你話音未落時就已經將視窗切到 Finder 並開始選取目標檔案。</li>
+          <li><strong>動態環境適應：</strong>面對網頁載入動畫、彈跳視窗、影音時間軸拖曳或會即時變動的介面元素，連續視訊流讓模型能像人類眼睛一樣追蹤動態位置，大幅降低座標點歪或點空（Misclick）的機率。</li>
+        </ul>
+
+        <!-- SECTION 3 -->
+        <h2 id="sec-3">三、六大核心功能全景詳解</h2>
+
+        <div class="feat-grid">
+          <div class="feat-card">
+            <h3 class="feat-title">🎙️ 1. 即時語音＋視訊雙模態操控</h3>
+            <p class="feat-desc">在 macOS 桌面端開啟語音模式，Skydive 一邊觀看即時螢幕畫面、一邊聽取你的自然語言口述，同步在跨應用程式之間移動游標、點擊按鈕、捲動頁面與輸入文字。</p>
+          </div>
+          <div class="feat-card emerald">
+            <h3 class="feat-title">⚡ 2. 隨時插話與即時轉向（Interrupt &amp; Steer）</h3>
+            <p class="feat-desc">不再需要苦等 AI 跑完錯誤流程。只要在任務執行途中直接出聲：「等等，不要選這張，改用左邊那個圖層」，Skydive 會毫秒級中斷原路徑並即時修正方向。</p>
+          </div>
+          <div class="feat-card purple">
+            <h3 class="feat-title">⌨️ 3. 語音與文字混合輸入（Hybrid Input）</h3>
+            <p class="feat-desc">支援高度彈性的混合操作：你可以先用口語下達大方向任務，遇到精確的程式碼片段、網址、檔名或特定參數時，直接用鍵盤輸入補充指令，兩者無縫銜接。</p>
+          </div>
+          <div class="feat-card amber">
+            <h3 class="feat-title">🎯 4. 即時視覺疊加與螢幕標註（Visual Overlay）</h3>
+            <p class="feat-desc">因為操作速度高達每分鐘數百次點擊，Skydive 內建透明視覺疊加層，能在應用程式上方即時繪製目標框線、標註文字與簡易圖形，讓你一眼看懂 AI 正在鎖定哪個元件與下一步意圖。</p>
+          </div>
+          <div class="feat-card indigo">
+            <h3 class="feat-title">🖥️ 5. 跨 App 原生桌面全域協作</h3>
+            <p class="feat-desc">不侷限於瀏覽器分頁，而是深度整合 macOS 系統權限，能直接操控 Adobe Photoshop、Illustrator、DaVinci Resolve、Excel、Finder 與系統設定等所有原生桌面軟體。</p>
+          </div>
+          <div class="feat-card rose">
+            <h3 class="feat-title">🛡️ 6. 人類主導接管（Human-in-the-Loop）</h3>
+            <p class="feat-desc">主控權永遠在使用者手上。任何時候只要移動實體滑鼠、敲擊鍵盤、點擊 <code>Stop</code> 或連按兩次 <code>Esc</code>，Skydive 會立即釋放控制權；遇敏感操作則強制暫停待確認。</p>
+          </div>
+        </div>
+
+        <h3>重點拆解：為什麼「Visual Overlay（視覺疊加層）」是關鍵設計？</h3>
+        <p>早期的桌面 Agent 最大的心理門檻是「黑箱恐懼感」——游標突然自己亂飛，使用者根本不知道它下一秒會點到什麼。ChatGPT Skydive 的 <strong>Visual Overlay 系統</strong> 巧妙解決了這個問題：它能在你的原生 App 畫面最上層繪製半透明視覺提示、定位框與標註說明。這不僅讓 AI 的高速動作變得「可預期、可監督」，更開啟了全新的<strong>互動式教學與設計協作模式</strong>——例如當你請 Skydive 教你怎麼在 DaVinci Resolve 調色或檢視設計稿時，它可以直接在畫面上圈出按鈕並做標記，而不必強行搶走你的滑鼠。</p>
+
+        <!-- SECTION 4 -->
+        <h2 id="sec-4">四、實戰應用場景與官方 Demo 案例剖析</h2>
+
+        <p>在 OpenAI 發佈與早期實測展示中，ChatGPT Skydive 展現了遠超「單純網頁爬蟲」的真實生產力，橫跨創意軟體、日常辦公與多模態互動：</p>
+
+        <ul>
+          <li><strong>創意設計與影音剪輯（Adobe Photoshop &amp; DaVinci Resolve）：</strong>僅透過口語對話，即時指揮 Skydive 在 Photoshop 中完成複雜的超級英雄海報排版、圖層整理與視窗配置；或是在 DaVinci Resolve 中動態修剪影片片段、重新排列時間軸順序，讓創作者專注於審美決策而非重複點選工具列。</li>
+          <li><strong>本機檔案大掃除與結構化歸檔（macOS Finder）：</strong>對著凌亂的下載資料夾或桌面說出分類邏輯，Skydive 能以語音驅動的速度開啟 Finder、檢視檔名與內容預覽，自動建立子資料夾並完成批次整理。</li>
+          <li><strong>多語系跨 App 旅遊與比價工作流：</strong>支援包含中文、英文乃至坎納達語（Kannada）等多國語音指令。實測案例中，Skydive 能同時跨越數個瀏覽器分頁比較雜貨價格，或是一邊瀏覽 Airbnb 房源與地圖、一邊直接將篩選後的行程與價格整理進 Google Docs。</li>
+          <li><strong>電商搜尋、比對與表單填寫：</strong>可結合鏡頭或螢幕畫面辨識實體物品，自動在 Amazon 等電商平台搜尋對應商品、填入規格並加入購物車（涉及真實付款與結帳動作時，系統會強制暫停並交由人類點擊確認）。</li>
+          <li><strong>高速即時互動與遊戲測試：</strong>在極限低延遲測試中，Skydive 甚至能透過網路攝影機與人類即時玩猜拳（剪刀石頭布），並在實驗性測試中直接操作 <em>Minecraft</em> 等 3D 沙箱遊戲進行生存探索。</li>
+        </ul>
+
+        <!-- SECTION 5 -->
+        <h2 id="sec-5">五、訂閱方案、系統需求、每週額度與計費細節</h2>
+
+        <p>由於持續串流高解析度視訊與即時多模態推論需要極為龐大的雲端算力，ChatGPT Skydive <strong>目前並未包含在 Free、Go、Plus（$20/月）或 Business Standard 方案中</strong>，也無法作為獨立加購項單買，而是綁定於高階 Pro 與企業方案，並與 <strong>ChatGPT Work 及 Codex 共用每週額度池</strong>。</p>
+
+        <h3>1. 系統與平台需求</h3>
+        <ul>
+          <li><strong>作業系統：</strong>目前首發限定 <strong>macOS 26 或以上版本</strong>（支援 Apple Silicon 與 Intel Mac）的 ChatGPT 原生桌面應用程式。</li>
+          <li><strong>Windows 支援：</strong>OpenAI 已確認 Windows 桌面版正在規劃與開發中，將於後續階段推出。</li>
+        </ul>
+
+        <h3>2. 支援方案與每週額度對照表</h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>訂閱方案</th>
+                <th>月費定價</th>
+                <th>預設速度（Default）每週上限*</th>
+                <th>極速模式（Fastest）</th>
+                <th>首發地區可用性</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>ChatGPT Pro 100</strong></td>
+                <td><code>$100 / 月</code></td>
+                <td>約 <strong>5 小時 / 週</strong></td>
+                <td><span class="badge-pill badge-rose">不支援</span></td>
+                <td>排除 EEA（歐洲經濟區）、英國、瑞士</td>
+              </tr>
+              <tr>
+                <td><strong>ChatGPT Pro 200</strong></td>
+                <td><code>$200 / 月</code></td>
+                <td>約 <strong>10 小時 / 週</strong></td>
+                <td><span class="badge-pill badge-rose">不支援</span></td>
+                <td>排除 EEA、英國、瑞士</td>
+              </tr>
+              <tr>
+                <td><strong>ChatGPT Pro 500</strong></td>
+                <td><code>$500 / 月</code></td>
+                <td>約 <strong>25 小時 / 週</strong></td>
+                <td><span class="badge-pill badge-emerald">專屬支援（約 2.7 小時 / 週）</span></td>
+                <td>排除 EEA、英國、瑞士</td>
+              </tr>
+              <tr>
+                <td><strong>Business Premium</strong></td>
+                <td>企業席次定價</td>
+                <td>約 <strong>5 小時 / 週</strong></td>
+                <td>視企業配置而定</td>
+                <td><span class="badge-pill badge-cyan">全球可用（含 EEA / 英國 / 瑞士）</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: -1rem;">* 註：上述時數為「將該方案 100% 每週共用額度全數投入 Skydive」時的估算值；若同週內亦大量使用 Codex 或 ChatGPT Work，可用時數將按比例分攤。</p>
+
+        <div class="callout-box">
+          <strong>⚠️ 硬核工程師必看的兩個額度陷阱：</strong>
+          <ul style="margin-bottom: 0;">
+            <li><strong>背景監聽也會燃燒額度！</strong>只要 Skydive 處於開啟監聽與螢幕串流狀態，即使你沒有開口說話或正在發呆思考，背景串流仍會持續扣除你的每週共用額度。任務告一段落務必手動停止或關閉串流。</li>
+            <li><strong>Pro 500「Fastest 極速模式」耗量近 9 倍：</strong>開啟 Fastest 模式雖然能將推論反射推向極致，但密集的多模態 Token 消耗會使每週上限從 ~25 小時驟降至 ~2.7 小時，建議僅在複雜高頻操作時短暫開啟。此外，系統會在達到特定用量閾值（如 50%）時自動暫停提醒，避免額度在不知不覺中見底。</li>
+          </ul>
+        </div>
+
+        <!-- SECTION 6 -->
+        <h2 id="sec-6">六、安全防護堆疊、三道急停防線與隱私邊界</h2>
+
+        <p>把整個作業系統的滑鼠與鍵盤控制權交給 AI，安全性無疑是工程師與企業最關心的命題。OpenAI 為 Skydive 打造了一套低延遲的 <strong>Real-Time Safety Stack（即時安全防護堆疊）</strong>，在模型準備說話或送出點擊指令之前即時審查，攔截潛在的惡意或危險行為。</p>
+
+        <h3>1. 三道實體急停防線（零延遲奪回主控權）</h3>
+        <ol>
+          <li><strong>實體滑鼠／鍵盤優先權：</strong>只要你伸手移動實體滑鼠或敲擊鍵盤，系統會立刻判定為人工接管並暫停 AI 操作。</li>
+          <li><strong>雙擊 <code>Esc</code> 緊急煞車：</strong>快速連按兩次鍵盤左上角的 <code>Escape</code> 鍵，立即終止所有正在進行的動作與串流。</li>
+          <li><strong>螢幕 <code>Stop</code> 懸浮控制鈕：</strong>點擊 Skydive 介面上的 Stop 按鈕，隨時停止執行。</li>
+        </ol>
+
+        <h3>2. 高風險操作強制暫停確認</h3>
+        <p>當任務涉及不可逆或高敏感度操作——例如<strong>永久刪除本機檔案、傳送電子郵件或即時通訊訊息、送出金融交易／購物結帳</strong>——Skydive 會自動暫停執行並彈出確認提示，必須由人類明確授權後才會繼續。</p>
+
+        <div class="callout-box danger">
+          <strong>🔒 隱私政策與「全桌面串流」注意事項：</strong>
+          <ul style="margin-bottom: 0;">
+            <li><strong>不留存影音原始檔：</strong>OpenAI 官方聲明，正常使用情境下<strong>不會儲存</strong> Skydive 擷取的螢幕畫面、影片串流或語音音訊；僅當安全系統偵測到疑似違規行為時，才會留存指令文字逐字稿、畫面文字摘要與操作執行日誌供安全審核。</li>
+            <li><strong>尚無單一視窗遮罩（Single-Window Masking）：</strong>首發版本擷取的是整個活躍桌面（包含外接螢幕上的可視元素），尚未提供「只讓 AI 看單一 App 並遮蔽其他視窗」的細粒度遮罩。啟動 Skydive 前，務必先關閉密碼管理器（1Password / Keychain）、公司機密簡報、銀行網頁或私人通訊視窗！</li>
+          </ul>
+        </div>
+
+        <!-- SECTION 7 -->
+        <h2 id="sec-7">七、橫向技術對比：ChatGPT Skydive vs Claude Computer Use vs Operator vs Codex</h2>
+
+        <p>2026 年的 AI Agent 生態已分化出清晰的三條技術路線：<strong>即時本地桌面串流（Skydive）</strong>、<strong>雲端沙箱／非同步 GUI 代理（Claude Computer Use / Operator）</strong>，以及<strong>終端機程式碼代理（Codex / Claude Code）</strong>。下表從工程架構維度進行全方位對比：</p>
+
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>比較維度</th>
+                <th>ChatGPT Skydive</th>
+                <th>Claude Computer Use / Duet</th>
+                <th>OpenAI Operator（早期代理）</th>
+                <th>Codex / 終端程式碼代理</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>執行環境</strong></td>
+                <td>本機 macOS 桌面（原生桌面端 App）</td>
+                <td>雲端虛擬機、Docker Linux 容器或瀏覽器</td>
+                <td>瀏覽器為主／早期桌面控制</td>
+                <td>本機 Repo、CLI 終端機、IDE 沙箱</td>
+              </tr>
+              <tr>
+                <td><strong>感測與推論架構</strong></td>
+                <td><span class="badge-pill badge-cyan">全雙工即時視訊＋原始音訊串流</span><br>（GPT-6.1 Terra）</td>
+                <td>非同步靜態截圖輪詢迴圈（Screenshot-Click Loop）</td>
+                <td>回合制靜態截圖輪詢</td>
+                <td>跳過 GUI，直接讀寫檔案、AST 與執行 Shell</td>
+              </tr>
+              <tr>
+                <td><strong>反應速度與延遲</strong></td>
+                <td><strong>極速（17×~26× 提速）</strong>，最高 300 clicks/min</td>
+                <td>中等（受限於截圖上傳與等待重繪延遲）</td>
+                <td>中偏慢（輪詢往返開銷大）</td>
+                <td>極快（取決於編譯器與測試套件速度）</td>
+              </tr>
+              <tr>
+                <td><strong>人機互動控制</strong></td>
+                <td>即時語音插話轉向、Visual Overlay 標註、滑鼠即搶即停</td>
+                <td>背景佇列執行、階段性人工審批</td>
+                <td>關鍵步驟彈窗請求人工確認</td>
+                <td>自動化測試迴圈＋人類 Code Review</td>
+              </tr>
+              <tr>
+                <td><strong>最佳適用場景</strong></td>
+                <td>Photoshop/剪輯軟體、跨桌面 App 即時協作、高互動 GUI 任務</td>
+                <td>需要嚴格隔離的自動化 QA 測試、無人值守雲端 VM 流程</td>
+                <td>純網頁訂票、資料收集與簡單表單自動化</td>
+                <td>軟體工程開發、重構、Debug 與 CI/CD 腳本</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p><strong>工程選型總結：</strong>Skydive 與 Codex 並非取代關係，而是完美互補。凡是能用 CLI、API 或腳本精準解決的軟體工程問題，交給 <strong>Codex / 終端機代理</strong> 依然最具確定性與性價比；而當任務必須面對<strong>沒有 API 的專業 GUI 軟體（如剪輯、設計、財務報表介面）</strong>，或需要你邊看邊用嘴巴微調的即時協作時，<strong>ChatGPT Skydive</strong> 則是目前體驗最接近科幻電影的終極解法。</p>
+
+        <!-- SECTION 8 -->
+        <h2 id="sec-8">八、macOS 啟用設定教學與省額度實戰建議</h2>
+
+        <h3>1. 五步驟快速啟用 ChatGPT Skydive</h3>
+        <ol>
+          <li><strong>確認系統與訂閱資格：</strong>確認 Mac 已升級至 <code>macOS 26</code> 以上，且帳號具備 <code>Pro 100 / 200 / 500</code>（非 EEA/UK/CH）或全球 <code>Business Premium</code> 資格。</li>
+          <li><strong>更新 ChatGPT 桌面端並完整重啟：</strong>開啟 macOS 版 ChatGPT App，點擊頂部選單列 <code>ChatGPT → Check for Updates</code> 安裝最新版本。OpenAI 特別建議更新後按下 <code>Cmd + Q</code> 完整結束程式再重新開啟，確保底層權限模組正確載入。</li>
+          <li><strong>授予 macOS 三大系統權限：</strong>首次啟用時，依系統引導至「系統設定 → 隱私權與安全性」開啟：
+            <ul>
+              <li><strong>螢幕與系統音訊錄製（Screen Recording）：</strong>提供 <code>ScreenCaptureKit</code> 即時桌面串流。</li>
+              <li><strong>輔助使用（Accessibility / Input Monitoring）：</strong>允許 Skydive 模擬滑鼠移動、點擊與鍵盤輸入。</li>
+              <li><strong>麥克風（Microphone）：</strong>啟用即時語音指揮與插話轉向功能。</li>
+            </ul>
+          </li>
+          <li><strong>點擊啟動 Skydive：</strong>在 ChatGPT 桌面端主視窗中，點擊個人頭像旁的 <strong>Skydive</strong> 按鈕進入即時模式。</li>
+          <li><strong>開始協作與即時微調：</strong>點擊麥克風圖示開口下達目標（或直接於文字框輸入），隨時透過語音插話修正，需要時動滑鼠或連按兩次 <code>Esc</code> 即可接管。</li>
+        </ol>
+
+        <div class="callout-box success">
+          <strong>💡 硬核工程師的 4 個省額度實戰技巧：</strong>
+          <ol style="margin-bottom: 0;">
+            <li><strong>先整理好視窗再按啟動：</strong>避免開著串流慢慢找檔案或思考需求，減少無效的背景待機時間。</li>
+            <li><strong>善用「結束即關」習慣：</strong>一個階段任務完成就立刻按 Stop 斷開串流，切勿讓 Skydive 在背景掛機監聽。</li>
+            <li><strong>GUI 交給 Skydive，純程式交給 Codex：</strong>不要用 Skydive 去盯著終端機跑 <code>npm install</code> 或長編譯，避免白白燃燒昂貴的視訊串流時數。</li>
+            <li><strong>Pro 500 預設維持 Default 速度：</strong>90% 的日常辦公與整理任務使用 Default 速度就已經極快，僅在剪輯、複雜圖層等高頻微調場景才切到 Fastest。</li>
+          </ol>
+        </div>
+
+        <!-- SECTION 9: INTERACTIVE TOOLS -->
+        <h2 id="sec-9">九、互動工具箱：額度試算器與串流延遲模擬器</h2>
+
+        <!-- Interactive Tool 1: Quota Calculator -->
+        <div class="interactive-card">
+          <div class="interactive-header">
+            <span class="interactive-badge">Interactive Tool 01</span>
+            <h3 class="interactive-title">ChatGPT Skydive 每週額度與效率試算器</h3>
+          </div>
+          <p class="interactive-desc">選擇你的訂閱方案、推論速度模式，並調整每週主動操作與背景監聽待機時間，即時計算每週共用額度佔比與相較傳統截圖輪詢省下的時間。</p>
+
+          <div class="ctrl-row" id="planBtns">
+            <button class="ctrl-btn active" onclick="setPlan('pro100', this)">Pro 100 ($100/月)</button>
+            <button class="ctrl-btn" onclick="setPlan('pro200', this)">Pro 200 ($200/月)</button>
+            <button class="ctrl-btn" onclick="setPlan('pro500', this)">Pro 500 ($500/月)</button>
+            <button class="ctrl-btn" onclick="setPlan('biz', this)">Business Premium</button>
+          </div>
+
+          <div class="ctrl-row" id="speedBtns">
+            <button class="ctrl-btn active" id="btnSpeedDefault" onclick="setSpeed('default', this)">⚡ Default 預設速度</button>
+            <button class="ctrl-btn" id="btnSpeedFastest" onclick="setSpeed('fastest', this)" disabled style="opacity: 0.45; cursor: not-allowed;">🚀 Fastest 極速模式（Pro 500 專屬）</button>
+          </div>
+
+          <div class="slider-panel">
+            <div>
+              <label>每週主動操作時間：<span id="activeMinVal" style="color:#0ea5e9;">120</span> 分鐘</label>
+              <input type="range" id="activeMinSlider" min="15" max="900" step="15" value="120" oninput="calcQuota()">
+            </div>
+            <div>
+              <label>每週背景監聽／待機時間：<span id="idleMinVal" style="color:#f59e0b;">45</span> 分鐘</label>
+              <input type="range" id="idleMinSlider" min="0" max="300" step="15" value="45" oninput="calcQuota()">
+            </div>
+            <div>
+              <label>同週 Codex / Work 額度佔用：<span id="codexPctVal" style="color:#8b5cf6;">20</span>%</label>
+              <input type="range" id="codexPctSlider" min="0" max="80" step="5" value="20" oninput="calcQuota()">
+            </div>
+          </div>
+
+          <div class="quota-bar-track">
+            <div class="quota-bar-fill" id="quotaBarFill"></div>
+          </div>
+          <div style="display:flex; justify-content:space-between; font-size:0.84rem; color:var(--text-muted); margin-top:0.45rem;">
+            <span id="quotaStatusMsg">額度充裕</span>
+            <span id="quotaPctLabel">0% / 100%</span>
+          </div>
+
+          <div class="quota-result-grid">
+            <div class="quota-stat">
+              <div class="quota-stat-label">本方案 Skydive 總上限</div>
+              <div class="quota-stat-val" id="resMaxHours">5.0 hr</div>
+            </div>
+            <div class="quota-stat">
+              <div class="quota-stat-label">Skydive 實際總消耗（含待機）</div>
+              <div class="quota-stat-val" id="resUsedHours">2.75 hr</div>
+            </div>
+            <div class="quota-stat">
+              <div class="quota-stat-label">扣除 Codex 後剩餘額度</div>
+              <div class="quota-stat-val" id="resRemainHours">1.25 hr</div>
+            </div>
+            <div class="quota-stat">
+              <div class="quota-stat-label">相較傳統輪詢約省下</div>
+              <div class="quota-stat-val" id="resSavedHours" style="color:#10b981;">~9.0 hr</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Tool 2: Streaming vs Polling Visual Simulator -->
+        <div class="interactive-card">
+          <div class="interactive-header">
+            <span class="interactive-badge">Interactive Tool 02</span>
+            <h3 class="interactive-title">Skydive 即時串流 vs 傳統截圖輪詢視覺模擬器</h3>
+          </div>
+          <p class="interactive-desc">親眼比較 GPT-6.1 Terra 全雙工串流與傳統截圖輪詢的節奏差距，並可隨時按下「🎙️ 語音插話轉向」或「🛑 2× Esc 急停接管」測試即時中斷機制。</p>
+
+          <div class="ctrl-row">
+            <button class="ctrl-btn active" onclick="startSim('skydive', this)">⚡ 執行 Skydive 串流模式 (GPT-6.1 Terra)</button>
+            <button class="ctrl-btn" onclick="startSim('polling', this)">🐢 執行傳統截圖輪詢模式 (Legacy Loop)</button>
+            <button class="ctrl-btn" onclick="steerSim()">🎙️ 語音插話轉向 (Interrupt &amp; Steer)</button>
+            <button class="ctrl-btn danger-btn" onclick="abortSim()">🛑 雙擊 Esc 急停接管</button>
+          </div>
+
+          <div class="sim-stage">
+            <div class="sim-topbar">
+              <div class="sim-dot-group">
+                <span class="sim-dot" style="background:#ef4444;"></span>
+                <span class="sim-dot" style="background:#f59e0b;"></span>
+                <span class="sim-dot" style="background:#10b981;"></span>
+                <span style="margin-left:8px; color:#cbd5e1;">macOS Desktop · ScreenCaptureKit H.264 Stream</span>
+              </div>
+              <div id="simModeBadge" style="color:#38bdf8;">MODE: SKYDIVE STREAM · READY</div>
+            </div>
+
+            <div class="sim-canvas" id="simCanvas">
+              <div class="sim-app-box" id="appFinder" style="left: 6%; top: 14%; width: 25%;">📁 Finder<br><span style="font-size:0.7rem; color:#94a3b8;">Desktop / 24 PNGs</span></div>
+              <div class="sim-app-box" id="appPs" style="left: 38%; top: 12%; width: 26%;">🎨 Photoshop<br><span style="font-size:0.7rem; color:#94a3b8;">Poster_v3.psd</span></div>
+              <div class="sim-app-box" id="appDocs" style="left: 70%; top: 16%; width: 24%;">📄 Google Docs<br><span style="font-size:0.7rem; color:#94a3b8;">Travel_Plan.doc</span></div>
+              <div class="sim-app-box" id="appMail" style="left: 38%; top: 62%; width: 28%; border-color: rgba(244,63,94,0.45);">✉️ Mail / 結帳送出<br><span style="font-size:0.7rem; color:#fda4af;">⚠️ 高風險動作區</span></div>
+
+              <div class="sim-cursor" id="simCursor" style="left: 18%; top: 75%;"></div>
+              <div class="sim-overlay-tag" id="simOverlay" style="left: 22%; top: 68%;">Visual Overlay: Ready</div>
+            </div>
+
+            <div class="sim-log" id="simLog">
+              <span class="hl-cyan">[System]</span> 點擊上方按鈕開始模擬。Skydive 模式將以低延遲串流同步執行 Visual Overlay 標註與高速點擊，遇到高風險區域將自動暫停請求人工確認。
+            </div>
+          </div>
+        </div>
+
+        <p><strong>結語：</strong>ChatGPT Skydive 標誌著 AI Computer Use 正式跨過「可用性臨界點」。藉由 <strong>GPT-6.1 Terra</strong> 的全雙工視訊語音串流、<strong>Visual Overlay</strong> 透明視覺疊加以及<strong>隨時插話與毫秒急停</strong>的人機協作設計，AI 不再只是在對話框裡給建議，而是真正成為與你共享螢幕、並肩作戰的高速桌面副駕駛。隨著未來 Windows 支援落地、單視窗隱私遮罩補齊以及算力成本進一步下降，這套即時串流互動範式極有可能重新定義未來十年的作業系統使用方式。</p>
+
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <div>"AI" 硬核工程師</div>
+        <div class="footer-tagline">Talk is cheap. Show me the code.</div>
+      </div>
+      <div class="footer-right">
+        <div>© 2026 "AI" 硬核工程師. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/wave.js"></script>
+  <script src="./js/script.js"></script>
+  <script src="./js/enhancements.js"></script>
+
+  <script>
+    // --- Interactive Tool 1: Quota & Efficiency Calculator ---
+    const planSpecs = {
+      pro100: { name: 'Pro 100', defaultHr: 5.0, fastestHr: null },
+      pro200: { name: 'Pro 200', defaultHr: 10.0, fastestHr: null },
+      pro500: { name: 'Pro 500', defaultHr: 25.0, fastestHr: 2.7 },
+      biz:    { name: 'Business Premium', defaultHr: 5.0, fastestHr: null }
+    };
+
+    let currentPlan = 'pro100';
+    let currentSpeed = 'default';
+
+    function setPlan(planKey, btn) {
+      currentPlan = planKey;
+      document.querySelectorAll('#planBtns .ctrl-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const fastBtn = document.getElementById('btnSpeedFastest');
+      const defBtn = document.getElementById('btnSpeedDefault');
+      if (planSpecs[planKey].fastestHr !== null) {
+        fastBtn.disabled = false;
+        fastBtn.style.opacity = '1';
+        fastBtn.style.cursor = 'pointer';
+      } else {
+        fastBtn.disabled = true;
+        fastBtn.style.opacity = '0.45';
+        fastBtn.style.cursor = 'not-allowed';
+        currentSpeed = 'default';
+        fastBtn.classList.remove('active');
+        defBtn.classList.add('active');
+      }
+      calcQuota();
+    }
+
+    function setSpeed(speedKey, btn) {
+      if (btn.disabled) return;
+      currentSpeed = speedKey;
+      document.querySelectorAll('#speedBtns .ctrl-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      calcQuota();
+    }
+
+    function calcQuota() {
+      const activeMin = parseInt(document.getElementById('activeMinSlider').value, 10);
+      const idleMin = parseInt(document.getElementById('idleMinSlider').value, 10);
+      const codexPct = parseInt(document.getElementById('codexPctSlider').value, 10);
+
+      document.getElementById('activeMinVal').textContent = activeMin;
+      document.getElementById('idleMinVal').textContent = idleMin;
+      document.getElementById('codexPctVal').textContent = codexPct;
+
+      const spec = planSpecs[currentPlan];
+      const maxHr = (currentSpeed === 'fastest' && spec.fastestHr) ? spec.fastestHr : spec.defaultHr;
+      const usedHr = (activeMin + idleMin) / 60;
+      const availableAfterCodex = maxHr * (1 - codexPct / 100);
+      const totalPct = Math.min(100, ((usedHr / maxHr) * 100) + codexPct);
+      const remainHr = availableAfterCodex - usedHr;
+
+      // OSWorld 2.1 ratio: ~11 min polling vs ~2 min Skydive => 5.5x time saved on active work
+      const savedHr = ((activeMin * (currentSpeed === 'fastest' ? 6.5 : 4.5)) / 60);
+
+      document.getElementById('resMaxHours').textContent = maxHr.toFixed(1) + ' hr';
+      document.getElementById('resUsedHours').textContent = usedHr.toFixed(2) + ' hr';
+      const remainEl = document.getElementById('resRemainHours');
+      remainEl.textContent = remainHr >= 0 ? remainHr.toFixed(2) + ' hr' : '超額 ' + Math.abs(remainHr).toFixed(2) + ' hr';
+      remainEl.style.color = remainHr < 0 ? '#f43f5e' : (remainHr < maxHr * 0.2 ? '#f59e0b' : '#10b981');
+      document.getElementById('resSavedHours').textContent = '~' + savedHr.toFixed(1) + ' hr';
+
+      const fill = document.getElementById('quotaBarFill');
+      fill.style.width = totalPct.toFixed(1) + '%';
+      document.getElementById('quotaPctLabel').textContent = totalPct.toFixed(1) + '% / 100%（含 Codex 共用）';
+
+      const statusEl = document.getElementById('quotaStatusMsg');
+      if (remainHr < 0) {
+        fill.style.background = 'linear-gradient(90deg, #f43f5e, #dc2626)';
+        statusEl.textContent = '🚨 已超出本週共用額度！建議減少背景待機或升級方案';
+        statusEl.style.color = '#f43f5e';
+      } else if (totalPct >= 50) {
+        fill.style.background = 'linear-gradient(90deg, #f59e0b, #f97316)';
+        statusEl.textContent = '⚠️ 已超過 50% 容量閾值（系統將觸發自動暫停提醒）';
+        statusEl.style.color = '#f59e0b';
+      } else {
+        fill.style.background = 'linear-gradient(90deg, #0ea5e9, #10b981)';
+        statusEl.textContent = '✅ 額度充裕，運作節奏健康';
+        statusEl.style.color = '#10b981';
+      }
+    }
+
+    // --- Interactive Tool 2: Streaming vs Polling Simulator ---
+    let simTimer = null;
+    let simActiveMode = 'skydive';
+    let simStepIdx = 0;
+
+    const simStepsSkydive = [
+      { target: 'appFinder', x: '18%', y: '28%', tag: 'Overlay: 鎖定 24 張 PNG', log: '<span class="hl-cyan">[0.2s · Stream]</span> 邊聽語音邊開啟 Finder，即時框選 24 張設計素材...' },
+      { target: 'appPs', x: '51%', y: '26%', tag: 'Overlay: 拖曳匯入圖層', log: '<span class="hl-cyan">[0.9s · Stream]</span> 零等待切換 Photoshop，高速執行排版與圖層對齊 (280 clicks/min)...' },
+      { target: 'appDocs', x: '82%', y: '30%', tag: 'Overlay: 同步寫入摘要', log: '<span class="hl-cyan">[1.6s · Stream]</span> 跨 App 擷取規格並直接貼入 Google Docs 專案清單...' },
+      { target: 'appMail', x: '52%', y: '74%', tag: '⚠️ Safety Pause: 等待確認', log: '<span class="hl-amber">[2.1s · Safety Stack]</span> 偵測到高風險動作「傳送外部郵件」，已自動暫停等待人類確認！' }
+    ];
+
+    const simStepsPolling = [
+      { target: 'appFinder', x: '18%', y: '28%', tag: '📸 截圖 #1 → 等待上傳...', log: '<span class="hl-amber">[0.0s · Polling]</span> 擷取靜態螢幕截圖 #1，等待雲端模型計算座標 (耗時 ~4.2s)...' },
+      { target: 'appPs', x: '51%', y: '26%', tag: '📸 截圖 #2 → 等待重繪...', log: '<span class="hl-amber">[4.5s · Polling]</span> 執行單次點擊，等待 Photoshop UI 重繪並進行截圖 #2...' },
+      { target: 'appDocs', x: '82%', y: '30%', tag: '📸 截圖 #3 → 輪詢佇列...', log: '<span class="hl-amber">[9.1s · Polling]</span> 繼續回合制截圖循環，無法中途口語插話修正...' },
+      { target: 'appMail', x: '52%', y: '74%', tag: '⏸️ 等待回合結束確認', log: '<span class="hl-amber">[13.8s · Polling]</span> 完成單輪腳本，總耗時遠高於即時串流模式。' }
+    ];
+
+    function clearTargets() {
+      ['appFinder', 'appPs', 'appDocs', 'appMail'].forEach(id => {
+        document.getElementById(id).classList.remove('targeted');
+      });
+    }
+
+    function applySimStep(step, isSkydive) {
+      clearTargets();
+      if (step.target) document.getElementById(step.target).classList.add('targeted');
+      const cursor = document.getElementById('simCursor');
+      const overlay = document.getElementById('simOverlay');
+      cursor.style.left = step.x;
+      cursor.style.top = step.y;
+      cursor.style.background = isSkydive ? '#38bdf8' : '#f59e0b';
+      overlay.style.left = step.x;
+      overlay.style.top = 'calc(' + step.y + ' + 16px)';
+      overlay.style.background = isSkydive ? 'rgba(14,165,233,0.92)' : 'rgba(217,119,6,0.92)';
+      overlay.textContent = step.tag;
+      document.getElementById('simLog').innerHTML = step.log;
+    }
+
+    function startSim(mode, btn) {
+      if (simTimer) clearInterval(simTimer);
+      simActiveMode = mode;
+      simStepIdx = 0;
+
+      btn.parentElement.querySelectorAll('.ctrl-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const steps = mode === 'skydive' ? simStepsSkydive : simStepsPolling;
+      const intervalMs = mode === 'skydive' ? 1100 : 2800;
+      const badge = document.getElementById('simModeBadge');
+      badge.textContent = mode === 'skydive' ? 'MODE: SKYDIVE STREAM · RUNNING' : 'MODE: LEGACY POLLING · SLOW LOOP';
+      badge.style.color = mode === 'skydive' ? '#38bdf8' : '#fbbf24';
+
+      applySimStep(steps[0], mode === 'skydive');
+      simStepIdx = 1;
+
+      simTimer = setInterval(() => {
+        if (simStepIdx >= steps.length) {
+          clearInterval(simTimer);
+          simTimer = null;
+          return;
+        }
+        applySimStep(steps[simStepIdx], mode === 'skydive');
+        simStepIdx++;
+      }, intervalMs);
+    }
+
+    function steerSim() {
+      if (simTimer) clearInterval(simTimer);
+      simTimer = null;
+      if (simActiveMode === 'polling') {
+        document.getElementById('simLog').innerHTML = '<span class="hl-amber">[Legacy Polling]</span> 傳統輪詢模式正在等待當前截圖回合回傳，無法即時語音插話轉向，需先手動中斷任務。';
+        return;
+      }
+      clearTargets();
+      document.getElementById('appDocs').classList.add('targeted');
+      const cursor = document.getElementById('simCursor');
+      const overlay = document.getElementById('simOverlay');
+      cursor.style.left = '82%';
+      cursor.style.top = '30%';
+      cursor.style.background = '#34d399';
+      overlay.style.left = '66%';
+      overlay.style.top = '48%';
+      overlay.style.background = 'rgba(16,185,129,0.95)';
+      overlay.textContent = '🎙️ 已即時插話轉向 Google Docs';
+      document.getElementById('simModeBadge').textContent = 'MODE: STEERED MID-TASK (140ms)';
+      document.getElementById('simModeBadge').style.color = '#34d399';
+      document.getElementById('simLog').innerHTML = '<span class="hl-green">[Interrupt &amp; Steer]</span> 使用者口語插話：「先不要寄信，把重點補進 Google Docs！」→ GPT-6.1 Terra 在 140ms 內修正游標向量並切換目標視窗。';
+    }
+
+    function abortSim() {
+      if (simTimer) clearInterval(simTimer);
+      simTimer = null;
+      clearTargets();
+      const cursor = document.getElementById('simCursor');
+      const overlay = document.getElementById('simOverlay');
+      cursor.style.background = '#f43f5e';
+      overlay.style.background = 'rgba(244,63,94,0.95)';
+      overlay.textContent = '🛑 2× Esc 急停 · 控制權已交還人類';
+      document.getElementById('simModeBadge').textContent = 'STATUS: ABORTED · HUMAN IN CONTROL';
+      document.getElementById('simModeBadge').style.color = '#fb7185';
+      document.getElementById('simLog').innerHTML = '<span class="hl-rose">[Emergency Override]</span> 偵測到連按兩次 Esc（或實體滑鼠移動）→ 立即中斷所有點擊與螢幕串流，作業系統控制權 100% 歸還使用者。';
+    }
+
+    // Initialize calculator
+    calcQuota();
+  </script>
+
+</body>
+</html>
