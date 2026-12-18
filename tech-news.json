@@ -1,93 +1,93 @@
 {
-  "updated": "2026-12-18 03:16",
+  "updated": "2026-12-18 17:07",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
+          "title": "Gemini Helium",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "date": "2026-12-18 16:33",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50953587"
+        },
+        {
+          "title": "Long Live Anna's Archive",
+          "link": "https://murugappan.com/long-live-annas-archive/",
+          "date": "2026-12-18 13:33",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50951237"
+        },
+        {
+          "title": "GPT‑Live‑1.2 with full-duplex video",
+          "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "date": "2026-12-18 16:04",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50953208"
+        },
+        {
+          "title": "Anthropic's Rattle Language",
+          "link": "https://github.com/anthropics/rattle",
+          "date": "2026-12-18 16:15",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50953345"
+        },
+        {
+          "title": "Contabo got pwned. How bad is it? They'd like to know too",
+          "link": "https://chalmovsky.com/posts/contabo",
+          "date": "2026-12-18 14:10",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50951711"
+        },
+        {
+          "title": "The Future of Libjpeg-Turbo",
+          "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+          "date": "2026-12-18 14:18",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50951802"
+        },
+        {
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "link": "https://hamel.dev/blog/posts/benchmarks/",
+          "date": "2026-12-18 08:44",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50948647"
+        },
+        {
+          "title": "Using Apple's foundation models in Wolfram Language sessions",
+          "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+          "date": "2026-12-18 13:52",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50951473"
+        },
+        {
+          "title": "The Hacker News community in your city",
+          "link": "https://meet.hn",
+          "date": "2026-12-18 04:55",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50947153"
+        },
+        {
+          "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+          "link": "https://github.com/jonathanmuller/NoModem",
+          "date": "2026-12-18 05:40",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50947421"
+        },
+        {
+          "title": "IP address retention by ISPs approved in Germany",
+          "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+          "date": "2026-12-18 11:30",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50950000"
+        },
+        {
           "title": "Mistral 5 Nano and Flash",
           "link": "https://mistral.ai/news/mistral-5/",
           "date": "2026-12-17 18:33",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=50940325"
-        },
-        {
-          "title": "Bill C-22's passage is a generational mistake",
-          "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-          "date": "2026-12-17 14:24",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50936183"
-        },
-        {
-          "title": "Keycloak authentication bypass/account takeover vulnerability",
-          "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-          "date": "2026-12-17 20:44",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50942394"
-        },
-        {
-          "title": "Mathocalypse Tracker",
-          "link": "https://defensesindepth.bio/mathocalypse-tracker/",
-          "date": "2026-12-18 00:33",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50945279"
-        },
-        {
-          "title": "Gmail \"Send as\" for third-party accounts is staying",
-          "link": "https://support.google.com/mail/answer/17101213?hl=en",
-          "date": "2026-12-17 06:42",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50931799"
-        },
-        {
-          "title": "Goodbye Electron: Native desktop and web on Rune",
-          "link": "https://opencode.ai/changelog/v2.6.0",
-          "date": "2026-12-17 15:01",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50936753"
-        },
-        {
-          "title": "Internet Friends",
-          "link": "https://xkcd.com/3338/",
-          "date": "2026-12-16 18:53",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50924121"
-        },
-        {
-          "title": "1Password autofill leaked name, email and partial card numbers",
-          "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-          "date": "2026-12-17 17:43",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50939439"
-        },
-        {
-          "title": "Magnolia, a free post-quantum CA operated in Europe",
-          "link": "https://blog.magnolia-ca.eu/hello/",
-          "date": "2026-12-17 20:30",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50942178"
-        },
-        {
-          "title": "Claude Conjectures",
-          "link": "https://www.anthropic.com/conjectures",
-          "date": "2026-12-17 17:05",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50938868"
-        },
-        {
-          "title": "Π1: Expanding the Horizon of Physical Autonomy",
-          "link": "https://www.pi.website/blog/pi1",
-          "date": "2026-12-18 00:32",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50945268"
-        },
-        {
-          "title": "Unshredding the Epstein Files",
-          "link": "https://thijs.net/posts/epstein-files-unshredded",
-          "date": "2026-12-17 04:44",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50930817"
         }
       ]
     },
@@ -96,21 +96,21 @@
       "site": "https://edition.cnn.com/business/tech",
       "items": [
         {
-          "title": "New York City Council passes Mamdani-backed bill on Amazon’s delivery practices",
-          "link": "https://edition.cnn.com/2026/12/17/economy/amazon-delivery-new-york",
-          "date": "2026-12-17",
+          "title": "Who are the key figures implicated in the Nvidia scandal?",
+          "link": "https://edition.cnn.com/2026/12/18/business/key-players-nvidia-scandal-intl-hnk",
+          "date": "2026-12-18",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
-          "title": "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade",
-          "link": "https://edition.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks",
-          "date": "2026-12-17",
+          "title": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
+          "link": "https://edition.cnn.com/2026/12/18/business/college-football-playoff-expansion-cost",
+          "date": "2026-12-18",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
-          "title": "Europe slaps TikTok with record $2 billion fine over addictive design",
-          "link": "https://edition.cnn.com/2026/12/17/business/european-commission-fines-tiktok-intl",
-          "date": "2026-12-17",
+          "title": "The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market",
+          "link": "https://edition.cnn.com/2026/12/18/economy/lutnick-ai-chips-export-controls",
+          "date": "2026-12-18",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
@@ -174,6 +174,48 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "三星明年最難搶手機曝光！傳全球僅生產4萬台 螢幕突破10吋",
+          "link": "https://3c.ltn.com.tw/news/68703",
+          "date": "2026/12/18 17:00",
+          "summary": "三星首款三摺疊手機Galaxy Z TriFold去年12月亮相，第二代新機有望在明年下半年登場。最新消息指出，三星 ..."
+        },
+        {
+          "title": "LINE聊天室多了5顆綠色愛心！官方揭免費福利：按下去不會扣錢",
+          "link": "https://3c.ltn.com.tw/news/68715",
+          "date": "2026/12/18 16:50",
+          "summary": "最近使用LINE聊天時，有沒有發現，輸入文字後，對話框上方突然多了5顆綠色愛心和帶有「紫色 P 徽章」的貼圖？別擔心 ..."
+        },
+        {
+          "title": "YouTube這功能終於登上電視！但付費才能用 6大升級一次看",
+          "link": "https://3c.ltn.com.tw/news/68714",
+          "date": "2026/12/18 16:01",
+          "summary": "有訂閱YouTube Premium的用戶，最近不妨留意一下新功能！YouTube官方宣布，將陸續向全球Premiu ..."
+        },
+        {
+          "title": "玩家現在買PS5還是等PS6？Sony執行長最新發言透露玄機",
+          "link": "https://3c.ltn.com.tw/news/68713",
+          "date": "2026/12/18 14:01",
+          "summary": "Sony PS5上市至今已超過6年，不少想入手的玩家難免猶豫，究竟現在買PS5還划算，還是乾脆等下一代PS6？從So ..."
+        },
+        {
+          "title": "嫌AI講話太慢？Google Gemini推實用新功能 最快可調2倍速",
+          "link": "https://3c.ltn.com.tw/news/68712",
+          "date": "2026/12/18 13:00",
+          "summary": "跟AI聊天時，覺得它說話太快、跟不上，或是講得太慢、聽得不耐煩？Google為Gemini App新增語速調整功能， ..."
+        },
+        {
+          "title": "Google搜尋終於能關閉AI摘要！官方宣布這些人適用",
+          "link": "https://3c.ltn.com.tw/news/68711",
+          "date": "2026/12/18 12:00",
+          "summary": "不想讓孩子一搜尋就看到AI給的答案，未來有解了！Google宣布，未來幾個月內將推出新的搜尋管理功能，讓學校及家長自 ..."
+        },
+        {
+          "title": "蘋果iPhone Air 2最新模型機曝光！機身變厚、相機更凸 顏值不減",
+          "link": "https://3c.ltn.com.tw/news/68710",
+          "date": "2026/12/18 11:30",
+          "summary": "蘋果主打超薄設計的iPhone Air，下一代可能要「增胖」了！最新曝光的iPhone Air 2模型機顯示，新機不 ..."
+        },
+        {
           "title": "明年買平價版就好？iPhone 18e傳3大變化 規格逼近iPhone 18",
           "link": "https://3c.ltn.com.tw/news/68709",
           "date": "2026/12/18 11:00",
@@ -202,48 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68706",
           "date": "2026/12/18 08:40",
           "summary": "蘋果（Apple）於本週正式推出 iOS 27.3 更新，除了為 Safari 瀏覽器帶來「自適應深色模式」、「垂直 ..."
-        },
-        {
-          "title": "Google搜尋突設新限制！沒登入只能看前3頁 開無痕模式也沒用",
-          "link": "https://3c.ltn.com.tw/news/68702",
-          "date": "2026/12/18 08:15",
-          "summary": "習慣不登入Google帳號就上網查資料的人要注意了，Google搜尋悄悄祭出新限制，未登入帳號的用戶，在電腦上只能查 ..."
-        },
-        {
-          "title": "LINE禮物揪好友耶誕互送抽萬點 手機一鍵傳遞心意零距離 線上線下活動同步展開",
-          "link": "https://3c.ltn.com.tw/news/68699",
-          "date": "2026/12/18 05:36",
-          "summary": "數位送禮日益普及，LINE宣布旗下「LINE禮物」累積使用者已突破千萬人，適逢耶誕節即將到來，LINE禮物特別推出一 ..."
-        },
-        {
-          "title": "蘋果用戶要小心！高額消費簡訊是詐騙 內政部：不會叫你加LINE",
-          "link": "https://3c.ltn.com.tw/news/68701",
-          "date": "2026/12/17 20:50",
-          "summary": "近期大量蘋果手機用戶收到類似簡訊，內容提到「您的 Apple ID 偵測到一筆尚待確認的可疑消費」、「刷卡消費 9 ..."
-        },
-        {
-          "title": "一台當兩台用！宏碁新平板可變身外接螢幕 最大16吋萬元出頭",
-          "link": "https://3c.ltn.com.tw/news/68693",
-          "date": "2026/12/17 18:00",
-          "summary": "平板除了追劇、上網，還能當作筆電的第二螢幕，宏碁在台推出兩款大尺寸Android平板，包括全新16吋Iconia T ..."
-        },
-        {
-          "title": "三星S27 Ultra傳砍掉一顆鏡頭！最新爆料圖揭相機反而更凸了",
-          "link": "https://3c.ltn.com.tw/news/68692",
-          "date": "2026/12/17 17:30",
-          "summary": "三星預計明年初推出新一代旗艦手機Galaxy S27系列，其中頂規S27 Ultra最受關注。先前爆料指出，S27 ..."
-        },
-        {
-          "title": "蘋果近年最失敗產品？這款近13萬元傳賣完停售 下代命運未卜",
-          "link": "https://3c.ltn.com.tw/news/68690",
-          "date": "2026/12/17 15:20",
-          "summary": "曾被蘋果寄予厚望、號稱開啟空間運算新時代的Vision Pro，上市不到3年，竟傳出可能面臨停售命運！外媒《彭博社》 ..."
-        },
-        {
-          "title": "LINE狂收費惹民怨！網喊抵制換App 數據曝台灣人有多離不開",
-          "link": "https://3c.ltn.com.tw/news/68696",
-          "date": "2026/12/17 14:01",
-          "summary": "LINE愈來愈多功能轉為付費，引發不少台灣用戶不滿，近期更有網友號召抵制LINE，改用其他通訊軟體，其中呼聲頗高的就 ..."
         }
       ]
     },
@@ -522,7 +522,14 @@
       "site": "https://ccc.technews.tw/",
       "items": [
         {
-          "title": "OpenAI 首款硬體甜甜圈造型 AI 喇叭延至最快 2027 年 3 月，並加入企業應用",
+          "title": "SSD 降價訊號浮現？日本 Buffalo 最高調降六成",
+          "link": "https://ccc.technews.tw/2026/12/18/buffalo-ssd/",
+          "date": "2026-12-18 07:31",
+          "summary": "記憶體及儲存產品歷經長時間漲價後，市場價格似乎開始出現鬆動跡象。日本電腦周邊品牌 Buffalo 日前就宣布， [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "OpenAI 首款硬體甜甜圈造型 AI 喇叭延至最快明年 3 月，並加入企業應用",
           "link": "https://ccc.technews.tw/2026/12/18/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
           "date": "2026-12-18 02:30",
           "summary": "The Information 報導，OpenAI 首款硬體產品上市時程從 2027 年 2 月延到最快 3 [&#8230;]",
@@ -596,13 +603,6 @@
           "link": "https://ccc.technews.tw/2026/12/11/apple-homeview-third-party-ai-assistant/",
           "date": "2026-12-11 04:11",
           "summary": "蘋果智慧顯示器 HomeView 迎來上市後首次重大軟體更新，透過 HomeView Software 27. [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "黛安娜王妃「復仇洋裝」2.34 億元成交，創服飾拍賣紀錄",
-          "link": "https://ccc.technews.tw/2026/12/10/dianas-revenge-dress-sells-for-record-7-2-mn-at-new-york-auction/",
-          "date": "2026-12-10 02:20",
-          "summary": "已故英國黛安娜王妃在時任王儲查爾斯公開承認外遇當晚所穿的知名「復仇洋裝」，今天在紐約拍賣會上以破紀錄的 720 [&#8230;]",
           "comments": ""
         }
       ]
