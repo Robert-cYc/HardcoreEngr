@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 02:23",
+  "updated": "2026-12-23 04:04",
   "sources": [
     {
       "name": "Hacker News 熱門",
@@ -55,6 +55,13 @@
           "comments": "https://news.ycombinator.com/item?id=50998293"
         },
         {
+          "title": "Clint Eastwood Dead at 96",
+          "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+          "date": "2026-12-23 01:42",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51017091"
+        },
+        {
           "title": "A woman who mapped the moon",
           "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
           "date": "2026-12-23 00:08",
@@ -62,11 +69,11 @@
           "comments": "https://news.ycombinator.com/item?id=51016173"
         },
         {
-          "title": "Clint Eastwood Dead at 96",
-          "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-          "date": "2026-12-23 01:42",
+          "title": "Tiny Hat Linux – the new distro for old computers",
+          "link": "https://github.com/xyproto/tinyhat",
+          "date": "2026-12-23 01:16",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51017091"
+          "comments": "https://news.ycombinator.com/item?id=51016887"
         },
         {
           "title": "Google got Gemini back to the frontier",
@@ -81,13 +88,6 @@
           "date": "2026-12-22 20:37",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=51013015"
-        },
-        {
-          "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-          "link": "https://tellviolet.com/",
-          "date": "2026-12-22 22:48",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51015197"
         }
       ]
     },
@@ -174,6 +174,24 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "iPhone還停在iOS 26小心了！蘋果疑停止安全更新 連iOS 18都有份",
+          "link": "https://3c.ltn.com.tw/news/68767",
+          "date": "2026/12/23 12:00",
+          "summary": "還不想升級iOS 27的果粉要注意了，蘋果近日釋出最新一波安全性更新，就連停留在iOS 18的舊款iPhone都有份 ..."
+        },
+        {
+          "title": "普發1萬元要來了！手機收到4種訊息別亂點 網址有gov也可能是詐騙",
+          "link": "https://3c.ltn.com.tw/news/68770",
+          "date": "2026/12/23 10:50",
+          "summary": "普發現金1萬元農曆過年前可領，立法院已通過普發現金先行動支案，行政院今（23日）表示，偏鄉民眾2027年1月8日起可 ..."
+        },
+        {
+          "title": "ChatGPT免費版也有份！對話打通Word、Excel、PPT 免再複製貼上",
+          "link": "https://3c.ltn.com.tw/news/68769",
+          "date": "2026/12/23 10:25",
+          "summary": "上班族、學生用ChatGPT更方便了，OpenAI宣布，旗下ChatGPT進一步整合微軟Office，新增對話紀錄同 ..."
+        },
+        {
           "title": "電腦跳「我不是機器人」也有詐！按完3組鍵 竟親手幫駭客開門",
           "link": "https://3c.ltn.com.tw/news/68766",
           "date": "2026/12/23 09:40",
@@ -226,24 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68749",
           "date": "2026/12/22 12:02",
           "summary": "Mac用久了，難免累積一堆下載後只用過幾次、卻一直忘了刪除的App，甚至有些早已不再使用，相關程式卻仍有權限在背景運 ..."
-        },
-        {
-          "title": "果粉又要重新適應！iPhone「照片」App 傳再改版 這習慣恐被顛覆",
-          "link": "https://3c.ltn.com.tw/news/68751",
-          "date": "2026/12/22 11:01",
-          "summary": "習慣在iPhone「圖庫」最下方找最新拍的照片，未來可能得改變習慣了，蘋果先前在iOS 18大幅翻新「照片」App， ..."
-        },
-        {
-          "title": "AI 開始幫你跟別人聯絡！Muse Network 登場 打造多人協作新模式",
-          "link": "https://3c.ltn.com.tw/news/68752",
-          "date": "2026/12/22 10:53",
-          "summary": "Muse 宣布推出全新 Muse Network 功能，讓使用者能將自己的 AI 助理與伴侶、家人、朋友或同事的 M ..."
-        },
-        {
-          "title": "微軟大推8GB筆電喊「多工快40%」 網酸：現在是2014年嗎？",
-          "link": "https://3c.ltn.com.tw/news/68747",
-          "date": "2026/12/22 10:00",
-          "summary": "都快2027年了，買新筆電還會考慮8GB記憶體嗎？微軟近日在社群平台X大力宣傳8GB記憶體的Windows 11筆電 ..."
         }
       ]
     },
