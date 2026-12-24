@@ -1,16 +1,44 @@
 {
-  "updated": "2026-12-24 04:12",
+  "updated": "2026-12-24 18:05",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
-          "title": "We are entering the software singularity",
-          "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-          "date": "2026-12-22 00:22",
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+          "date": "2026-12-24 15:42",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=50999769"
+          "comments": "https://news.ycombinator.com/item?id=51039008"
+        },
+        {
+          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+          "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+          "date": "2026-12-24 17:05",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51040075"
+        },
+        {
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "date": "2026-12-24 11:23",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51036098"
+        },
+        {
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "date": "2026-12-24 11:33",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51036170"
+        },
+        {
+          "title": "Tell HN: Merry Christmas",
+          "link": "https://news.ycombinator.com/item?id=51039205",
+          "date": "2026-12-24 15:58",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51039205"
         },
         {
           "title": "Shellvetica",
@@ -20,74 +48,46 @@
           "comments": "https://news.ycombinator.com/item?id=51025885"
         },
         {
-          "title": "The PalmPilot was a software wonderland–no app store required",
-          "link": "https://www.fastcompany.com/91648185/palmpilot-apps",
-          "date": "2026-12-22 17:40",
+          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+          "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+          "date": "2026-12-24 10:20",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51010247"
+          "comments": "https://news.ycombinator.com/item?id=51035653"
         },
         {
-          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-          "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
-          "date": "2026-12-23 23:53",
+          "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+          "link": "https://mackgrenfell.com/berlin-wall",
+          "date": "2026-12-24 11:07",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51030873"
+          "comments": "https://news.ycombinator.com/item?id=51035998"
         },
         {
-          "title": "I Stand with ASML",
-          "link": "https://lithowar.com/stand-with-asml/",
-          "date": "2026-12-23 23:10",
+          "title": "Anatomy of a Shakespeare Discovery",
+          "link": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/",
+          "date": "2026-12-22 23:19",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51030446"
+          "comments": "https://news.ycombinator.com/item?id=51015581"
         },
         {
-          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-          "link": "https://devin.ai/blog/neon-vs-opus",
-          "date": "2026-12-23 23:51",
+          "title": "Show HN: BUSE – Block Devices in Userspace",
+          "link": "https://github.com/guilt/buse",
+          "date": "2026-12-24 13:12",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51030851"
+          "comments": "https://news.ycombinator.com/item?id=51037202"
         },
         {
-          "title": "A Sonnet for Another Machine",
-          "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-          "date": "2026-12-24 02:13",
+          "title": "We are entering the software singularity",
+          "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+          "date": "2026-12-22 00:22",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51032133"
+          "comments": "https://news.ycombinator.com/item?id=50999769"
         },
         {
-          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-          "date": "2026-12-23 17:46",
+          "title": "Community Sans: an average of crowdsourced handwriting",
+          "link": "https://communitysans.com/",
+          "date": "2026-12-23 01:25",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51026332"
-        },
-        {
-          "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-          "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-          "date": "2026-12-23 21:18",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51029028"
-        },
-        {
-          "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-          "link": "https://news.ycombinator.com/item?id=51031812",
-          "date": "2026-12-24 01:38",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51031812"
-        },
-        {
-          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-          "link": "https://news.ycombinator.com/item?id=51027707",
-          "date": "2026-12-23 19:26",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51027707"
-        },
-        {
-          "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-          "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-          "date": "2026-12-23 20:02",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51028154"
+          "comments": "https://news.ycombinator.com/item?id=51016958"
         }
       ]
     },
@@ -96,21 +96,21 @@
       "site": "https://edition.cnn.com/business/tech",
       "items": [
         {
-          "title": "US and China extend trade truce by another six months",
-          "link": "https://edition.cnn.com/2026/12/23/business/us-china-extend-trade-truce",
-          "date": "2026-12-23",
+          "title": "A wave of homeowners are about to see their mortgage payments jump. Here’s why",
+          "link": "https://edition.cnn.com/2026/12/24/business/mortgage-rates-adjustable-risk",
+          "date": "2026-12-24",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
-          "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
-          "link": "https://edition.cnn.com/2026/12/23/business/anthropic-agents-rogue-safety-controls-intl",
-          "date": "2026-12-23",
+          "title": "Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
+          "link": "https://edition.cnn.com/2026/12/24/business/nvidia-unorthodox-corporate-structure",
+          "date": "2026-12-24",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
-          "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
-          "link": "https://edition.cnn.com/2026/12/23/investing/wall-street-2026",
-          "date": "2026-12-23",
+          "title": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
+          "link": "https://edition.cnn.com/2026/12/24/business/megaspeed-criminal-charges-singapore-intl",
+          "date": "2026-12-24",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
         {
@@ -174,6 +174,30 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "Open AI首款硬體裝置曝光！「甜甜圈」預計明年亮相",
+          "link": "https://3c.ltn.com.tw/news/68787",
+          "date": "2026/12/24 18:45",
+          "summary": "全球 AI 巨頭 OpenAI 準備跨足消費者日常使用的終端裝置，預計 2027 年至 2028 年推出多達 9 款 ..."
+        },
+        {
+          "title": "平板賣不動！三星傳砍17吋摺疊新品 市調曝出貨量重摔逾2成",
+          "link": "https://3c.ltn.com.tw/news/68773",
+          "date": "2026/12/24 16:01",
+          "summary": "三星積極拓展摺疊裝置版圖，繼推出三摺手機Galaxy Z TriFold後，原本還傳出有意進軍摺疊平板市場，打造一款 ..."
+        },
+        {
+          "title": "打開LINE竟要輸入身分證字號！官方急喊是假的 4細節辨真假",
+          "link": "https://3c.ltn.com.tw/news/68774",
+          "date": "2026/12/24 14:30",
+          "summary": "打開LINE突然被要求輸入身分證字號，千萬別照做，近日有網友分享，家中長輩的手機突然跳出LINE帳號驗證畫面，不僅要 ..."
+        },
+        {
+          "title": "交個AI朋友比養車還貴！年花40萬元 創辦人喊「友誼是高級享受」",
+          "link": "https://3c.ltn.com.tw/news/68784",
+          "date": "2026/12/24 13:00",
+          "summary": "交個AI朋友的代價有多高？美國AI穿戴品牌Friend宣布，旗下主打情感陪伴的AI項鍊將重新推出，除了全面升級AI功 ..."
+        },
+        {
           "title": "YouTube爆多國災情！影片狂轉圈、畫質慘降240p 付費會員也遭殃",
           "link": "https://3c.ltn.com.tw/news/68782",
           "date": "2026/12/24 12:01",
@@ -220,30 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68762",
           "date": "2026/12/23 16:00",
           "summary": "一支手機用上3年，甚至更久，已經是不少人的使用習慣，連三星手機新掌門人也坦言，現在的智慧型手機功能已經夠強大，如何讓 ..."
-        },
-        {
-          "title": "蘋果揭iPhone Duo 4大禁忌！內螢幕別貼保護貼 連指甲都要小心",
-          "link": "https://3c.ltn.com.tw/news/68760",
-          "date": "2026/12/23 15:00",
-          "summary": "不少人買了新手機，第一件事就是貼上螢幕保護貼，深怕不小心刮傷螢幕，不過，這個習慣用在蘋果首款摺疊手機iPhone D ..."
-        },
-        {
-          "title": "Android手機想用5年！通路揭換機4大攻略 記憶體至少12GB",
-          "link": "https://3c.ltn.com.tw/news/68771",
-          "date": "2026/12/23 14:00",
-          "summary": "手機愈賣愈貴，不少人換了新機，都希望能多用幾年。面對手機漲價潮，通訊通路傑昇通信建議，若打算一支Android手機用 ..."
-        },
-        {
-          "title": "Google Pixel 11上市才4個月！傳海外元旦漲逾1成 台灣暫無消息",
-          "link": "https://3c.ltn.com.tw/news/68768",
-          "date": "2026/12/23 13:00",
-          "summary": "由於記憶體等零組件成本上漲，今年手機市場出現「愈晚買愈貴」的現象，Google今年下半年才推出的Pixel 11系列 ..."
-        },
-        {
-          "title": "iPhone還停在iOS 26小心了！蘋果疑停止安全更新 連iOS 18都有份",
-          "link": "https://3c.ltn.com.tw/news/68767",
-          "date": "2026/12/23 12:00",
-          "summary": "還不想升級iOS 27的果粉要注意了，蘋果近日釋出最新一波安全性更新，就連停留在iOS 18的舊款iPhone都有份 ..."
         }
       ]
     },
@@ -252,87 +252,87 @@
       "site": "https://technews.tw/category/ai/",
       "items": [
         {
-          "title": "SK 海力士宣布 2027 年投資 100 億美元，布局 AI 與半導體",
-          "link": "https://technews.tw/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/",
-          "date": "2026-12-24 03:35",
-          "summary": "韓國晶片製造商 SK 海力士（SK Hynix）今天在監管文件中表示，2027 年將透過一檔管理型基金投入 1 [&#8230;]",
+          "title": "Claude Code 之父宣告邁入軟體奇點，團隊以目標取代長期產品藍圖",
+          "link": "https://technews.tw/2026/12/23/entering-the-software-singularity/",
+          "date": "2026-12-23 11:09",
+          "summary": "被稱為 Claude Code 之父的 Boris Cherny 撰文主張，AI 把想法變成軟體的速度已快過人 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "Rockstar 前開發者：〈GTA 6〉恐是最後一款「九成由人類打造」3A 大作",
-          "link": "https://technews.tw/2026/12/24/ex-rockstar-dev-says-ai-makes-grand-theft-auto-vi-the-last-90-human-engineered-game-as-a-gta-lite-nears-in-18-months/",
-          "date": "2026-12-24 03:30",
-          "summary": "曾任職 Rockstar Games 的 Joe Rubino 認為，〈俠盜獵車手 VI〉（Grand The [&#8230;]",
+          "title": "國發會：台美關稅談判翻轉危機，傳產借力 AI、非紅供應鏈升級",
+          "link": "https://finance.technews.tw/2026/12/23/ndc-taiwan-us-tariff-talks-traditional-industries-ai-non-red-supply-chain/",
+          "date": "2026-12-23 10:10",
+          "summary": "台美關稅談判逐步取得進展，國發會主委葉俊顯今天表示，從現階段談判成果來看，台灣翻轉關稅危機，不僅改善產業競爭條 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "前有 EDA 大廠加速導入、後有 OpenAI 新模型參戰！晶片前端設計成最新 AI 受害者",
-          "link": "https://technews.tw/2026/12/24/ai-agent-eda-cadenc-synopsys-siemens-eda/",
-          "date": "2026-12-24 03:29",
-          "summary": "隨著 AI 技術正從軟體開發延伸至半導體設計，電子設計自動化（EDA）產業也迎來新一波競爭。目前 Cadenc [&#8230;]",
+          "title": "ChatGPT 付費方案台灣時間 24 日凌晨起停用 GPT-5.6 Sol，既有對話去向仍未明",
+          "link": "https://technews.tw/2026/12/23/chatgpt-paid-plans-discontinue-gpt-5-6-sol-december-23/",
+          "date": "2026-12-23 10:00",
+          "summary": "OpenAI 的版本說明寫明，GPT-5.6 Sol 的退役時間「目標為 12 月 23 日」（太平洋時間上午 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "奧特曼砸逾 4.5 億元擴建加州莊園，OpenAI 駁末日避難說「純屬臆測」",
-          "link": "https://finance.technews.tw/2026/12/24/sam-altman-napa-estate-silicon-valley-bunker-trend/",
-          "date": "2026-12-24 03:20",
-          "summary": "OpenAI 執行長奧特曼（Sam Altman）正大舉翻修位於美國加州納帕谷的私人莊園。根據福斯商業頻道（F [&#8230;]",
+          "title": "OpenAI 升級 Office 增益集，ChatGPT 對話跨 Word、Excel、PowerPoint 無縫接續",
+          "link": "https://technews.tw/2026/12/23/continue-your-analysis-across-chatgpt-and-office/",
+          "date": "2026-12-23 08:44",
+          "summary": "OpenAI 更新 ChatGPT 的 Office 增益集（Add-ins），使用者在手機、電腦及網頁版與 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "封裝與電路板界線正在消失！台灣 PCB 產值衝破 1.23 兆邁向異質整合",
-          "link": "https://finance.technews.tw/2026/12/24/nvidia-vera-rubin-tpca/",
-          "date": "2026-12-24 03:11",
-          "summary": "台灣 PCB 產業正式跨入「兆元時代」。根據台灣電路板協會（TPCA）與工研院產科國際所（ISTI）最新發布的 [&#8230;]",
+          "title": "卡位高成長照護機器人市場！長聯科技 12/24 以每股 46 元登錄興櫃",
+          "link": "https://finance.technews.tw/2026/12/23/care-robots/",
+          "date": "2026-12-23 08:42",
+          "summary": "長聯科技今日舉辦興櫃前業績發表會，預計 12 月 24 日以每股參考價 46 元登錄興櫃，董事長李友錚表示，若 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "AI、PQC 題材推升資安股、股價逆勢大漲，外資卻大舉賣超",
-          "link": "https://finance.technews.tw/2026/12/24/ai-pqc-cybersecurity-stocks/",
-          "date": "2026-12-24 03:03",
-          "summary": "台股 23 日重挫 1,396.36 點，跌幅達 3.61%，科技類股普遍承壓，資安族群卻逆勢走強，多檔個股亮 [&#8230;]",
+          "title": "99 美元的 iPhone 手機殼內建 AI 助理，Jarvis 能替你回訊息、操作 App",
+          "link": "https://ccc.technews.tw/2026/12/23/siri-has-a-new-rival-and-its-built-into-a-99-iphone-case/",
+          "date": "2026-12-23 08:20",
+          "summary": "一款名為 Jarvis 的 iPhone 手機殼近日亮相，售價 99 美元（約新台幣 3,277 元），主打將 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "Gemini 突然說起外星語？詭異怪聲嚇壞使用者",
-          "link": "https://technews.tw/2026/12/24/gemini-creeps-out-some-users-by-responding-with-unintelligible-sounds/",
-          "date": "2026-12-24 02:54",
-          "summary": "外媒 Android Authority 報導指出，多名使用者回報 Google 的 Gemini 以語音回應 [&#8230;]",
+          "title": "英飛凌加碼碳化矽布局，台廠加速拓展應用版圖",
+          "link": "https://technews.tw/2026/12/23/infineon-silicon-carbide-taiwan-suppliers-opportunities/",
+          "date": "2026-12-23 07:57",
+          "summary": "碳化矽（SiC）應用逐漸由電動車拓展至 AI 資料中心，功率半導體大廠英飛凌近日宣布，與日本半導體材料大廠力森 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "AI 代理恐破壞監督？Anthropic 仍獲唱多股價飆",
-          "link": "https://finance.technews.tw/2026/12/24/anthropic-wins-analyst-backing-as-shares-surge/",
-          "date": "2026-12-24 02:45",
-          "summary": "AI 前沿實驗室 Anthropic 新一代 Claude 模型效能大增、收費卻維持不變，加上企業客戶支出仍有 [&#8230;]",
+          "title": "美兩黨促金融業速轉 PQC  英飛凌估出貨年飆逾 50%",
+          "link": "https://infosecu.technews.tw/2026/12/23/us-bipartisan-call-financial-sector-transition-pqc-infineon-shipments-surge-50-percent/",
+          "date": "2026-12-23 07:00",
+          "summary": "AI 技術突飛猛進，美國跨黨派國會議員敦促銀行、加密貨幣等金融服務業立即展開後量子密碼學（post-quant [&#8230;]",
           "comments": ""
         },
         {
-          "title": "Sony 公開「AI 預測按鍵」手把新專利，按到底前就觸發指令有望破解雲端串流延遲痛點",
-          "link": "https://ccc.technews.tw/2026/12/24/sony-ai-predictive-button-controller-patent/",
-          "date": "2026-12-24 02:40",
-          "summary": "索尼互動娛樂（Sony Interactive Entertainment）近期公開一項名為「多感測器手把按鍵 [&#8230;]",
+          "title": "2027 年企業不僅要防駭客、防深偽，還得防 AI 宿醉？",
+          "link": "https://infosecu.technews.tw/2026/12/23/check-point-2027-cybersecurity-forecast/",
+          "date": "2026-12-23 06:41",
+          "summary": "隨著企業加速導入 AI，過去幾年大舉投入 AI 轉型所衍生的後遺症，可能在 2027 年逐漸浮現。資安業者 C [&#8230;]",
           "comments": ""
         },
         {
-          "title": "「將尖端 AI 視為超級武器！」Figma 執行長發長文警告：電網、金融停擺風險已超出可接受範圍",
-          "link": "https://infosecu.technews.tw/2026/12/24/figma-ceo-dylan-field-sees-a-high-risk-of-an-ai-catastrophe-in-2027/",
-          "date": "2026-12-24 02:20",
-          "summary": "Figma 執行長 Dylan Field 於 2026 年 12 月 23 日（星期三）在 X 平台發表一篇 [&#8230;]",
+          "title": "SK 海力士前進矽谷設 AI 測試平台，導入輝達、AMD 晶片搶攻客製化 HBM",
+          "link": "https://technews.tw/2026/12/23/sk-hynix-ai-testing-platform-silicon-valley/",
+          "date": "2026-12-23 06:40",
+          "summary": "SK 海力士（SK hynix）計劃在美國矽谷設立研究設施，使用輝達（NVIDIA）、AMD 等主要客戶的 G [&#8230;]",
           "comments": ""
         },
         {
-          "title": "一個三星兩樣情！AI 晶片狂賺爽領 100% 績效獎金，手機部門僅 25% 引爆內部怨氣與停工",
-          "link": "https://technews.tw/2026/12/24/samsung-semiconductor-bonuses-trigger-internal-rivalry-slowdowns/",
-          "date": "2026-12-24 02:10",
-          "summary": "三星電子半導體事業部於 2026 年 12 月 22 日透過內部網路向員工發布通知，宣布 2026 年下半年的 [&#8230;]",
+          "title": "美中 AI 競賽，傳美 CIA 向 OpenAI 等頂尖業者分享情資",
+          "link": "https://infosecu.technews.tw/2026/12/23/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china/",
+          "date": "2026-12-23 06:30",
+          "summary": "知情人士透露，美國中情局正與 OpenAI、Anthropic 等頂尖人工智慧（AI）業者分享情資，協助它們取 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "內蒙古簽約 34GW 資料中心僅建成 4GW，變電站與配電瓶頸拖慢中國 AI 基建擴張",
-          "link": "https://technews.tw/2026/12/24/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia/",
-          "date": "2026-12-24 02:00",
-          "summary": "研究機構 SemiAnalysis 指出，內蒙古已簽約的資料中心容量約 34 GW，但實際建成僅約 4 GW。 [&#8230;]",
+          "title": "川普拒立 AI 新法，白宮：開發商須對自身產品傷害負責",
+          "link": "https://infosecu.technews.tw/2026/12/23/trump-refuses-new-ai-laws-white-house-developers-responsible-harm/",
+          "date": "2026-12-23 06:20",
+          "summary": "美國總統川普一再拒絕為人工智慧（AI）制定新法規，主張靠現有法律監管。白宮 AI 工作小組今天表示，現有法律保 [&#8230;]",
           "comments": ""
         }
       ]
@@ -342,87 +342,87 @@
       "site": "https://technews.tw/category/semiconductor/",
       "items": [
         {
-          "title": "台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大",
-          "link": "https://finance.technews.tw/2026/12/24/about-70-of-tsmcs-revenue-comes-from-u-s-clients/",
-          "date": "2026-12-24 04:10",
-          "summary": "全球人工智慧（AI）浪潮持續擴大，半導體產業正迎來新一輪結構性變革。根據摩根大通（JPMorgan）的研究報告 [&#8230;]",
+          "title": "深紫外光結合深度學習，台團隊新技術突破先進封裝檢測瓶頸",
+          "link": "https://technews.tw/2026/12/23/duv-light-ai-chip-tsv/",
+          "date": "2026-12-23 08:31",
+          "summary": "矽穿孔尺寸與品質直接影響晶片可靠度與製程良率，然而當前矽穿孔檢測技術面臨物理瓶頸。台科大、台大團隊為此合作開發 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "怕斷維修反讓核心技術被仿製，艾司摩爾傳遊說美修改 MATCH 法案執行機制",
-          "link": "https://finance.technews.tw/2026/12/24/asml-lobby-us-match-act-china-maintenance-business/",
-          "date": "2026-12-24 03:40",
-          "summary": "艾司摩爾（ASML）正規劃對美國晶片管制法案展開下一步反擊。CNBC 引述因計畫尚未公開而不願具名的知情人士報 [&#8230;]",
+          "title": "美國史上最嚴晶片管制來襲！中國市場再遭狙擊，五大設備商迎新考驗",
+          "link": "https://technews.tw/2026/12/23/export-controls-modernization-act-of-2026-and-china-export/",
+          "date": "2026-12-23 08:12",
+          "summary": "美國眾議院 21 日以 331 票贊成、0 票反對，表決通過參議院版《2026 年出口管制現代化法案》（Exp [&#8230;]",
           "comments": ""
         },
         {
-          "title": "SK 海力士宣布 2027 年投資 100 億美元，布局 AI 與半導體",
-          "link": "https://technews.tw/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/",
-          "date": "2026-12-24 03:35",
-          "summary": "韓國晶片製造商 SK 海力士（SK Hynix）今天在監管文件中表示，2027 年將透過一檔管理型基金投入 1 [&#8230;]",
+          "title": "英飛凌加碼碳化矽布局，台廠加速拓展應用版圖",
+          "link": "https://technews.tw/2026/12/23/infineon-silicon-carbide-taiwan-suppliers-opportunities/",
+          "date": "2026-12-23 07:57",
+          "summary": "碳化矽（SiC）應用逐漸由電動車拓展至 AI 資料中心，功率半導體大廠英飛凌近日宣布，與日本半導體材料大廠力森 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "前有 EDA 大廠加速導入、後有 OpenAI 新模型參戰！晶片前端設計成最新 AI 受害者",
-          "link": "https://technews.tw/2026/12/24/ai-agent-eda-cadenc-synopsys-siemens-eda/",
-          "date": "2026-12-24 03:29",
-          "summary": "隨著 AI 技術正從軟體開發延伸至半導體設計，電子設計自動化（EDA）產業也迎來新一波競爭。目前 Cadenc [&#8230;]",
+          "title": "三星攜手博通布局面板級封裝，抗衡台積電搶攻先進封裝商機",
+          "link": "https://technews.tw/2026/12/23/samsung-partners-with-broadcom-to-develop-panel-level-packaging/",
+          "date": "2026-12-23 07:36",
+          "summary": "市場消息指出，三星電子與全球無晶圓廠（Fabless）晶片設計大廠博通（Broadcom）正式展開合作，啟動利 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "封裝與電路板界線正在消失！台灣 PCB 產值衝破 1.23 兆邁向異質整合",
-          "link": "https://finance.technews.tw/2026/12/24/nvidia-vera-rubin-tpca/",
-          "date": "2026-12-24 03:11",
-          "summary": "台灣 PCB 產業正式跨入「兆元時代」。根據台灣電路板協會（TPCA）與工研院產科國際所（ISTI）最新發布的 [&#8230;]",
+          "title": "SK 海力士前進矽谷設 AI 測試平台，導入輝達、AMD 晶片搶攻客製化 HBM",
+          "link": "https://technews.tw/2026/12/23/sk-hynix-ai-testing-platform-silicon-valley/",
+          "date": "2026-12-23 06:40",
+          "summary": "SK 海力士（SK hynix）計劃在美國矽谷設立研究設施，使用輝達（NVIDIA）、AMD 等主要客戶的 G [&#8230;]",
           "comments": ""
         },
         {
-          "title": "AI 需求激增  NOR Flash 價格飆漲、創史高",
-          "link": "https://technews.tw/2026/12/24/ai-demand-surges-nor-flash-prices-historic-highs/",
-          "date": "2026-12-24 03:05",
-          "summary": "AI 需求激增，帶動「NOR」型快閃記憶體（Flash Memory）價格飆漲，近一年來翻倍、創下歷史新高紀錄 [&#8230;]",
+          "title": "美國管制趨嚴疊加長短料變數，2027 年 AI 伺服器出貨年增幅估降至 28%~29%",
+          "link": "https://finance.technews.tw/2026/12/23/us-regulations-component-variables-2027-ai-server-growth-slows/",
+          "date": "2026-12-23 06:11",
+          "summary": "TrendForce 最新 AI 伺服器產業研究，美國自期中選舉落幕，AI 資料中心建置風險升高，之後聯邦政府 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "先進晶片、先進封裝需求夯，Qnity 啟諾迪簽署協議收購台灣廠區",
-          "link": "https://technews.tw/2026/12/24/qnity-invest-taiwan/",
-          "date": "2026-12-24 02:29",
-          "summary": "啟諾迪電子（Qnity）宣布一項 3,800 萬美元（約新台幣 12.5 億元）在台的策略性投資，以擴大位於新 [&#8230;]",
+          "title": "黃仁勳回任首訪談接班與晶片「只租不賣」，六大重點一次看",
+          "link": "https://technews.tw/2026/12/23/jensen-huang-return-succession-rent-only-chips-key-takeaways/",
+          "date": "2026-12-23 06:10",
+          "summary": "輝達執行長黃仁勳因婚外情風波請辭又回任後，今天首度接受專訪，除了再度認錯，也談到為何不指定接班人、晶片「只租不 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "一個三星兩樣情！AI 晶片狂賺爽領 100% 績效獎金，手機部門僅 25% 引爆內部怨氣與停工",
-          "link": "https://technews.tw/2026/12/24/samsung-semiconductor-bonuses-trigger-internal-rivalry-slowdowns/",
-          "date": "2026-12-24 02:10",
-          "summary": "三星電子半導體事業部於 2026 年 12 月 22 日透過內部網路向員工發布通知，宣布 2026 年下半年的 [&#8230;]",
+          "title": "中國科技公司宣布買 2 萬顆輝達 GPU，被指誤導市場遭罰 2 千萬",
+          "link": "https://technews.tw/2026/12/23/chinese-tech-company-fined-20m-misleading-market-nvidia-gpus/",
+          "date": "2026-12-23 06:00",
+          "summary": "從事金融科技業務的中國天陽科技，今年 10 月間宣布採購 2 萬顆輝達（Nvidia）Blackwell 繪圖 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "CBS 調查：中企近三年簽逾 5 億美元輝達 AI 晶片合約，未授權 Blackwell Ultra 也流入",
-          "link": "https://technews.tw/2026/12/24/chinese-firms-signed-deals-for-over-512-million-of-restricted-nvidia-chips-from-2023-to-2026/",
-          "date": "2026-12-24 01:40",
-          "summary": "根據美國哥倫比亞廣播公司（CBS News）以人工智慧（AI）協助完成的調查，中國企業在 2023 年至 20 [&#8230;]",
+          "title": "美商務部傳擱置黑名單逾一年，Megaspeed 早在名單上",
+          "link": "https://technews.tw/2026/12/23/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed/",
+          "date": "2026-12-23 05:50",
+          "summary": "知情人士透露，美國跨部會小組早在去年夏天就建議將 Megaspeed 等 20 至 30 家企業列入貿易黑名單 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "川普改口澄清：魏哲家掌握全球近 100% 市場，晶片都來自台灣",
-          "link": "https://technews.tw/2026/12/24/trump-cc-wei-taiwan-chips-market/",
-          "date": "2026-12-24 01:30",
-          "summary": "美國總統川普日前談及先進 AI 晶片時，稱台灣晶片是中國製造，引發批評。不過，他今天在一場活動致詞時改口澄清， [&#8230;]",
+          "title": "川普憂晶片法案重創股價、是否要簽「再看看」",
+          "link": "https://technews.tw/2026/12/23/trump-leaves-open-whether-hell-sign-ai-chip-export-control-bill/",
+          "date": "2026-12-23 04:30",
+          "summary": "美國國會通過加強管制先進 AI 晶片出口的法案，引發半導體類股重挫。美國總統川普（Donald Trump）坦 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "川普：美中貿易休戰延長 6 個月，避免關稅局勢升級",
-          "link": "https://technews.tw/2026/12/24/us-china-trade-truce-extended-by-six-months/",
-          "date": "2026-12-24 01:20",
-          "summary": "美國總統川普今天表示，美中同意貿易休戰延長 6 個月，還會有些「正面加碼」，雙方將避免局勢進一步升級，也就是關 [&#8230;]",
+          "title": "美收緊晶片管制，衝擊恐擴大波及設備商及美國盟友",
+          "link": "https://technews.tw/2026/12/23/us-tightens-chip-controls-impact-equipment-makers-allies/",
+          "date": "2026-12-23 04:20",
+          "summary": "分析師表示，美國收緊晶片出口管制，可能使華府與北京的科技戰衝擊範圍擴大，不再僅限於 AI 晶片設計業者，還將波 [&#8230;]",
           "comments": ""
         },
         {
-          "title": "華爾街日報：川普稱美中目前往來順利，晶片管制恐致大規模貿易戰",
-          "link": "https://technews.tw/2026/12/24/trump-says-bill-restricting-chip-exports-to-china-will-likely-cause-trade-war/",
-          "date": "2026-12-24 01:10",
-          "summary": "美國國會本週通過晶片出口管制法案，總統川普 23 日告訴《華爾街日報》，這項立法很可能引發大規模貿易戰。川普並 [&#8230;]",
+          "title": "Windows 11 有望再降記憶體用量，微軟明年 1 月展開測試",
+          "link": "https://technews.tw/2026/12/23/windows-insiders-to-get-a-first-look-at-upcoming-performance-and-memory-improvements-across-the-windows-shell/",
+          "date": "2026-12-23 03:19",
+          "summary": "面對記憶體供不應求且價格居高不下，微軟持續為最佳化 Windows 11 記憶體用量的工作做準備，以提升效能與 [&#8230;]",
           "comments": ""
         }
       ]
@@ -431,48 +431,6 @@
       "name": "零組件",
       "site": "https://technews.tw/category/component/",
       "items": [
-        {
-          "title": "傳日產重啟與本田合併談判，同步洽談採用豐田油電混合技術",
-          "link": "https://technews.tw/2026/12/24/nissan-turns-to-rivals-toyota-and-honda-in-fight-for-survival/",
-          "date": "2026-12-24 03:25",
-          "summary": "日產面臨現金流吃緊與 2027 年近 6,000 億日圓債券償付壓力，傳已重啟與本田的合併談判，同時洽談採用豐 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "封裝與電路板界線正在消失！台灣 PCB 產值衝破 1.23 兆邁向異質整合",
-          "link": "https://finance.technews.tw/2026/12/24/nvidia-vera-rubin-tpca/",
-          "date": "2026-12-24 03:11",
-          "summary": "台灣 PCB 產業正式跨入「兆元時代」。根據台灣電路板協會（TPCA）與工研院產科國際所（ISTI）最新發布的 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "PC 品牌廠庫存堆高，為何還是買不到便宜電腦？",
-          "link": "https://technews.tw/2026/12/24/pc-price/",
-          "date": "2026-12-24 02:30",
-          "summary": "過去當 PC 市場需求轉弱、品牌廠庫存攀升時，往往伴隨降價促銷以加速庫存去化。然而今年 PC 市場卻出現不同以 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "先進晶片、先進封裝需求夯，Qnity 啟諾迪簽署協議收購台灣廠區",
-          "link": "https://technews.tw/2026/12/24/qnity-invest-taiwan/",
-          "date": "2026-12-24 02:29",
-          "summary": "啟諾迪電子（Qnity）宣布一項 3,800 萬美元（約新台幣 12.5 億元）在台的策略性投資，以擴大位於新 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "PC 品牌廠庫存警訊浮現，華碩、宏碁、微星存貨合計突破 6,400 億元",
-          "link": "https://finance.technews.tw/2026/12/24/asus-acer-msi-pc-inventory-level/",
-          "date": "2026-12-24 02:04",
-          "summary": "記憶體及關鍵零組件價格持續攀升，PC 品牌廠為確保供貨、因應後續零組件漲價，陸續拉高備料水位，但隨著終端需求轉 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "美中貿易休戰延長至 7 月！輝達領軍半導體股強彈，美股三大指數全面收紅",
-          "link": "https://finance.technews.tw/2026/12/24/nvidia-leads-a-strong-rebound-in-semiconductor-stocks-all-three-major-u-s-indices-close-in-the-green/",
-          "date": "2026-12-23 23:40",
-          "summary": "美中雙方宣布將貿易休戰期限延長至 7 月 10 日，市場對貿易衝突升溫的疑慮暫時緩解，帶動科技股與半導體族群強 [&#8230;]",
-          "comments": ""
-        },
         {
           "title": "國發會：台美關稅談判翻轉危機，傳產借力 AI、非紅供應鏈升級",
           "link": "https://finance.technews.tw/2026/12/23/ndc-taiwan-us-tariff-talks-traditional-industries-ai-non-red-supply-chain/",
@@ -513,6 +471,48 @@
           "link": "https://technews.tw/2026/12/23/pat-gelsinger-urges-u-s-to-fully-upgrade-ai-export-controls/",
           "date": "2026-12-23 02:30",
           "summary": "英特爾（Intel）前執行長 Pat Gelsinger 近日針對美國對中國的人工智慧（AI）技術出口管制提出 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "從空氣製造塑膠，日本科學家突破半世紀技術難題",
+          "link": "https://technews.tw/2026/12/23/japanese-scientists-overcome-half-century-old-technical-challenge-to-create-plastic-from-thin-air/",
+          "date": "2026-12-23 01:51",
+          "summary": "塑膠產業長期依賴石油及天然氣，不只製造過程產生大量碳排放，廢棄塑膠也成為全球環境難題。如今，日本東京大學與理化 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "台股 13 檔 ETF 受益人數創新高！前三強由 ASIC 半導體概念包辦",
+          "link": "https://finance.technews.tw/2026/12/23/asic-semiconductor-concept/",
+          "date": "2026-12-23 01:15",
+          "summary": "歲末年終，截至 12 月 18 日止，台股 13 檔被動 ETF 受益人數創新高，其半導體、科技 ETF 共計 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "日本新創 SolaNika 以雷射遠距供電，無人機連續飛行 12 小時",
+          "link": "https://technews.tw/2026/12/23/solanika-demonstrates-12-hour-laser-powered-drone-flight/",
+          "date": "2026-12-23 00:30",
+          "summary": "日本雷射無線供電新創 SolaNika 18 日宣布，成功以雷射對飛行中的無人機持續送電，讓單靠機載電池僅能飛 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "美國會通過晶片出口管制法案，經部：台廠將與客戶遵守法規",
+          "link": "https://finance.technews.tw/2026/12/22/us-chip-export-control-bill-taiwan-manufacturers-comply/",
+          "date": "2026-12-22 10:40",
+          "summary": "美國參眾兩院通過晶片出口管制法案，對此經濟部今天表示，台廠在全球高階 AI 晶片供應鏈，主要提供代工服務，是依 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "美國 MATCH 法案上膛，ASML 重申 2027 年 DUV 擴產 30%，2028 年產能布局不變",
+          "link": "https://finance.technews.tw/2026/12/22/asml-reaffirms-30-duv-capacity-expansion-by-2027/",
+          "date": "2026-12-22 09:45",
+          "summary": "ASML 於 12 月 22 日發布官方聲明，表示已注意到美國國會針對《MATCH 法案》（MATCH Act [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "牧德通過 AMD 相關設備認證，訂單滿載、交期延至八個月",
+          "link": "https://technews.tw/2026/12/22/maketech-amd-equipment-certification-orders-full-delivery-8-months/",
+          "date": "2026-12-22 09:32",
+          "summary": "檢測設備大廠牧德加速拓展半導體市場，目前已通過日月光集團內 AMD 相關產品的檢測設備認證。牧德執行長陳復生今 [&#8230;]",
           "comments": ""
         }
       ]
