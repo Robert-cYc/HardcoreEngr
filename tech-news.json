@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23 18:26",
+  "updated": "2026-12-24 02:40",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
+        {
+          "title": "We are entering the software singularity",
+          "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+          "date": "2026-12-22 00:22",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=50999769"
+        },
         {
           "title": "Shellvetica",
           "link": "https://eieio.games/shellvetica/",
@@ -13,32 +20,25 @@
           "comments": "https://news.ycombinator.com/item?id=51025885"
         },
         {
-          "title": "Beating optimized CUDA with ordinary Rust",
-          "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-          "date": "2026-12-23 16:29",
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+          "date": "2026-12-23 23:53",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51025260"
+          "comments": "https://news.ycombinator.com/item?id=51030873"
         },
         {
-          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "link": "https://github.com/erfanzar/inferrex",
-          "date": "2026-12-23 13:43",
+          "title": "I Stand with ASML",
+          "link": "https://lithowar.com/stand-with-asml/",
+          "date": "2026-12-23 23:10",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51022963"
+          "comments": "https://news.ycombinator.com/item?id=51030446"
         },
         {
-          "title": "Tell HN: Claude Is Stopping My Everything",
-          "link": "https://news.ycombinator.com/item?id=51019938",
-          "date": "2026-12-23 08:07",
+          "title": "A Sonnet for Another Machine",
+          "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "date": "2026-12-24 02:13",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51019938"
-        },
-        {
-          "title": "Inference Engineering for Decision Models",
-          "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-          "date": "2026-12-23 17:15",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51025904"
+          "comments": "https://news.ycombinator.com/item?id=51032133"
         },
         {
           "title": "Show HN: Tracking HN sentiment on AI labs and their models",
@@ -48,46 +48,46 @@
           "comments": "https://news.ycombinator.com/item?id=51026332"
         },
         {
-          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "date": "2026-12-23 13:19",
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "link": "https://devin.ai/blog/neon-vs-opus",
+          "date": "2026-12-23 23:51",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51022703"
+          "comments": "https://news.ycombinator.com/item?id=51030851"
         },
         {
-          "title": "OSS Scanner: Early results and updates",
-          "link": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-          "date": "2026-12-23 16:41",
+          "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+          "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+          "date": "2026-12-23 21:18",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51025439"
+          "comments": "https://news.ycombinator.com/item?id=51029028"
         },
         {
-          "title": "Undocumented Hacker News Features",
-          "link": "https://github.com/minimaxir/hacker-news-undocumented",
-          "date": "2026-12-23 13:18",
+          "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+          "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+          "date": "2026-12-23 20:02",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51022690"
+          "comments": "https://news.ycombinator.com/item?id=51028154"
         },
         {
-          "title": "The UK Web Archive: continuing our work behind the scenes",
-          "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-          "date": "2026-12-23 12:33",
+          "title": "Paged Out Issue #10 [pdf]",
+          "link": "https://pagedout.institute/download/PagedOut_010.pdf",
+          "date": "2026-12-23 20:57",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51022194"
+          "comments": "https://news.ycombinator.com/item?id=51028780"
         },
         {
-          "title": "Companies Race to Make Their Cochlear Implants Invisible",
-          "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-          "date": "2026-12-23 12:36",
+          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "link": "https://news.ycombinator.com/item?id=51027707",
+          "date": "2026-12-23 19:26",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51022222"
+          "comments": "https://news.ycombinator.com/item?id=51027707"
         },
         {
-          "title": "Moonshot Kimi 3.2 Flash",
-          "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-          "date": "2026-12-23 06:27",
+          "title": "Beating optimized CUDA with ordinary Rust",
+          "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+          "date": "2026-12-23 16:29",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51019176"
+          "comments": "https://news.ycombinator.com/item?id=51025260"
         }
       ]
     },
@@ -95,6 +95,12 @@
       "name": "CNN 科技",
       "site": "https://edition.cnn.com/business/tech",
       "items": [
+        {
+          "title": "US and China extend trade truce by another six months",
+          "link": "https://edition.cnn.com/2026/12/23/business/us-china-extend-trade-truce",
+          "date": "2026-12-23",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
         {
           "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
           "link": "https://edition.cnn.com/2026/12/23/business/anthropic-agents-rogue-safety-controls-intl",
@@ -104,12 +110,6 @@
         {
           "title": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
           "link": "https://edition.cnn.com/2026/12/23/investing/wall-street-2026",
-          "date": "2026-12-23",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "Greece gets ready for its ‘Emily in Paris’ moment",
-          "link": "https://edition.cnn.com/2026/12/23/business/emily-in-paris-tourism-europe-intl",
           "date": "2026-12-23",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
@@ -174,6 +174,36 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "別只用LINE！iPhone分享5千張照片不占iCloud空間 6步驟教學",
+          "link": "https://3c.ltn.com.tw/news/68779",
+          "date": "2026/12/24 10:00",
+          "summary": "耶誕節、跨年聚會少不了拍照留念，聚會結束後，想跟親友交換照片，除了透過LINE傳送，iPhone內建的「照片」App ..."
+        },
+        {
+          "title": "推出不到半年就退役！ChatGPT今下架2款舊模型 付費用戶受影響",
+          "link": "https://3c.ltn.com.tw/news/68781",
+          "date": "2026/12/24 09:40",
+          "summary": "習慣使用ChatGPT特定模型的用戶，今天打開模型選單，可能會發現少了熟悉的選項。OpenAI證實，自台灣時間今(2 ..."
+        },
+        {
+          "title": "果粉不買單？蘋果首款觸控MacBook Pro傳銷售遇冷 門檻近10萬元",
+          "link": "https://3c.ltn.com.tw/news/68778",
+          "date": "2026/12/24 09:00",
+          "summary": "蘋果今年打破多年堅持，首度為MacBook Pro加入觸控螢幕，還把iPhone招牌的「動態島」搬上筆電，沒想到上市 ..."
+        },
+        {
+          "title": "蘋果 iPhone 問世 20 週年備受矚目！傳新一代旗艦將迎來三大關鍵升級",
+          "link": "https://3c.ltn.com.tw/news/68780",
+          "date": "2026/12/24 08:30",
+          "summary": "2027年將迎來 iPhone 問世 20 週年，繼 2017 年的 iPhone X 之後，蘋果（Apple）預計 ..."
+        },
+        {
+          "title": "ChatGPT也藏耶誕彩蛋！一行指令點亮燈飾 一鍵召喚耶誕老人",
+          "link": "https://3c.ltn.com.tw/news/68772",
+          "date": "2026/12/24 08:00",
+          "summary": "今天(24日)就是平安夜，從LINE聊天室的耶誕限定特效，到Google首頁換上耶誕花圈，各大科技平台紛紛應景過節， ..."
+        },
+        {
           "title": "手機用3年還不想換！三星新掌門揭未來策略 老用戶擺第一",
           "link": "https://3c.ltn.com.tw/news/68762",
           "date": "2026/12/23 16:00",
@@ -214,36 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68766",
           "date": "2026/12/23 09:40",
           "summary": "上網追劇、下載免費軟體或搜尋資料時，不少人都曾遇過「我不是機器人」的驗證畫面，小心遇到駭客設下的陷阱，嘉義市政府警察 ..."
-        },
-        {
-          "title": "如何確認手機連線 5G SA？iPhone、Android 查詢方法一次看",
-          "link": "https://3c.ltn.com.tw/news/68755",
-          "date": "2026/12/23 09:30",
-          "summary": "手機螢幕右上角儘管顯示「5G」，連上的卻不一定是真正的 5G 獨立組網（5G SA）。隨著台灣電信三雄陸續推出 5G ..."
-        },
-        {
-          "title": "Google自家人吐實！AI搜尋讓網站點擊大減 官方竟急刪文",
-          "link": "https://3c.ltn.com.tw/news/68764",
-          "date": "2026/12/23 09:10",
-          "summary": "現在用Google搜尋，看到AI整理好的答案後，你還會點進原始網站嗎？隨著AI搜尋愈來愈普及，外界一直質疑AI正在搶 ..."
-        },
-        {
-          "title": "台灣網友票選2026拍照強機！vivo X300 Ultra奪演唱會、夜拍雙冠王",
-          "link": "https://3c.ltn.com.tw/news/68757",
-          "date": "2026/12/23 09:04",
-          "summary": "哪一款手機拍照最強？知名網站《SOGI手機王》公布2026年度網友票選結果，vivo旗下旗艦手機X300 Ultra ..."
-        },
-        {
-          "title": "蘋果也開始精打細算！iPhone 18 傳取消鏡頭底座設計來降低成本",
-          "link": "https://3c.ltn.com.tw/news/68765",
-          "date": "2026/12/23 08:30",
-          "summary": "預計將於 2027 年春季登場的蘋果（Apple）標準版 iPhone 18，近期在網路上流出多組模型機（Dummy ..."
-        },
-        {
-          "title": "Threads、IG、FB突跳「更新iPhone」 Meta證實光看網頁就恐遭駭",
-          "link": "https://3c.ltn.com.tw/news/68756",
-          "date": "2026/12/23 08:00",
-          "summary": "近日不少iPhone用戶反映，使用Facebook、Instagram及Threads時，突然跳出「安全警告：更新你 ..."
         }
       ]
     },
