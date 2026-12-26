@@ -1,10 +1,59 @@
 {
-  "updated": "2026-12-26 03:53",
+  "updated": "2026-12-26 17:08",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
+        {
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "date": "2026-12-26 16:19",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51062875"
+        },
+        {
+          "title": "Everyone is building something and no one is using anything",
+          "link": "https://news.ycombinator.com/item?id=51061881",
+          "date": "2026-12-26 15:10",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51061881"
+        },
+        {
+          "title": "Global Blackboard service outage due to security incident",
+          "link": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+          "date": "2026-12-26 16:09",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51062716"
+        },
+        {
+          "title": "We are investigating a security incident affecting the Gem platform",
+          "link": "https://status.gem.com",
+          "date": "2026-12-26 14:28",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51061402"
+        },
+        {
+          "title": "Simpler, Faster, Alternative to Nix",
+          "link": "https://namios.dev/#",
+          "date": "2026-12-26 13:08",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51060641"
+        },
+        {
+          "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+          "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+          "date": "2026-12-26 15:33",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51062162"
+        },
+        {
+          "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+          "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+          "date": "2026-12-26 10:26",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51059526"
+        },
         {
           "title": "Freenet 1.0",
           "link": "https://freenet.org/about/news/freenet-1-0/",
@@ -13,81 +62,32 @@
           "comments": "https://news.ycombinator.com/item?id=51052051"
         },
         {
-          "title": "Ask HN: What fiction books have you been reading in 2026?",
-          "link": "https://news.ycombinator.com/item?id=51053147",
-          "date": "2026-12-25 19:53",
+          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+          "link": "https://github.com/CyberTofue/Superintelligence-1",
+          "date": "2026-12-26 15:29",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51053147"
+          "comments": "https://news.ycombinator.com/item?id=51062125"
         },
         {
-          "title": "Evil Attractor States in LLMs",
-          "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-          "date": "2026-12-25 23:17",
+          "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+          "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+          "date": "2026-12-26 14:19",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51054983"
+          "comments": "https://news.ycombinator.com/item?id=51061295"
         },
         {
-          "title": "Inference Cooperative",
-          "link": "https://docs.inference.coop/",
-          "date": "2026-12-25 15:49",
+          "title": "End of an Era",
+          "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+          "date": "2026-12-25 21:29",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51050669"
+          "comments": "https://news.ycombinator.com/item?id=51054158"
         },
         {
-          "title": "Thin NbP wires outperform copper in computer chips",
-          "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-          "date": "2026-12-26 00:39",
+          "title": "Ask HN: Why are phone networks not compromised yet?",
+          "link": "https://news.ycombinator.com/item?id=51061126",
+          "date": "2026-12-26 14:04",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51055742"
-        },
-        {
-          "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-          "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-          "date": "2026-12-25 18:32",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51052363"
-        },
-        {
-          "title": "150 Years of the Telephone",
-          "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
-          "date": "2026-12-25 22:34",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51054657"
-        },
-        {
-          "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-          "link": "https://github.com/daedlock/hyperbox",
-          "date": "2026-12-25 20:26",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51053511"
-        },
-        {
-          "title": "I Built a Ruby Compiler",
-          "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-          "date": "2026-12-25 20:05",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51053272"
-        },
-        {
-          "title": "In-browser STM32 bare metal Arduino-like IDE",
-          "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-          "date": "2026-12-26 01:53",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51056331"
-        },
-        {
-          "title": "The Grug Brained Developer (2022)",
-          "link": "https://grugbrain.dev/",
-          "date": "2026-12-25 13:35",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51049398"
-        },
-        {
-          "title": "World's largest telescope dome perform its first half-turn",
-          "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-          "date": "2026-12-25 17:57",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51051998"
+          "comments": "https://news.ycombinator.com/item?id=51061126"
         }
       ]
     },
@@ -95,6 +95,12 @@
       "name": "CNN 科技",
       "site": "https://edition.cnn.com/business/tech",
       "items": [
+        {
+          "title": "Returning a gift? That could cost you",
+          "link": "https://edition.cnn.com/2026/12/26/economy/holiday-returns-gifts",
+          "date": "2026-12-26",
+          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
+        },
         {
           "title": "How Kalshi and Polymarket are losing the fight over whether they’re ‘trading’ or ‘gambling’",
           "link": "https://edition.cnn.com/2026/12/25/business/prediction-markets-gambling-trading-debate",
@@ -104,12 +110,6 @@
         {
           "title": "A wave of homeowners are about to see their mortgage payments jump. Here’s why",
           "link": "https://edition.cnn.com/2026/12/24/business/mortgage-rates-adjustable-risk",
-          "date": "2026-12-24",
-          "summary": "CNN Business Tech 全球科技與商業產業即時報導"
-        },
-        {
-          "title": "Nvidia’s unorthodox corporate structure supercharged and nearly broke it",
-          "link": "https://edition.cnn.com/2026/12/24/business/nvidia-unorthodox-corporate-structure",
           "date": "2026-12-24",
           "summary": "CNN Business Tech 全球科技與商業產業即時報導"
         },
@@ -174,6 +174,48 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "手機愈賣愈貴！摺疊機反而更好賣 通路揭台灣人換機新心態",
+          "link": "https://3c.ltn.com.tw/news/68822",
+          "date": "2026/12/26 18:00",
+          "summary": "手機愈賣愈貴，部分消費者換機時反而願意多花一點錢！連鎖通路業者傑昇通信觀察，今年手機市場掀起漲價潮，傳統直立式手機買 ..."
+        },
+        {
+          "title": "華碩ROG退場！玩家心中遊戲神機換人當 POCO逆襲奪冠",
+          "link": "https://3c.ltn.com.tw/news/68818",
+          "date": "2026/12/26 17:03",
+          "summary": "華碩今年初宣布淡出手機市場，讓不少忠實粉絲感到惋惜，尤其旗下ROG Phone系列一直是不少玩家心目中的「遊戲神機」 ..."
+        },
+        {
+          "title": "Android Auto看YouTube有門檻！車款、手機限制一次看 3步驟自查",
+          "link": "https://3c.ltn.com.tw/news/68812",
+          "date": "2026/12/26 16:00",
+          "summary": "Android車主期待已久的YouTube終於登上Android Auto，無論是等待電動車充電，還是停車等人，都能 ..."
+        },
+        {
+          "title": "外媒評選蘋果年度最佳3款新品！iPhone全數無緣 最差產品也出爐",
+          "link": "https://3c.ltn.com.tw/news/68811",
+          "date": "2026/12/26 15:00",
+          "summary": "今年拿下S級最高評價的3款產品，分別是觸控版MacBook Pro、平價筆電MacBook Neo，以及搭載A20 ..."
+        },
+        {
+          "title": "舊手機太爭氣！網友不換機5大原因出爐 新機太貴只排第2",
+          "link": "https://3c.ltn.com.tw/news/68808",
+          "date": "2026/12/26 14:03",
+          "summary": "手機一年比一年強，拍照更厲害、AI功能也愈來愈多，卻未必能讓消費者心甘情願掏錢換機。手機王最新公布2026年度調查， ..."
+        },
+        {
+          "title": "免換新電腦！Windows 11將迎SSD效能升級 伺服器實測快34%",
+          "link": "https://3c.ltn.com.tw/news/68814",
+          "date": "2026/12/26 13:02",
+          "summary": "想讓電腦跑得更快，未來不一定要花錢升級硬體，微軟計畫透過Windows 11系統更新，進一步提升NVMe固態硬碟(S ..."
+        },
+        {
+          "title": "搭飛機用自己的藍牙耳機更方便！Google推Android手機新功能",
+          "link": "https://3c.ltn.com.tw/news/68805",
+          "date": "2026/12/26 12:00",
+          "summary": "搭飛機看電影，愈來愈多人喜歡使用自己的藍牙耳機，但配對步驟多少有些麻煩。Google為Android手機推出「轉移配 ..."
+        },
+        {
           "title": "「真5G」有必要急著升級？NCC喊完全不用急 點名2類用戶更有感",
           "link": "https://3c.ltn.com.tw/news/68810",
           "date": "2026/12/26 10:00",
@@ -202,48 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68803",
           "date": "2026/12/26 08:00",
           "summary": "明年將迎來蘋果iPhone問世20週年，外界盛傳蘋果將推出外型大改的紀念機款，暫稱iPhone 20 Pro系列，最 ..."
-        },
-        {
-          "title": "真的不用行動電源了！安卓品牌傳拚量產15,000mAh電池手機",
-          "link": "https://3c.ltn.com.tw/news/68776",
-          "date": "2026/12/25 17:00",
-          "summary": "中國手機品牌的大電池軍備競賽愈演愈烈，容量破萬mAh已經不稀奇，OPPO昨（24日）在中國發表旗下電池容量最大的手機 ..."
-        },
-        {
-          "title": "買冰箱、冷氣要快！明年買虧3千元 2027家電補助一次看懂",
-          "link": "https://3c.ltn.com.tw/news/68800",
-          "date": "2026/12/25 15:07",
-          "summary": "家裡的老舊冷氣、冰箱準備換新，趁著年底前入手更划算！目前政府提供汰舊換新節能補助及貨物稅退稅兩項優惠，每台最高可省5 ..."
-        },
-        {
-          "title": "Gemini突冒怪聲！網驚聽外星語、嬰兒聲 Google認了出包",
-          "link": "https://3c.ltn.com.tw/news/68799",
-          "date": "2026/12/25 14:00",
-          "summary": "跟AI聊天也會聽到「怪聲」！近日多名網友在Reddit論壇反映，使用Google旗下AI助理Gemini語音功能時， ..."
-        },
-        {
-          "title": "GoPro愈來愈慘！全球一季僅出貨21.2萬台 市占只剩3%苦撐",
-          "link": "https://3c.ltn.com.tw/news/68798",
-          "date": "2026/12/25 13:05",
-          "summary": "全球手持智慧相機市場愈來愈熱，GoPro的處境卻愈來愈艱難。最新市調顯示，今年第3季全球手持智慧相機出貨量大增55% ..."
-        },
-        {
-          "title": "GPT-6.3 Astra挑戰破解《康熙來了》小本本！狂看24小時仍吃不到瓜",
-          "link": "https://3c.ltn.com.tw/news/68797",
-          "date": "2026/12/25 12:01",
-          "summary": "自從OpenAI推出GPT-6.3 Astra新模型，社群掀起一波AI「解密」風潮，從看手指動作猜手機密碼、還原被碎 ..."
-        },
-        {
-          "title": "iPhone報天氣竟沒拿許可！蘋果被日本氣象廳盯上 昨才過關",
-          "link": "https://3c.ltn.com.tw/news/68796",
-          "date": "2026/12/25 11:00",
-          "summary": "每天出門前，打開手機查看氣溫、降雨機率，是不少人的生活習慣，不過，蘋果iPhone內建的「天氣」App遭日本氣象廳指 ..."
-        },
-        {
-          "title": "訂Disney+免綁信用卡！三大電信開放帳單代收 優惠一次看",
-          "link": "https://3c.ltn.com.tw/news/68790",
-          "date": "2026/12/25 10:01",
-          "summary": "訂閱Disney+又多了一種付款方式，中華電信、台灣大哥大及遠傳電信同步宣布，Disney+新增電信帳單代收服務，用 ..."
         }
       ]
     },
@@ -251,27 +251,6 @@
       "name": "AI 人工智慧",
       "site": "https://technews.tw/category/ai/",
       "items": [
-        {
-          "title": "馬斯克揭 SpaceX 自研 C/C++ 架構！3.6 兆參數模型訓練從半年縮至 20 天",
-          "link": "https://technews.tw/2026/12/26/cc/",
-          "date": "2026-12-26 03:23",
-          "summary": "SpaceX 執行長馬斯克（Elon Musk）證實旗下 AI 團隊 xAI 的大型語言模型訓練，已啟動一款規 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "代理型 AI 讓攻擊更快更自動，企業資安須從「阻絕」轉向「韌性優先」",
-          "link": "https://finance.technews.tw/2026/12/26/agentic-ai-cybersecurity-threats/",
-          "date": "2026-12-26 02:30",
-          "summary": "隨著自主式 AI 快速普及，企業面臨的資安風險正急劇升高。多份最新分析指出，能夠自行規畫、適應環境、橫向移動並 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "Superheat 將發表 AI 伺服器熱水器 I2C：雙 RTX 4090 廢熱燒水，出租算力月賺最高 600 美元",
-          "link": "https://technews.tw/2026/12/26/superheat-ai-inference-water-heater-i2c/",
-          "date": "2026-12-26 01:30",
-          "summary": "美國新創公司 Superheat 計畫於 CES 2027 展示結合 AI 伺服器的熱水器原型機「Superh [&#8230;]",
-          "comments": ""
-        },
         {
           "title": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念",
           "link": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/",
@@ -334,6 +313,27 @@
           "date": "2026-12-25 04:00",
           "summary": "開發者 Mingaycat 近日發表了一款名為 USTM-1 的超小型聊天機器人，全名為「Ultra Smal [&#8230;]",
           "comments": ""
+        },
+        {
+          "title": "OpenAI 籌辦「AI 轉型學院」開高薪找校長，幫政府與企業上課",
+          "link": "https://technews.tw/2026/12/25/openai-global-head-of-ai-transformation-academy/",
+          "date": "2026-12-25 03:30",
+          "summary": "OpenAI 正在打造一所名為「AI 轉型學院」（AI Transformation Academy）的新機構 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "紐時：美超微是輝達最老盟友，如今疑成晶片走私中國後門",
+          "link": "https://technews.tw/2026/12/25/how-nvidias-oldest-ally-became-a-back-door-for-chinese-chip-smuggling/",
+          "date": "2026-12-25 03:20",
+          "summary": "美國《紐約時報》報導，AI 晶片巨擘輝達長期合作夥伴美超微電腦員工涉嫌利用職務之便，協助中國買家取得美國出口管 [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "瑞薩電子攜手東京新創 Atom，開發人型機器人專用晶片",
+          "link": "https://technews.tw/2026/12/25/renesas-and-robotics-startup-atom-agree-to-develop-humanoid-robot-chips/",
+          "date": "2026-12-25 02:50",
+          "summary": "日本半導體大廠瑞薩電子（Renesas Electronics）與東京新創公司 Atom 於 2026 年 1 [&#8230;]",
+          "comments": ""
         }
       ]
     },
@@ -341,20 +341,6 @@
       "name": "半導體",
       "site": "https://technews.tw/category/semiconductor/",
       "items": [
-        {
-          "title": "未點名台灣卻可能要買單？美國晶片新法過關，伺服器廠恐增合規成本",
-          "link": "https://technews.tw/2026/12/26/strictest-chip-export-controls-approved-what-they-mean-for-taiwanese-suppliers/",
-          "date": "2026-12-26 02:00",
-          "summary": "本月三度赴國會接受質詢的輝達（Nvidia）執行長黃仁勳，等來的是一部被議員稱為「史上最嚴」的晶片出口管制法案 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "美光為何願以每股至少 900 元認購環球晶可轉債？徐秀蘭解析 10 年長約布局",
-          "link": "https://finance.technews.tw/2026/12/26/micron-subscribes-to-500-million-in-globalwafers-convertible-bonds/",
-          "date": "2026-12-26 01:00",
-          "summary": "根據《財訊》雙週刊報導，半導體矽晶圓大廠環球晶圓於 12 月 21 日舉行股東臨時會，決議通過發行總額以 5 [&#8230;]",
-          "comments": ""
-        },
         {
           "title": "SpaceX 成 AI 基建關鍵推手，分析師看好 2027 年帶動 AI 概念股",
           "link": "https://technews.tw/2026/12/25/spacex-ai-infrastructure-driver-2027-stocks/",
@@ -423,6 +409,20 @@
           "link": "https://technews.tw/2026/12/25/samsung-electronics-sk-hynix-reportedly-extend-ltas-to-7-yrs/",
           "date": "2026-12-25 00:50",
           "summary": "綜合港媒引用韓國媒體報導，據業內消息人士指出，應主要科技客戶的要求，三星電子（Samsung Electron [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "美國擴大晶片出口管制，輝達中國業務添變數",
+          "link": "https://technews.tw/2026/12/25/us-chip-export-controls-nvidia-china-uncertainty/",
+          "date": "2026-12-25 00:40",
+          "summary": "多年來，輝達（Nvidia）執行長黃仁勳一直將中國視為不容失去的重要市場。如今問題是，他所領導的這家人工智慧（ [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "美晶片出口管制，分析：中國 DUV 製造技術仍遠落後",
+          "link": "https://technews.tw/2026/12/25/us-chip-export-controls-china-duv-manufacturing-lag/",
+          "date": "2026-12-25 00:20",
+          "summary": "美國國會通過晶片出口管制法案，外界關注對中國半導體產業的影響。半導體研究機構指出，中國主要的深紫外光曝光機（D [&#8230;]",
           "comments": ""
         }
       ]
@@ -522,6 +522,13 @@
       "site": "https://ccc.technews.tw/",
       "items": [
         {
+          "title": "〈薩爾達傳說〉真人電影首支預告震撼公開，大師之劍、呀哈哈、空島全數神還原",
+          "link": "https://ccc.technews.tw/2026/12/26/zelda-live-action-movie-first-trailer/",
+          "date": "2026-12-26 06:00",
+          "summary": "無論是在遼闊的海拉魯大地上策馬奔馳、攀越一座座高山、探索充滿謎團的神廟，或是聽著那再熟悉不過的經典旋律，相信對 [&#8230;]",
+          "comments": ""
+        },
+        {
           "title": "Sony 公開「AI 預測按鍵」手把新專利，按到底前就觸發指令有望破解雲端串流延遲痛點",
           "link": "https://ccc.technews.tw/2026/12/24/sony-ai-predictive-button-controller-patent/",
           "date": "2026-12-24 02:40",
@@ -596,13 +603,6 @@
           "link": "https://ccc.technews.tw/2026/12/14/arashi-japan-kanji-year-boy-band-farewells-typhoon/",
           "date": "2026-12-14 08:50",
           "summary": "日本漢字能力檢定協會今天在京都市清水寺發布年度漢字為「嵐」，代表日本知名偶像團體「嵐」為期 26 年多的團體活 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "Anthropic 執行長 Amodei 談決策習慣：面臨重大決定時會找愛馬對話、釐清思緒",
-          "link": "https://ccc.technews.tw/2026/12/14/anthropic-ceo-amodei-consults-horse-major-decisions/",
-          "date": "2026-12-14 05:20",
-          "summary": "Anthropic 執行長 Dario Amodei 近日透露，自己在面臨重大決策時，會與愛馬 Calypso [&#8230;]",
           "comments": ""
         }
       ]
