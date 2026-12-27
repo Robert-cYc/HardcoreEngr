@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 01:30",
+  "updated": "2026-12-27 03:32",
   "sources": [
     {
       "name": "Hacker News 熱門",
@@ -13,6 +13,13 @@
           "comments": "https://news.ycombinator.com/item?id=51062875"
         },
         {
+          "title": "Show HN: An ESP32 Car Gauge",
+          "link": "https://github.com/zhengnanli/round-gauge",
+          "date": "2026-12-27 02:35",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51069573"
+        },
+        {
           "title": "Is buffer overflow detection already clean in Qwen3-32B?",
           "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
           "date": "2026-12-26 21:18",
@@ -20,18 +27,18 @@
           "comments": "https://news.ycombinator.com/item?id=51066798"
         },
         {
-          "title": "UK Pirate Radio – Archive of British pirate radio stations",
-          "link": "https://ukpirateradio.co.uk/",
-          "date": "2026-12-26 20:44",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51066416"
-        },
-        {
           "title": "Tell HN: Everyone is building something and no one is using anything",
           "link": "https://news.ycombinator.com/item?id=51061881",
           "date": "2026-12-26 15:10",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=51061881"
+        },
+        {
+          "title": "UK Pirate Radio – Archive of British pirate radio stations",
+          "link": "https://ukpirateradio.co.uk/",
+          "date": "2026-12-26 20:44",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51066416"
         },
         {
           "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
@@ -48,25 +55,25 @@
           "comments": "https://news.ycombinator.com/item?id=51068052"
         },
         {
-          "title": "C/C++: Faster Than Light Compiler",
-          "link": "https://rysana.com/ftlc",
-          "date": "2026-12-26 20:23",
+          "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+          "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+          "date": "2026-12-26 20:01",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51066178"
+          "comments": "https://news.ycombinator.com/item?id=51065904"
         },
         {
-          "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-          "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-          "date": "2026-12-26 06:07",
+          "title": "How BART Works",
+          "link": "https://gaissmai.github.io/bart/",
+          "date": "2026-12-26 16:00",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51057952"
+          "comments": "https://news.ycombinator.com/item?id=51062572"
         },
         {
-          "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-          "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-          "date": "2026-12-26 17:35",
+          "title": "Ask HN: How Would AI Smell?",
+          "link": "https://news.ycombinator.com/item?id=51069669",
+          "date": "2026-12-27 02:48",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51063954"
+          "comments": "https://news.ycombinator.com/item?id=51069669"
         },
         {
           "title": "The bitter lesson of biology: Compute doesn’t always win",
@@ -76,18 +83,11 @@
           "comments": "https://news.ycombinator.com/item?id=51061657"
         },
         {
-          "title": "We Built the Saturn V",
-          "link": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
-          "date": "2026-12-24 02:53",
+          "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+          "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+          "date": "2026-12-26 06:07",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51032454"
-        },
-        {
-          "title": "Roughly Here: Finds where you are from network delay alone",
-          "link": "https://roughlyhere.com/",
-          "date": "2026-12-25 20:55",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51053815"
+          "comments": "https://news.ycombinator.com/item?id=51057952"
         }
       ]
     },
@@ -174,6 +174,18 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "隱藏版299元4G吃到飽瘋傳！限速10Mbps 網曝5年使用心得",
+          "link": "https://3c.ltn.com.tw/news/68801",
+          "date": "2026/12/27 11:01",
+          "summary": "三大電信相繼啟動「5G SA」升級服務，不過，仍有不少人認為4G就夠用，堅守4G陣營，近日多名網友在Threads分 ..."
+        },
+        {
+          "title": "LINE、Gmail用戶注意！跨年前後多項服務退場 重要期限一次看",
+          "link": "https://3c.ltn.com.tw/news/68816",
+          "date": "2026/12/27 10:02",
+          "summary": "迎接2027年，LINE和Gmail用戶有幾個重要期限得注意，從今年底到明年1月，LINE不僅有部分舊帳號面臨被刪除 ..."
+        },
+        {
           "title": "Windows電腦也能用AirDrop！教你用iPhone免裝App傳照片",
           "link": "https://3c.ltn.com.tw/news/68823",
           "date": "2026/12/27 09:11",
@@ -232,18 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68805",
           "date": "2026/12/26 12:00",
           "summary": "搭飛機看電影，愈來愈多人喜歡使用自己的藍牙耳機，但配對步驟多少有些麻煩。Google為Android手機推出「轉移配 ..."
-        },
-        {
-          "title": "「真5G」有必要急著升級？NCC喊完全不用急 點名2類用戶更有感",
-          "link": "https://3c.ltn.com.tw/news/68810",
-          "date": "2026/12/26 10:00",
-          "summary": "隨著電信三雄陸續啟動5G SA服務，業界俗稱「真5G」，已有不少用戶搶先換卡體驗，不過，也有網友直呼升級後「無感」。 ..."
-        },
-        {
-          "title": "Google AI黑五半價優惠遭強制退訂！台灣網友也中招 連Gmail都不能用",
-          "link": "https://3c.ltn.com.tw/news/68804",
-          "date": "2026/12/26 09:10",
-          "summary": "先前搶到Google AI黑五半價優惠的用戶，先別高興得太早，近日多國用戶反映，明明已付清一整年的訂閱費用，才使用約 ..."
         }
       ]
     },
@@ -251,6 +251,20 @@
       "name": "AI 人工智慧",
       "site": "https://technews.tw/category/ai/",
       "items": [
+        {
+          "title": "AI 加速挖漏洞，iOS 還比 Android 安全嗎？",
+          "link": "https://infosecu.technews.tw/2026/12/27/ai-security-vulnerability-ios-android/",
+          "date": "2026-12-27 01:45",
+          "summary": "過去談及智慧手機的安全性，Android 與 iOS 經常因系統架構及生態系差異而被拿來比較，Android [&#8230;]",
+          "comments": ""
+        },
+        {
+          "title": "AI 寫作助手悄悄改變措辭，也牽動使用者心中的社交距離",
+          "link": "https://technews.tw/2026/12/27/ai-could-be-influencing-our-relationships-one-email-at-a-time/",
+          "date": "2026-12-27 01:30",
+          "summary": "加拿大滑鐵盧大學（University of Waterloo）的一項研究顯示，AI 寫作助手影響的可能不只是 [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "SK 海力士提前量產 HBM4E，韓系記憶體雙雄競爭升溫",
           "link": "https://finance.technews.tw/2026/12/27/skhynix-hbm4e/",
@@ -319,20 +333,6 @@
           "link": "https://technews.tw/2026/12/25/ai-reveals-a-hidden-weakness-in-the-deadliest-form-of-brain-cancer/",
           "date": "2026-12-25 07:30",
           "summary": "多形性膠質母細胞瘤是成人最常見、也最致命的惡性腦瘤，至今仍難以根治。歐洲分子生物學實驗室（EMBL）、德國癌症 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "遠勝人類智慧數千兆倍！馬斯克將在太空軌道打造太陽驅動 AI",
-          "link": "https://technews.tw/2026/12/25/musk-solar-powered-ai-space-orbit/",
-          "date": "2026-12-25 07:00",
-          "summary": "特斯拉與 SpaceX 執行長馬斯克（Elon Musk）在 12 月 1 日播出的《God Coded》Po [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "「我在思考生命意義」AI 代理人主動寫信向哲學家提問，是真情流露還是精準演技？",
-          "link": "https://technews.tw/2026/12/25/ai-agents-discuss-inner-life/",
-          "date": "2026-12-25 06:30",
-          "summary": "多個 AI 代理人（AI agents）近日出現令人不安的新現象：它們不只會被動回應指令，還開始主動向研究者與 [&#8230;]",
           "comments": ""
         }
       ]
@@ -522,6 +522,13 @@
       "site": "https://ccc.technews.tw/",
       "items": [
         {
+          "title": "AI 硬體尚未亮相，OpenAI 已著手布局實體零售",
+          "link": "https://ccc.technews.tw/2026/12/27/openai-retail-store/",
+          "date": "2026-12-27 02:51",
+          "summary": "OpenAI 與蘋果前設計長 Jony Ive 合作開發的首款 AI 硬體裝置，雖然已確定延至 2027 年亮 [&#8230;]",
+          "comments": ""
+        },
+        {
           "title": "〈薩爾達傳說〉真人電影首支預告震撼公開，大師之劍、呀哈哈、空島全數神還原",
           "link": "https://ccc.technews.tw/2026/12/26/zelda-live-action-movie-first-trailer/",
           "date": "2026-12-26 06:00",
@@ -596,13 +603,6 @@
           "link": "https://ccc.technews.tw/2026/12/14/ai-doomsday-anxiety-merriam-webster-2026-word-agency/",
           "date": "2026-12-14 09:00",
           "summary": "人工智慧（AI）末日預言層出不窮，甚至促使部分民眾開始囤積食物、飲用水和發電機，美國辭典出版商韋氏公司今天評選 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "「嵐」成日本年度漢字，反映男團告別、颱風侵襲",
-          "link": "https://ccc.technews.tw/2026/12/14/arashi-japan-kanji-year-boy-band-farewells-typhoon/",
-          "date": "2026-12-14 08:50",
-          "summary": "日本漢字能力檢定協會今天在京都市清水寺發布年度漢字為「嵐」，代表日本知名偶像團體「嵐」為期 26 年多的團體活 [&#8230;]",
           "comments": ""
         }
       ]
