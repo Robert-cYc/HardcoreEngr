@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 02:10",
+  "updated": "2026-12-28 03:57",
   "sources": [
     {
       "name": "Hacker News 熱門",
@@ -13,13 +13,6 @@
           "comments": "https://news.ycombinator.com/item?id=51080048"
         },
         {
-          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-          "link": "https://status.ansible.community",
-          "date": "2026-12-28 00:46",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51079983"
-        },
-        {
           "title": "Pulling up the ladder, locking down the future",
           "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
           "date": "2026-12-27 15:02",
@@ -27,11 +20,32 @@
           "comments": "https://news.ycombinator.com/item?id=51074546"
         },
         {
+          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+          "link": "https://status.ansible.community",
+          "date": "2026-12-28 00:46",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51079983"
+        },
+        {
           "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
           "link": "http://chunkofcoal.com/posts/gpu-json/",
           "date": "2026-12-27 16:51",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=51075712"
+        },
+        {
+          "title": "AI in 2050: Three obsessions and a utopia",
+          "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+          "date": "2026-12-28 00:19",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51079804"
+        },
+        {
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "date": "2026-12-28 02:32",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51080837"
         },
         {
           "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
@@ -48,6 +62,20 @@
           "comments": "https://news.ycombinator.com/item?id=51072633"
         },
         {
+          "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
+          "link": "https://spectrum.ieee.org/wireless-network-over-air-computation",
+          "date": "2026-12-26 14:08",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51061178"
+        },
+        {
+          "title": "Why people don't use RSS readers",
+          "link": "https://dynomight.net/feed-readers/",
+          "date": "2026-12-28 01:08",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51080118"
+        },
+        {
           "title": "Everything I know about arithmetic tensor geometry",
           "link": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
           "date": "2026-12-25 02:05",
@@ -55,39 +83,11 @@
           "comments": "https://news.ycombinator.com/item?id=51045308"
         },
         {
-          "title": "AI in 2050: Three obsessions and a utopia",
-          "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-          "date": "2026-12-28 00:19",
+          "title": "Writing Leads to Thinking (and Not the Other Way Around)",
+          "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+          "date": "2026-12-28 02:59",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51079804"
-        },
-        {
-          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-          "date": "2026-12-27 13:29",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51073598"
-        },
-        {
-          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-          "link": "https://tinyapps.org/",
-          "date": "2026-12-27 13:45",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51073734"
-        },
-        {
-          "title": "Open Source Is Broken",
-          "link": "https://kerrick.blog/articles/2026/open-source-is-broken/",
-          "date": "2026-12-28 00:25",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51079836"
-        },
-        {
-          "title": "Model_Citizens: 40th Chaos Communication Congress",
-          "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
-          "date": "2026-12-27 15:05",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51074580"
+          "comments": "https://news.ycombinator.com/item?id=51081074"
         }
       ]
     },
@@ -522,6 +522,13 @@
       "site": "https://ccc.technews.tw/",
       "items": [
         {
+          "title": "Sony PS5 為何一直更新？六週四次韌體更新，主因是防堵越獄",
+          "link": "https://ccc.technews.tw/2026/12/28/the-reason-why-your-playstation-5-has-so-many-firmware-updates/",
+          "date": "2026-12-28 02:25",
+          "summary": "對許多 PS5 玩家來說，開機時跳出韌體更新提示已是常態。不少人好奇，為何索尼（Sony）需要推出這麼多次系統 [&#8230;]",
+          "comments": ""
+        },
+        {
           "title": "AI 硬體尚未亮相，OpenAI 已著手布局實體零售",
           "link": "https://ccc.technews.tw/2026/12/27/openai-retail-store/",
           "date": "2026-12-27 02:51",
@@ -596,13 +603,6 @@
           "link": "https://ccc.technews.tw/2026/12/16/ai-agents-crack-hdcp-protected-hdmi-video/",
           "date": "2026-12-15 23:30",
           "summary": "在 HDCP 高畫質數位內容防盜拷保護機制之下，從播放裝置傳送至顯示器的影片會受到加密保護，想要傳送並播放影片 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "AI 末日預言引焦慮，韋氏辭典 2026 年度代表字：能動性",
-          "link": "https://ccc.technews.tw/2026/12/14/ai-doomsday-anxiety-merriam-webster-2026-word-agency/",
-          "date": "2026-12-14 09:00",
-          "summary": "人工智慧（AI）末日預言層出不窮，甚至促使部分民眾開始囤積食物、飲用水和發電機，美國辭典出版商韋氏公司今天評選 [&#8230;]",
           "comments": ""
         }
       ]
