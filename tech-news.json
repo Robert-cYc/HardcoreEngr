@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-29 04:13",
+  "updated": "2026-12-29 05:20",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
-          "title": "Claymation with Three.js",
-          "link": "https://github.com/fournarin/claymation",
-          "date": "2026-12-28 16:52",
+          "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+          "link": "https://emeraldbook.org/news/dec-2526-2/",
+          "date": "2026-12-29 04:13",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51090336"
+          "comments": "https://news.ycombinator.com/item?id=51098769"
+        },
+        {
+          "title": "Removing a fraud prevention test from Claude",
+          "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "date": "2026-12-29 01:18",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51097445"
         },
         {
           "title": "Humane",
@@ -20,11 +27,32 @@
           "comments": "https://news.ycombinator.com/item?id=51097400"
         },
         {
+          "title": "A rare look inside the shuttered San Francisco Centre mall",
+          "link": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+          "date": "2026-12-29 03:28",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51098444"
+        },
+        {
+          "title": "Claymation with Three.js",
+          "link": "https://github.com/fournarin/claymation",
+          "date": "2026-12-28 16:52",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51090336"
+        },
+        {
           "title": "What will enter the public domain in 2027?",
           "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
           "date": "2026-12-28 19:39",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=51092981"
+        },
+        {
+          "title": "The Mind of a DeepSeek Engineer",
+          "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "date": "2026-12-28 19:51",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51093131"
         },
         {
           "title": "Major breach of Ansible's official registry",
@@ -41,6 +69,13 @@
           "comments": "https://news.ycombinator.com/item?id=51095312"
         },
         {
+          "title": "NetBSD: The operating system that refuses to retire",
+          "link": "https://yespress.io/netbsd",
+          "date": "2026-12-27 08:02",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51071582"
+        },
+        {
           "title": "Time to DeClaude",
           "link": "https://de-claude.net/",
           "date": "2026-12-28 20:36",
@@ -48,46 +83,11 @@
           "comments": "https://news.ycombinator.com/item?id=51093837"
         },
         {
-          "title": "The Mind of a DeepSeek Engineer",
-          "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-          "date": "2026-12-28 19:51",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51093131"
-        },
-        {
-          "title": "OpenRouter for Uncensored Models",
-          "link": "https://openuncensored.com",
-          "date": "2026-12-29 01:30",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51097527"
-        },
-        {
           "title": "Check if Claude Desktop's hidden device check ran on your computer",
           "link": "https://github.com/LayoutXML/Umber-Finch-check",
           "date": "2026-12-28 20:36",
           "summary": "Hacker News 全球技術社群熱門熱議",
           "comments": "https://news.ycombinator.com/item?id=51093851"
-        },
-        {
-          "title": "A rare look inside the shuttered San Francisco Centre mall",
-          "link": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
-          "date": "2026-12-29 03:28",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51098444"
-        },
-        {
-          "title": "Linux man-pages are no longer maintained due to lack of funding",
-          "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-          "date": "2026-12-28 20:16",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51093501"
-        },
-        {
-          "title": "DOS64SMP – x86-64 DOS Extender",
-          "link": "https://github.com/TheWhiteAmbit/dos64smp",
-          "date": "2026-12-27 21:19",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51078317"
         }
       ]
     },
