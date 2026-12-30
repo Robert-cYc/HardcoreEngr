@@ -1,12 +1,40 @@
 {
-  "updated": "2026-12-29 19:25",
+  "updated": "2026-12-30 02:42",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
         {
-          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+          "date": "2026-12-29 20:01",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51109070"
+        },
+        {
+          "title": "ChatGPT is not your friend",
+          "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+          "date": "2026-12-30 01:09",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51112813"
+        },
+        {
+          "title": "Happy 17th Birthday to Krebsonsecurity.com",
+          "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+          "date": "2026-12-29 23:33",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51111927"
+        },
+        {
+          "title": "Ask HN: Best short but information dense books?",
+          "link": "https://news.ycombinator.com/item?id=51109767",
+          "date": "2026-12-29 20:50",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51109767"
+        },
+        {
+          "title": "Unauthorized exfiltration from a testing environment",
           "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
           "date": "2026-12-29 14:16",
           "summary": "Hacker News 全球技術社群熱門熱議",
@@ -20,74 +48,46 @@
           "comments": "https://news.ycombinator.com/item?id=51106419"
         },
         {
-          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-          "link": "https://github.com/simeronAI/marlin",
-          "date": "2026-12-29 15:45",
+          "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+          "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+          "date": "2026-12-29 17:06",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51105330"
+          "comments": "https://news.ycombinator.com/item?id=51106581"
         },
         {
-          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-          "date": "2026-12-29 11:37",
+          "title": "Why is everyone making the same game?",
+          "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+          "date": "2026-12-29 22:09",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51102198"
+          "comments": "https://news.ycombinator.com/item?id=51110905"
         },
         {
-          "title": "Building language models from scratch [video]",
-          "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-          "date": "2026-12-29 16:30",
+          "title": "The next wave of software innovation will come from removing layers",
+          "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+          "date": "2026-12-29 15:33",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51106023"
+          "comments": "https://news.ycombinator.com/item?id=51105149"
         },
         {
-          "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-          "link": "https://github.com/kpdyer/dualcoll",
-          "date": "2026-12-29 17:38",
+          "title": "A £6 radar motion sensor that detects people through a closed door",
+          "link": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+          "date": "2026-12-29 03:36",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51107070"
+          "comments": "https://news.ycombinator.com/item?id=51098506"
         },
         {
-          "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-          "link": "https://kantiai.com/",
-          "date": "2026-12-29 14:34",
+          "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+          "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+          "date": "2026-12-29 20:17",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51104266"
+          "comments": "https://news.ycombinator.com/item?id=51109304"
         },
         {
-          "title": "SBCL 2.7.0 Released",
-          "link": "https://sbcl.org/news.html#2.7.0",
+          "title": "We have forgotten that privacy is a means, not a goal [video]",
+          "link": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
           "date": "2026-12-29 19:14",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51108402"
-        },
-        {
-          "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-          "link": "https://github.com/constantterm/gln",
-          "date": "2026-12-29 11:58",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51102377"
-        },
-        {
-          "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-          "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-          "date": "2026-12-29 14:26",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51104148"
-        },
-        {
-          "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-          "link": "https://osano.ai/words/anthropic-is-evil",
-          "date": "2026-12-29 18:35",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51107845"
-        },
-        {
-          "title": "Times the US military tried to shoot down the planet Venus",
-          "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-          "date": "2026-12-29 10:54",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51101836"
+          "comments": "https://news.ycombinator.com/item?id=51108394"
         }
       ]
     },
@@ -174,16 +174,40 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
-          "title": "不再只是單鏡頭！iPhone Air 2傳將有感升級 平價iPhone 18e也有驚喜",
-          "link": "https://3c.ltn.com.tw/news/68852",
-          "date": "2026/12/30 01:30",
-          "summary": "蘋果（Apple）預計在 2027 年推出多達八款新機，其中平價入門款 iPhone 18e 與主打輕薄設計的 iP ..."
+          "title": "LINE MUSIC遭非法登入！逾1.5萬人個資遭偷看 沒用也中招",
+          "link": "https://3c.ltn.com.tw/news/68859",
+          "date": "2026/12/30 10:05",
+          "summary": "日本LINE Yahoo發布資安公告，證實LINE MUSIC網頁版遭非法登入，導致部分用戶個資遭到查看，日本及海外 ..."
+        },
+        {
+          "title": "Google遭駭！2款Gemini 4程式碼被偷 官方回應用戶個資是否外洩",
+          "link": "https://3c.ltn.com.tw/news/68853",
+          "date": "2026/12/30 09:20",
+          "summary": "Google驚傳遭駭！Google於美國時間29日證實，耶誕節期間遭到駭客入侵，旗下兩款Gemini 4 AI模型的 ..."
         },
         {
           "title": "Google搜尋店家多了LINE按鈕！台灣也能用 訂位詢價免打電話",
           "link": "https://3c.ltn.com.tw/news/68850",
-          "date": "2026/12/30 01:03",
+          "date": "2026/12/30 09:10",
           "summary": "想預約餐廳、詢問商品價格，卻不想打電話，不少人習慣透過LINE聯絡店家，現在Google搜尋悄悄多了一項實用功能，消 ..."
+        },
+        {
+          "title": "不再只是單鏡頭！iPhone Air 2傳將有感升級 平價iPhone 18e也有驚喜",
+          "link": "https://3c.ltn.com.tw/news/68852",
+          "date": "2026/12/30 08:30",
+          "summary": "蘋果（Apple）預計在 2027 年推出多達八款新機，其中平價入門款 iPhone 18e 與主打輕薄設計的 iP ..."
+        },
+        {
+          "title": "iPhone容量莫名消失！兇手可能是AirPods Pro 3 1招自查",
+          "link": "https://3c.ltn.com.tw/news/68844",
+          "date": "2026/12/30 08:00",
+          "summary": "iPhone的儲存空間莫名愈來愈少，問題可能出在你的AirPods。近期有部分AirPods Pro 3用戶反映，耳 ..."
+        },
+        {
+          "title": "台灣大MyVideo TV搶攻電視直播版圖 網羅愛爾達與緯來體育PLUS 新申辦方案最低月付130元起",
+          "link": "https://3c.ltn.com.tw/news/68848",
+          "date": "2026/12/30 05:36",
+          "summary": "台灣大哥大（簡稱台灣大）積極布局影音串流電視（OTT TV）市場，旗下影音平台MyVideo昨（29）日宣布，MyV ..."
         },
         {
           "title": "三星摺疊手機S Pen消失2代有望回歸！自家App洩明年新機線索",
@@ -210,12 +234,6 @@
           "summary": "台灣大哥大持續擴大 OTT TV 市場布局，旗下影音平台 MyVideo 宣布，MyVideo TV 自 12 月 ..."
         },
         {
-          "title": "iPhone換原廠電池最低1,990元！21款適用 不限電信用戶都能搶",
-          "link": "https://3c.ltn.com.tw/news/68842",
-          "date": "2026/12/29 12:00",
-          "summary": "手上的iPhone愈來愈不耐用，卻還不想換新機，不妨趁著農曆年前幫手機換顆新電池。台灣大哥大即日起推出iPhone原 ..."
-        },
-        {
           "title": "搶電競族群市場！宏碁 34 吋曲面螢幕打旗艦規格 年底降價 5000 元開賣",
           "link": "https://3c.ltn.com.tw/news/68841",
           "date": "2026/12/29 10:55",
@@ -226,24 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68839",
           "date": "2026/12/29 10:01",
           "summary": "三星手機相機技術再升級，三星發表全新2億畫素感光元件ISOCELL HPU，尺寸逼近1吋級，感光度較前款HPC提升3 ..."
-        },
-        {
-          "title": "iPhone 20 規格疑提前曝光 Pro Max 傳上看 7 吋螢幕與大電池",
-          "link": "https://3c.ltn.com.tw/news/68840",
-          "date": "2026/12/29 09:20",
-          "summary": "蘋果下一代 iPhone 20 旗艦機規格預計更強大，根據爆料「Fixed Focus Digital」發出的資訊， ..."
-        },
-        {
-          "title": "LINE瘋傳「稅務審查」壓縮檔！網曝帳號失控狂傳好友 誤點這樣自救",
-          "link": "https://3c.ltn.com.tw/news/68838",
-          "date": "2026/12/29 09:13",
-          "summary": "小心LINE又有新陷阱，近日LINE瘋傳一款以「2027年最新稅務審查通告」為名的ZIP壓縮檔，多名網友在Threa ..."
-        },
-        {
-          "title": "LINE付費用戶也難保準時！官方預告：跨年預約訊息恐延遲",
-          "link": "https://3c.ltn.com.tw/news/68834",
-          "date": "2026/12/29 08:30",
-          "summary": "迎接2027年，LINE今年推出的「預約訊息」功能，讓用戶不用熬夜守著手機，也能在第一時間向親友送上新年祝福。不過， ..."
         }
       ]
     },
@@ -522,6 +522,13 @@
       "site": "https://ccc.technews.tw/",
       "items": [
         {
+          "title": "iPhone 儲存空間莫名消失？元兇可能是 AirPods Pro 3",
+          "link": "https://ccc.technews.tw/2026/12/30/airpods-pro-3-iphone-storage/",
+          "date": "2026-12-30 02:36",
+          "summary": "近期有多名蘋果用戶反映，AirPods Pro 3 疑似因韌體更新機制出現異常，導致 iPhone 不斷下載及 [&#8230;]",
+          "comments": ""
+        },
+        {
           "title": "Sony 更新 PlayStation 全球隱私政策：納玩家數據訓練 AI 模型，退出機制與用途成謎",
           "link": "https://ccc.technews.tw/2026/12/29/sony-privacy-policy-update-controversy/",
           "date": "2026-12-29 02:40",
@@ -596,13 +603,6 @@
           "link": "https://ccc.technews.tw/2026/12/18/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
           "date": "2026-12-18 02:30",
           "summary": "The Information 報導，OpenAI 首款硬體產品上市時程從 2027 年 2 月延到最快 3 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "PS5 銷量破億台，Sony 執行長暗示 PS6 還有得等",
-          "link": "https://ccc.technews.tw/2026/12/18/when-will-ps6-be-released/",
-          "date": "2026-12-18 01:26",
-          "summary": "Sony 旗下遊戲主機 PlayStation 5（PS5）已推出超過六年的時間，外界已經開始關注下一代遊戲主 [&#8230;]",
           "comments": ""
         }
       ]
