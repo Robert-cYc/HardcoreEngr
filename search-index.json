@@ -1,5 +1,22 @@
 [
   {
+    "url": "python-vs-rust-guide.html",
+    "title": "Python vs Rust 終極硬核對決：記憶體模型、併發效能、型別系統、生態系與 PyO3 混合架構全解析",
+    "excerpt": "全維度硬核對比 Python 與 Rust 兩大當代核心程式語言：從 CPython 直譯器與 LLVM AOT 編譯底層、引用計數 GC vs 所有權借用檢查器（Borrow Checker）、GIL 與 Free-Threaded 演進 vs 無畏併發（Send/Sync）、動態鴨子型別 vs 代數資料型別（Option/Result），到最強混合架構 PyO3 + Maturin（uv、Ruff、Polars、Pydantic v2 核心秘密）。內建雙互動選型決策矩陣與效能記憶體模擬器。",
+    "tags": [
+      "Python",
+      "Rust",
+      "Borrow Checker",
+      "GIL / Free-Threaded",
+      "PyO3 & Maturin",
+      "零成本抽象",
+      "系統程式設計",
+      "語言選型"
+    ],
+    "description": "全維度硬核對比 Python 與 Rust 兩大當代核心程式語言：從 CPython 直譯器與 LLVM AOT 編譯底層、引用計數 GC vs 所有權借用檢查器（Borrow Checker）、GIL 與 Free-Threaded 演進 vs 無畏併發（Send/Sync）、動態鴨子型別 vs 代數資料型別（Option/Result），到最強混合架構 PyO3 + Maturin（uv、Ruff、Polars、Pydantic v2 核心秘密）。內建雙互動選型決策矩陣與效能記憶體模擬器。",
+    "image": "./images/python-vs-rust-guide.jpg"
+  },
+  {
     "url": "chatgpt-skydive-guide.html",
     "title": "ChatGPT Skydive 完全深度解析：OpenAI 即時桌面操控架構、GPT-6.1 Terra 全雙工串流、視覺疊加標註、方案額度與安全邊界全指南",
     "excerpt": "全方位深度解析 OpenAI 推出的即時電腦操控功能 ChatGPT Skydive（2026 年 12 月首發於 macOS 桌面端）。詳解 GPT-6.1 Terra 如何以即時視訊串流與原生語音 Token 取代傳統截圖輪詢迴圈，實現 17x–26x 反應提速與每分鐘 300 次點擊；深入拆解隨時插話轉向、Visual Overlay 視覺標註、跨 App 實戰案例、Pro/Business 每週額度規則、安全防線與競品對比。內建互動額度試算器與串流模擬器。",
