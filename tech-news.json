@@ -1,10 +1,17 @@
 {
-  "updated": "2027-01-01 19:14",
+  "updated": "2027-01-02 02:42",
   "sources": [
     {
       "name": "Hacker News 熱門",
       "site": "https://news.ycombinator.com/",
       "items": [
+        {
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "link": "https://news.ycombinator.com/item?id=51147014",
+          "date": "2027-01-01 14:12",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51147014"
+        },
         {
           "title": "TRELLIS.3",
           "link": "https://microsoft.github.io/TRELLIS.3/",
@@ -13,18 +20,53 @@
           "comments": "https://news.ycombinator.com/item?id=51148915"
         },
         {
-          "title": "OoOpsie: A new project from Matt Godbolt",
-          "link": "https://ooopsie.dev/#program=sum-array",
-          "date": "2027-01-01 18:32",
+          "title": "OpenAudible has been discontinued",
+          "link": "https://openaudible.org/",
+          "date": "2027-01-02 00:52",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51150192"
+          "comments": "https://news.ycombinator.com/item?id=51154626"
         },
         {
-          "title": "localhost has automatic subdomains",
-          "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-          "date": "2027-01-01 12:46",
+          "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+          "link": "https://ooopsie.dev/",
+          "date": "2027-01-01 13:29",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51146184"
+          "comments": "https://news.ycombinator.com/item?id=51146566"
+        },
+        {
+          "title": "Vim flaw allows Linux, macOS command execution when opening files",
+          "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+          "date": "2026-12-28 19:09",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51092557"
+        },
+        {
+          "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+          "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+          "date": "2027-01-01 20:14",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51151577"
+        },
+        {
+          "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+          "link": "https://www.petervijeh.com/projects/iran-strike",
+          "date": "2027-01-02 01:59",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51155182"
+        },
+        {
+          "title": "Detecting speech without AI in just 18 KiB of C",
+          "link": "https://arxiv.org/abs/2612.49265",
+          "date": "2027-01-01 20:54",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51152038"
+        },
+        {
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+          "date": "2027-01-02 01:14",
+          "summary": "Hacker News 全球技術社群熱門熱議",
+          "comments": "https://news.ycombinator.com/item?id=51154827"
         },
         {
           "title": "What if the bottleneck is software demand, not supply?",
@@ -34,60 +76,18 @@
           "comments": "https://news.ycombinator.com/item?id=51147917"
         },
         {
-          "title": "Newer Claude seems more willing to implement user tracking",
-          "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-          "date": "2027-01-01 16:38",
+          "title": "localhost has automatic subdomains",
+          "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+          "date": "2027-01-01 12:46",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51148557"
+          "comments": "https://news.ycombinator.com/item?id=51146184"
         },
         {
-          "title": "Chongqing on Cyberpunk 35mm",
-          "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-          "date": "2027-01-01 16:32",
+          "title": "Is there anything left in the dream of cold fusion?",
+          "link": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+          "date": "2027-01-01 22:25",
           "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51148479"
-        },
-        {
-          "title": "The Bell: A Muon Detecting Christmas Ornament",
-          "link": "https://github.com/idlehandsdev/the-bell",
-          "date": "2026-12-29 23:25",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51111830"
-        },
-        {
-          "title": "Travis CI shutting down by July 2027",
-          "link": "https://news.ycombinator.com/item?id=51150413",
-          "date": "2027-01-01 18:48",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51150413"
-        },
-        {
-          "title": "Public Domain Day 2027 in Literature",
-          "link": "https://standardebooks.org/blog/public-domain-day-2027",
-          "date": "2027-01-01 15:09",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51147592"
-        },
-        {
-          "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
-          "link": "https://www.workatastartup.com/jobs/130666",
-          "date": "2027-01-01 17:00",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51148842"
-        },
-        {
-          "title": "Ask HN: What career will you switch to when AI replaces developers?",
-          "link": "https://news.ycombinator.com/item?id=51146328",
-          "date": "2027-01-01 13:04",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51146328"
-        },
-        {
-          "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-          "link": "https://thelastshelf.org/",
-          "date": "2026-12-31 19:19",
-          "summary": "Hacker News 全球技術社群熱門熱議",
-          "comments": "https://news.ycombinator.com/item?id=51137492"
+          "comments": "https://news.ycombinator.com/item?id=51153027"
         }
       ]
     },
@@ -174,6 +174,36 @@
       "site": "https://3c.ltn.com.tw/",
       "items": [
         {
+          "title": "LINE只加好友沒聊天！這2種官方帳號也能看到你3項個資",
+          "link": "https://3c.ltn.com.tw/news/68890",
+          "date": "2027/01/02 10:01",
+          "summary": "為了領優惠券、消費集點或預約服務，不少人都會隨手加入店家的LINE官方帳號，加完好友後卻從沒主動傳過任何訊息。不過， ..."
+        },
+        {
+          "title": "再便宜也要小心！外媒點名5類家電別買二手 掃地機器人也上榜",
+          "link": "https://3c.ltn.com.tw/news/68881",
+          "date": "2027/01/02 10:00",
+          "summary": "想省錢添購家電，不少人會到網拍挖寶、撿便宜，不過，有些產品即使外觀看起來跟新的一樣，背後卻可能藏著不少問題。外媒BG ..."
+        },
+        {
+          "title": "watchOS 27 錶面體驗升級！全新 Siri Modular 登場 多款新色同步亮相",
+          "link": "https://3c.ltn.com.tw/news/68886",
+          "date": "2027/01/02 08:40",
+          "summary": "蘋果（Apple）推出 watchOS 27 為 Apple Watch 帶來多項系統更新，其中在錶面設計方面推出了 ..."
+        },
+        {
+          "title": "Google Pixel 11系列突漲價！台灣最高貴1.1萬元 僅1版本凍漲",
+          "link": "https://3c.ltn.com.tw/news/68884",
+          "date": "2027/01/02 08:01",
+          "summary": "才剛迎來2027年，Google就拋出漲價震撼彈！去年8月才上市的Pixel 11系列，開賣短短4個多月，便在全球多 ..."
+        },
+        {
+          "title": "惠而浦全新家電機能美型雙滿足 洗衣機增設膠囊專屬盒助溶 除濕機大水箱省去頻繁倒水",
+          "link": "https://3c.ltn.com.tw/news/68880",
+          "date": "2027/01/02 05:36",
+          "summary": "瞄準農曆年前家電換機潮，美國品牌惠而浦（Whirlpool）推出洗衣機、除濕機兩大系列新品，前者增設洗衣膠囊專屬放置 ..."
+        },
+        {
           "title": "蘋果再淘汰一款MacBook Pro！台灣官網確認停修 僅剩1例外",
           "link": "https://3c.ltn.com.tw/news/68879",
           "date": "2027/01/01 12:07",
@@ -214,36 +244,6 @@
           "link": "https://3c.ltn.com.tw/news/68871",
           "date": "2026/12/31 12:30",
           "summary": "「朋友是真的，但傳訊息的人不一定是本人！」近期LINE瘋傳假冒稅務審查的惡意壓縮檔，LINE官方也發出防詐提醒，點名 ..."
-        },
-        {
-          "title": "舊安卓手機也有份！Google明年1月推安全升級 Android 12在列",
-          "link": "https://3c.ltn.com.tw/news/68870",
-          "date": "2026/12/31 12:01",
-          "summary": "現在透過手機傳送的私人訊息、帳號密碼，即使經過加密保護，一旦遭到攔截，多年後仍有可能被破解！為因應未來量子電腦帶來的 ..."
-        },
-        {
-          "title": "LINE聊天室沒輸關鍵字突下雪！官方揭跨年彩蛋 連下4天",
-          "link": "https://3c.ltn.com.tw/news/68867",
-          "date": "2026/12/31 09:00",
-          "summary": "明明沒有輸入任何關鍵字，打開LINE聊天室卻突然下起雪來。迎接2027年到來，LINE為台灣用戶準備了跨年限定彩蛋， ..."
-        },
-        {
-          "title": "蘋果新一代螢幕下Facetime相機開發中！有望一改iPhone Duo最大痛點",
-          "link": "https://3c.ltn.com.tw/news/68869",
-          "date": "2026/12/31 08:40",
-          "summary": "根據外媒最新消息，蘋果（Apple）正積極研發第二代螢幕 Facetime 下鏡頭技術，目標鎖定在 2028 年或 ..."
-        },
-        {
-          "title": "Sony Xperia迎新春祭出限時購機優惠 指定雙機同享舊換新加碼 掃碼登錄再送好友購物金",
-          "link": "https://3c.ltn.com.tw/news/68866",
-          "date": "2026/12/31 05:36",
-          "summary": "搶攻農曆年前換機潮，Sony Xperia推出「羊羊有禮」新年購機優惠，2027年1月1日至2月28日，消費者於指定 ..."
-        },
-        {
-          "title": "三星註冊「Z Flex」商標！有望是捲軸手機名稱 無摺痕無絞鍊",
-          "link": "https://3c.ltn.com.tw/news/68865",
-          "date": "2026/12/30 18:10",
-          "summary": "三星（Samsung ）註冊「Z Flex」全新商標，外界普遍認為是捲軸式手機商業化的訊號，屆時三星提供直向摺疊、橫 ..."
         }
       ]
     },
@@ -251,6 +251,13 @@
       "name": "AI 人工智慧",
       "site": "https://technews.tw/category/ai/",
       "items": [
+        {
+          "title": "AI 網攻席捲美國 17 州，企業如何守住下一道資安防線？",
+          "link": "https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/",
+          "date": "2027-01-01 03:00",
+          "summary": "2026 年 12 月，一場罕見且具高度協同性的網路攻擊風暴席捲美國多州政府系統。自 12 月初以來，包含馬里 [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？",
           "link": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
@@ -327,13 +334,6 @@
           "date": "2026-12-31 04:20",
           "summary": "一項針對涉嫌走私價值 25 億美元科技產品的訴訟指出，輝達（Nvidia）一名負責查核亞太地區資料中心的員工遭 [&#8230;]",
           "comments": ""
-        },
-        {
-          "title": "營運正常卻申報「重大資安事件」？Google Gemini 4 程式碼失竊，關鍵影響成謎",
-          "link": "https://infosecu.technews.tw/2026/12/31/google-confirms-gemini-4-code-theft/",
-          "date": "2026-12-31 03:40",
-          "summary": "Google 母公司 Alphabet 於 2026 年 12 月 29 日向美國證券交易委員會（SEC）申報 [&#8230;]",
-          "comments": ""
         }
       ]
     },
@@ -341,6 +341,13 @@
       "name": "半導體",
       "site": "https://technews.tw/category/semiconductor/",
       "items": [
+        {
+          "title": "傳賣家提議燒毀韓國資料中心掩護輝達伺服器走私中國，轉手加價 50%",
+          "link": "https://technews.tw/2027/01/01/nvidia-server-smuggling-and-export-controls/",
+          "date": "2027-01-01 03:55",
+          "summary": "外媒引述兩名晶片走私者說法指出，有賣家提議先把輝達伺服器搬出韓國資料中心，再縱火讓設備「帳面上」燒毀，以便運入 [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "華強北記憶體報價跳水，南亞科、華邦電、威剛等後市承壓",
           "link": "https://finance.technews.tw/2027/01/01/huaqiangbei-memory-prices-plunge-nanya-winbond-adata-pressure/",
@@ -417,13 +424,6 @@
           "date": "2026-12-31 03:30",
           "summary": "華爾街知名科技股分析師艾夫斯（Dan Ives）公布 2027 年五檔首選科技股，分別為微軟（Microsof [&#8230;]",
           "comments": ""
-        },
-        {
-          "title": "既是金主又是賣家！輝達深度綁定「Neocloud」生態圈，分析師預警 2027 年恐爆併購潮",
-          "link": "https://technews.tw/2026/12/31/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-them-hanging/",
-          "date": "2026-12-31 02:55",
-          "summary": "據 The Verge 於 2026 年 12 月 30 日引述 PitchBook 資料報導，輝達（Nvid [&#8230;]",
-          "comments": ""
         }
       ]
     },
@@ -431,6 +431,13 @@
       "name": "零組件",
       "site": "https://technews.tw/category/component/",
       "items": [
+        {
+          "title": "無邊框 iPhone 是障眼法？蘋果傳以光學折射隱藏黑邊",
+          "link": "https://technews.tw/2027/01/01/iphone-20-pro-cover-glass/",
+          "date": "2027-01-01 02:47",
+          "summary": "2027 年將迎來 iPhone 問世 20 週年，外界盛傳蘋果將推出近乎無邊框設計的 iPhone 20 P [&#8230;]",
+          "comments": ""
+        },
         {
           "title": "川普對進口精煉銅課徵 15% 關稅，全球銅價飆漲供應恐更吃緊",
           "link": "https://finance.technews.tw/2027/01/01/trump-15-percent-tariff-imported-refined-copper-global-prices-surge/",
@@ -506,13 +513,6 @@
           "link": "https://technews.tw/2026/12/30/semiconductor-supply-chain-faces-new-challenges/",
           "date": "2026-12-30 07:50",
           "summary": "美中科技與經貿角力持續升溫，美國參議院近期通過納入《MATCH 法案》的 S.6088 法案，進一步強化對中國 [&#8230;]",
-          "comments": ""
-        },
-        {
-          "title": "長焦感光元件比主鏡頭還大？vivo X500 Ultra 相機規格曝光",
-          "link": "https://technews.tw/2026/12/30/vivo-x500-ultra/",
-          "date": "2026-12-30 07:16",
-          "summary": "智慧型手機影像硬體競爭持續升溫，除了提高相機畫素，近年手機品牌也開始將更多資源投入長焦鏡頭。最新消息指出，vi [&#8230;]",
           "comments": ""
         }
       ]
